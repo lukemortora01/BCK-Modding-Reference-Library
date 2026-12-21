@@ -1,6 +1,10 @@
 # BCK-Modding-Reference-Library
 A reference library for Burgie's Cozy Kitchen to aid and assist in mod development
 
+## Build a feature
+
+Describe the action in ordinary language. Use [quick choices](index/quick.md) or the [glossary](index/glossary.md), combine [profiles](profiles/README.md) and check [worked requests](examples/requests.md). [Agent instructions](AGENTS.md) and [C# templates](helpers/README.md) are independent of any AI provider.
+
 ## Find an answer
 
 1. Search the [master index](index/README.md) by task or alias. Tools can filter [references.json](index/references.json) or look up [exact native symbols](index/symbols.json).
