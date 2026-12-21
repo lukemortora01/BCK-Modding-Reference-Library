@@ -1,6 +1,26 @@
 # PROFILE-0008 — Stocked and choppable ingredient
 
-**Preliminary proposal.** Start here for a playable ingredient. Omit chopping for direct toppings. Use [PROFILE-0006](PROFILE-0006.md) for a dispenser.
+Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md) and [PROFILE-0019](PROFILE-0019.md). Apply once per role. Tests pending.
+
+| Decision | Implementation |
+| --- | --- |
+| Mandatory | Validate board input, outputs and carried state before consumption. |
+| Recommended default | Follow closest board yield and separate decorative pieces. |
+| Optional | Heat after cutting |
+| Choose one | consume whole / retain partial per cut |
+| Lifecycle | Cancel cut effects and restore hidden props on abort. |
+| Compatibility | Preserve other ingredients and board occupancy rules. |
+| Clarify only if unresolved | Yield, freshness start and raw order eligibility? |
+
+**Technical acceptance**
+
+- [ ] Interrupt a cut, then finish one. Count outputs, dirt and freshness.
+
+**Dependencies** · [ING-0002](../docs/ING-0002.md) · [STOCK-0002](../docs/STOCK-0002.md) · [ANIM-0005](../docs/ANIM-0005.md) · [SFX-0002](../docs/SFX-0002.md)
+
+## Application notes
+
+Use this extension for cutting. For direct toppings start with [PROFILE-0019](PROFILE-0019.md). Apply stock steps only to stocked inputs. Use [PROFILE-0006](PROFILE-0006.md) for a dispenser.
 
 1. Define whole, cut, cooked and failed IDs. Resolve collisions, prefab and layer ownership per [ING-0001](../docs/ING-0001.md). Decide which states actually need a held object.
 2. Select finite slots or unlimited stock. Assign containers, cache the intended rest pose and choose allowed return states. Check forward withdrawal, reverse refill, depletion, closed fridge, thrown return, door reset and global replacement. Decrement once per accepted take.

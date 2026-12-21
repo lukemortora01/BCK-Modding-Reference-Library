@@ -1,5 +1,25 @@
 # PROFILE-0012 — Viewer orders and ingredient extensions
 
+Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md) and [PROFILE-0022](PROFILE-0022.md). Apply once per role. Tests pending.
+
+| Decision | Implementation |
+| --- | --- |
+| Mandatory | Keep parsing, edits, preview and dispatch consistent. |
+| Recommended default | Preserve native priority and repeat checks. |
+| Optional | Queue overlay |
+| Choose one | native final tie / FIFO final tie |
+| Lifecycle | Expire pending edits and clear session data. |
+| Compatibility | Preserve unknown commands and other order extensions. |
+| Clarify only if unresolved | Do limits, tie rules or eligibility change? |
+
+**Technical acceptance**
+
+- [ ] Edit, cancel and resubmit at equal rank. Compare preview and next served order.
+
+**Dependencies** · [LIVE-0001](../docs/LIVE-0001.md) · [LIVE-0003](../docs/LIVE-0003.md) · [LIVE-0004](../docs/LIVE-0004.md)
+
+## Application notes
+
 Proposed for extending requests while retaining the native order flow.
 
 1. Decide supported modes, localized aliases, raw and prepared variants, count limits, availability, conflicts and bot odds. Use separate opt-ins for chat and random generation. Reject invalid amounts before allocating repeated layers.

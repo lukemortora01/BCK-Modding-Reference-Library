@@ -1,6 +1,26 @@
 # PROFILE-0010 — Orderable burger topping or dispenser
 
-**Preliminary proposal.** Decide which physical states satisfy each order before adding the icon.
+Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md) and [PROFILE-0019](PROFILE-0019.md). Apply once per role. Tests pending.
+
+| Decision | Implementation |
+| --- | --- |
+| Mandatory | Agree on admissible portions, scoring and display units. |
+| Recommended default | Use one count through assembly and evaluation. |
+| Optional | Viewer aliases |
+| Choose one | consume object / retain dispenser per use |
+| Lifecycle | Clear request state after handoff. |
+| Compatibility | Merge additions without replacing other toppings. |
+| Clarify only if unresolved | Which variants substitute or incur penalties? |
+
+**Technical acceptance**
+
+- [ ] Compare missing, extra and avoided portions against shown order and score.
+
+**Dependencies** · [ING-0004](../docs/ING-0004.md) · [ING-0005](../docs/ING-0005.md) · [UI-0001](../docs/UI-0001.md)
+
+## Application notes
+
+Decide which physical states satisfy each order before adding the icon.
 
 1. For a held dispenser revalidate the dish immediately before application. Keep the source and spend one portion only on success. For a loose item confirm consumption separately from the receiver result. Choose independent layers or a combined ID, duplicate limit, stack height and collider changes.
 2. Define availability by mode, unlocks and stock. Separate random chance from explicit viewer requests. Specify raw, prepared, default and negative forms, conflicting styles, capped quantities and fallback behaviour. Recheck after filtering.

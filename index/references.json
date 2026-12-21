@@ -480,7 +480,8 @@
       "name": "Holdable object",
       "aliases": [
         "pickup",
-        "hand pose"
+        "hand pose",
+        "grab item"
       ],
       "related": [
         "OBJ-0002",
@@ -489,7 +490,11 @@
         "DESIGN-0001",
         "DESIGN-0003",
         "DESIGN-0005",
-        "LESSON-0007"
+        "LESSON-0007",
+        "PROFILE-0002",
+        "PROFILE-0018",
+        "ANIM-0002",
+        "SFX-0002"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -504,7 +509,8 @@
       "name": "Interactive object",
       "aliases": [
         "hover",
-        "right click"
+        "right click",
+        "click object"
       ],
       "related": [
         "OBJ-0001",
@@ -512,7 +518,8 @@
         "DESIGN-0001",
         "DESIGN-0003",
         "DESIGN-0006",
-        "LESSON-0005"
+        "LESSON-0005",
+        "PHYS-0002"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -528,7 +535,8 @@
       "aliases": [
         "dock",
         "snap",
-        "undock"
+        "undock",
+        "snap back to holder"
       ],
       "related": [
         "OBJ-0003",
@@ -537,7 +545,10 @@
         "DESIGN-0001",
         "DESIGN-0003",
         "DESIGN-0005",
-        "LESSON-0003"
+        "LESSON-0003",
+        "PROFILE-0001",
+        "ANIM-0002",
+        "SFX-0002"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -552,7 +563,8 @@
       "name": "Throwable object",
       "aliases": [
         "impulse",
-        "bounce"
+        "bounce",
+        "throw to return"
       ],
       "related": [
         "PHYS-0001",
@@ -560,7 +572,9 @@
         "OBJ-0003",
         "DESIGN-0003",
         "DESIGN-0005",
-        "LESSON-0001"
+        "LESSON-0001",
+        "PROFILE-0001",
+        "ANIM-0007"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -575,7 +589,8 @@
       "name": "Stackable object",
       "aliases": [
         "content",
-        "height"
+        "height",
+        "stack layers"
       ],
       "related": [
         "OBJ-0005",
@@ -583,7 +598,9 @@
         "DESIGN-0003",
         "DESIGN-0004",
         "DESIGN-0005",
-        "LESSON-0015"
+        "LESSON-0015",
+        "ING-0004",
+        "ANIM-0005"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -599,7 +616,8 @@
       "aliases": [
         "stock",
         "refill",
-        "sauce"
+        "sauce",
+        "ingredient dispenser"
       ],
       "related": [
         "OBJ-0004",
@@ -609,7 +627,10 @@
         "DESIGN-0003",
         "DESIGN-0004",
         "DESIGN-0005",
-        "LESSON-0002"
+        "LESSON-0002",
+        "PROFILE-0002",
+        "PROFILE-0018",
+        "SFX-0002"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -625,7 +646,8 @@
       "aliases": [
         "spill",
         "slip",
-        "cleanup"
+        "cleanup",
+        "slip hazard"
       ],
       "related": [
         "PHYS-0003",
@@ -633,7 +655,9 @@
         "ARCH-0006",
         "DESIGN-0003",
         "DESIGN-0004",
-        "LESSON-0006"
+        "LESSON-0006",
+        "PROFILE-0018",
+        "ANIM-0012"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -1498,7 +1522,8 @@
         "new ingredient checklist",
         "whole food",
         "cut portions",
-        "held transform"
+        "held transform",
+        "choppable ingredient"
       ],
       "related": [
         "ING-0001",
@@ -1514,7 +1539,9 @@
         "DESIGN-0003",
         "DESIGN-0004",
         "DESIGN-0005",
-        "LESSON-0013"
+        "LESSON-0013",
+        "PROFILE-0019",
+        "ANIM-0005"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -1531,7 +1558,8 @@
         "custom grill",
         "burn",
         "heat carryover",
-        "cooking states"
+        "cooking states",
+        "cookable ingredient"
       ],
       "related": [
         "PROFILE-0008",
@@ -1544,7 +1572,8 @@
         "DESIGN-0004",
         "DESIGN-0005",
         "DESIGN-0006",
-        "LESSON-0014"
+        "LESSON-0014",
+        "PROFILE-0019"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -1562,7 +1591,8 @@
         "random customer",
         "raw variants",
         "complaint text",
-        "review recap"
+        "review recap",
+        "burger topping"
       ],
       "related": [
         "ING-0004",
@@ -1576,7 +1606,8 @@
         "DESIGN-0004",
         "DESIGN-0005",
         "DESIGN-0006",
-        "LESSON-0009"
+        "LESSON-0009",
+        "PROFILE-0019"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -1961,7 +1992,8 @@
         "custom complaint",
         "witness",
         "rating penalty",
-        "customer skin"
+        "customer skin",
+        "customer interaction"
       ],
       "related": [
         "CUST-0002",
@@ -1974,7 +2006,9 @@
         "DESIGN-0003",
         "DESIGN-0005",
         "DESIGN-0006",
-        "LESSON-0010"
+        "LESSON-0010",
+        "CUST-0004",
+        "ANIM-0011"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -1992,7 +2026,8 @@
         "custom command",
         "queue preview",
         "quantity",
-        "Harmony compatibility"
+        "Harmony compatibility",
+        "viewer order"
       ],
       "related": [
         "LIVE-0001",
@@ -2004,7 +2039,8 @@
         "UI-0001",
         "PROFILE-0010",
         "DESIGN-0006",
-        "LESSON-0012"
+        "LESSON-0012",
+        "PROFILE-0022"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -2232,7 +2268,8 @@
       "aliases": [
         "drawer",
         "modal",
-        "panel animation"
+        "panel animation",
+        "menu and interface"
       ],
       "related": [
         "UI-0003",
@@ -2242,7 +2279,8 @@
         "DESIGN-0002",
         "DESIGN-0005",
         "DESIGN-0006",
-        "LESSON-0004"
+        "LESSON-0004",
+        "PROFILE-0014"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -2259,7 +2297,8 @@
         "keyboard",
         "gamepad",
         "hover",
-        "tooltip"
+        "tooltip",
+        "interactive controls"
       ],
       "related": [
         "UI-0004",
@@ -2285,7 +2324,8 @@
       "aliases": [
         "plugin settings",
         "conditional controls",
-        "draft save"
+        "draft save",
+        "mod configuration"
       ],
       "related": [
         "UI-0006",
@@ -2293,7 +2333,8 @@
         "UI-0003",
         "DESIGN-0005",
         "DESIGN-0006",
-        "LESSON-0010"
+        "LESSON-0010",
+        "PROFILE-0014"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -2310,7 +2351,8 @@
         "order tile",
         "badge",
         "quantity",
-        "remembered order"
+        "remembered order",
+        "ingredient icon"
       ],
       "related": [
         "UI-0001",
@@ -2320,7 +2362,8 @@
         "DESIGN-0002",
         "DESIGN-0004",
         "DESIGN-0006",
-        "LESSON-0009"
+        "LESSON-0009",
+        "FIX-0001"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -2337,7 +2380,8 @@
         "shop tablet",
         "book",
         "right-click",
-        "dock"
+        "dock",
+        "open book"
       ],
       "related": [
         "OBJ-0001",
@@ -2348,7 +2392,11 @@
         "DESIGN-0003",
         "DESIGN-0005",
         "DESIGN-0006",
-        "LESSON-0003"
+        "LESSON-0003",
+        "PROFILE-0002",
+        "PROFILE-0013",
+        "PROFILE-0018",
+        "ANIM-0008"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -2365,7 +2413,8 @@
         "prop design",
         "scale",
         "packaging",
-        "translucency"
+        "translucency",
+        "native-style object presentation"
       ],
       "related": [
         "DESIGN-0002",
@@ -2373,7 +2422,9 @@
         "STOCK-0001",
         "DESIGN-0003",
         "DESIGN-0004",
-        "LESSON-0014"
+        "LESSON-0014",
+        "PHYS-0002",
+        "UI-0008"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -3287,6 +3338,105 @@
       "evidence": [
         "inferred",
         "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0019",
+      "name": "Standard ingredient",
+      "aliases": [
+        "new ingredient",
+        "standard ingredient"
+      ],
+      "path": "../profiles/PROFILE-0019.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "proposed"
+      ],
+      "related": [
+        "ING-0001",
+        "STOCK-0002",
+        "ING-0004",
+        "ING-0005",
+        "ING-0007",
+        "PHYS-0003",
+        "DESIGN-0004",
+        "DESIGN-0006",
+        "LESSON-0015"
+      ]
+    },
+    {
+      "id": "PROFILE-0020",
+      "name": "Stock container",
+      "aliases": [
+        "stock container",
+        "shelf capacity"
+      ],
+      "path": "../profiles/PROFILE-0020.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "proposed"
+      ],
+      "related": [
+        "PROFILE-0006",
+        "STOCK-0001",
+        "ARCH-0006",
+        "OBJ-0004",
+        "ANIM-0003",
+        "ANIM-0006",
+        "FIX-0006",
+        "DESIGN-0004",
+        "LESSON-0002"
+      ]
+    },
+    {
+      "id": "PROFILE-0021",
+      "name": "Customer skin",
+      "aliases": [
+        "customer skin",
+        "breed",
+        "avatar"
+      ],
+      "path": "../profiles/PROFILE-0021.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "proposed"
+      ],
+      "related": [
+        "CUST-0005",
+        "CUST-0006",
+        "CUST-0007",
+        "LIVE-0004",
+        "DESIGN-0004",
+        "DESIGN-0006",
+        "LESSON-0011"
+      ]
+    },
+    {
+      "id": "PROFILE-0022",
+      "name": "Livestream extension",
+      "aliases": [
+        "livestream extension",
+        "chat command"
+      ],
+      "path": "../profiles/PROFILE-0022.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "proposed"
+      ],
+      "related": [
+        "LIVE-0002",
+        "LIVE-0004",
+        "ARCH-0003",
+        "DESIGN-0006",
+        "LESSON-0012"
       ]
     }
   ]

@@ -1,6 +1,26 @@
 # PROFILE-0009 — Cookable and multi-stage ingredient
 
-**Preliminary proposal.** Use one authoritative heat owner per occupied slot. Compare native per-state thresholds with the cumulative mod examples.
+Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md) and [PROFILE-0019](PROFILE-0019.md). Apply once per role. Tests pending.
+
+| Decision | Implementation |
+| --- | --- |
+| Mandatory | Define accepted stages, heat owner, thresholds, burnt outcome and feedback. |
+| Recommended default | Use matching native stage transitions. |
+| Optional | Multiple doneness requests |
+| Choose one | per-stage timer / cumulative heat |
+| Lifecycle | Stop smoke, fire, timers and loop audio on removal. |
+| Compatibility | Coordinate conversion, cook and scoring hooks. |
+| Clarify only if unresolved | Which stages qualify and does heat persist? |
+
+**Technical acceptance**
+
+- [ ] Withdraw before and after each threshold and reheat. Check IDs, smoke and order result.
+
+**Dependencies** · [ING-0003](../docs/ING-0003.md) · [ANIM-0004](../docs/ANIM-0004.md) · [SFX-0003](../docs/SFX-0003.md)
+
+## Application notes
+
+Use one authoritative heat owner per occupied slot. Compare native per-state thresholds with the cumulative mod examples.
 
 1. Decide pan, grill or both. List each admissible input and withdrawal ID, stage boundaries, whether partial heat persists, turbo and extractor policy and what extinguishes fire.
 2. Reserve an empty powered or unpowered receiver only after validation. Prevent native and custom systems from advancing the same item. Keep a reversible mapping between slot, item and stage.

@@ -1,12 +1,31 @@
 # PROFILE-0004 — Throwable object
 
-**Preliminary proposal.** Decide whether release placement wins. Check for conversion or pending disposal before impulse. Specify torque, collision exceptions and restoration. Use projectile logic only where required.
+Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md) and [PROFILE-0001](PROFILE-0001.md). Apply once per role. Tests pending.
+
+| Decision | Implementation |
+| --- | --- |
+| Mandatory | Resolve release, conversion and disposal before applying force. |
+| Recommended default | Use ordinary release and impulse for loose objects. |
+| Optional | Catch via dock profile |
+| Choose one | free body / specialised projectile per launch |
+| Lifecycle | Restore ignored contacts on landing and reset. |
+| Compatibility | Never accelerate a consumed or reattached object. |
+| Clarify only if unresolved | Return, bounce, break or stick on impact? |
+
+**Technical acceptance**
+
+- [ ] Throw toward a full slot then a valid receiver. Verify one result per throw.
+
+**Dependencies** · [PHYS-0001](../docs/PHYS-0001.md) · [PHYS-0004](../docs/PHYS-0004.md) · [ANIM-0007](../docs/ANIM-0007.md)
+
+## Application notes
+
+Decide whether release placement wins. Check for conversion or pending disposal before impulse. Specify torque, collision exceptions and restoration. Use projectile logic only where required.
 
 ## Acceptance scenario to run
 
 Throw vertically, at a receiver and into free space. Regrab after impact and verify collision pairs.
 
-Keep feedback choices open pending the [Phase 4 investigation](../investigation/feedback.md).
 
 ## Scope and retrieval
 

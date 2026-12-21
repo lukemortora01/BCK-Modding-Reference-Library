@@ -1,6 +1,26 @@
 # PROFILE-0017 — Physical object opening a UI
 
-Preliminary proposal for BCK-80c15acf. Use the linked references for native values and exceptions.
+Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md) and [PROFILE-0002](PROFILE-0002.md) and [PROFILE-0013](PROFILE-0013.md) and [PROFILE-0018](PROFILE-0018.md). Apply once per role. Tests pending.
+
+| Decision | Implementation |
+| --- | --- |
+| Mandatory | Gate interface opening separately from pickup. |
+| Recommended default | Match tablet input for a handheld reader. |
+| Optional | Dedicated dock |
+| Choose one | held-only / world access |
+| Lifecycle | Close and release focus on owner loss. |
+| Compatibility | Respect existing window and input gates. |
+| Clarify only if unresolved | Must it be held to open? |
+
+**Technical acceptance**
+
+- [ ] Open, minimise, replace object and reopen. No orphan panel.
+
+**Dependencies** · [OBJ-0003](../docs/OBJ-0003.md) · [UI-0003](../docs/UI-0003.md) · [ANIM-0008](../docs/ANIM-0008.md)
+
+## Application notes
+
+Use the linked references for native values and exceptions.
 
 1. Keep pickup, dock and interface eligibility separate. Check the held route and window status before consuming secondary interaction. Open an independent panel for custom content.
 2. Record the source instance. Close safely on source destruction, review interruption, mode or camera change. Release only owned listeners, pause and selection. Preserve native dock feedback.

@@ -1,6 +1,26 @@
 # PROFILE-0018 — Native-style physical presentation
 
-Preliminary proposal for BCK-80c15acf. Use the linked references for native values and exceptions.
+Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md). Apply once per role. Tests pending.
+
+| Decision | Implementation |
+| --- | --- |
+| Mandatory | Compare dimensions, pivot, silhouette, support, material and functional geometry. |
+| Recommended default | Use a nearby native prop in identical light. |
+| Optional | Transparency |
+| Choose one | opaque / blended pass per surface |
+| Lifecycle | Release owned meshes and material instances. |
+| Compatibility | Leave shared assets and selection layers intact. |
+| Clarify only if unresolved | Any identifying motif or transparency essential? |
+
+**Technical acceptance**
+
+- [ ] Compare bounds and outline under two themes after replacement.
+
+**Dependencies** · [DESIGN-0002](../design/DESIGN-0002.md) · [PHYS-0002](../docs/PHYS-0002.md) · [UI-0008](../docs/UI-0008.md)
+
+## Application notes
+
+Use the linked references for native values and exceptions.
 
 1. Choose a comparable physical object. Measure mesh bounds separately from local scale, then compare the composed size in hand and on its surface.
 2. Separate decorative filler from stock and functional colliders. Compare edge treatment and tint under actual lighting. Validate transparency, depth and outline behavior before adding fine details.

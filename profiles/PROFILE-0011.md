@@ -1,5 +1,25 @@
 # PROFILE-0011 — Customer interaction and penalty checklist
 
+Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md). Apply once per role. Tests pending.
+
+| Decision | Implementation |
+| --- | --- |
+| Mandatory | Resolve current visit and eligibility before a reaction. |
+| Recommended default | Bind once to the relevant visit event. |
+| Optional | Complaint or star loss |
+| Choose one | cosmetic / scored outcome per trigger |
+| Lifecycle | Clear per-visit flags on departure and abort. |
+| Compatibility | Preserve unrelated reactions and review modifiers. |
+| Clarify only if unresolved | Does it affect rating, when and by how much? |
+
+**Technical acceptance**
+
+- [ ] Repeat across two visits and force a cancellation. Check one intended result per eligible event.
+
+**Dependencies** · [CUST-0002](../docs/CUST-0002.md) · [CUST-0003](../docs/CUST-0003.md) · [CUST-0004](../docs/CUST-0004.md) · [ANIM-0011](../docs/ANIM-0011.md)
+
+## Application notes
+
 Proposed for a customer who reacts once to an action, with an optional rating effect.
 
 1. Resolve the current controller after spawn. Key state to the visit instance. Use IsWaitingOrder for a waiting-only action or IsOnPenalizableTime for a witnessed offence. Check location and outfit exceptions before recording it.

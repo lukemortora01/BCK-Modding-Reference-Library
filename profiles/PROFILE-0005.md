@@ -1,12 +1,31 @@
 # PROFILE-0005 — Stackable object
 
-**Preliminary proposal.** Choose retained bodies or reconstructed contents. Define receiver eligibility, repeated ID rotation, height, contamination propagation, collider growth and visual cleanup.
+Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md). Apply once per role. Tests pending.
+
+| Decision | Implementation |
+| --- | --- |
+| Mandatory | Validate receiver, layer count, support height and removal order. |
+| Recommended default | Use dish content for burger layers. |
+| Optional | Extra rotation variation |
+| Choose one | retained body / reconstructed layer |
+| Lifecycle | Release owned meshes and restore suppressed collisions. |
+| Compatibility | Preserve foreign layers and count modifiers. |
+| Clarify only if unresolved | Do layers remain individually removable? |
+
+**Technical acceptance**
+
+- [ ] Insert two equal units, remove one and compare count, hitbox and appearance.
+
+**Dependencies** · [OBJ-0005](../docs/OBJ-0005.md) · [ING-0004](../docs/ING-0004.md) · [ANIM-0005](../docs/ANIM-0005.md)
+
+## Application notes
+
+Choose retained bodies or reconstructed contents. Define receiver eligibility, repeated ID rotation, height, contamination propagation, collider growth and visual cleanup.
 
 ## Acceptance scenario to run
 
 Stack repeated and mixed IDs, reject an invalid item and clear the stack. Compare inventory with visible counts and trigger bounds.
 
-Keep feedback choices open pending the [Phase 4 investigation](../investigation/feedback.md).
 
 ## Scope and retrieval
 

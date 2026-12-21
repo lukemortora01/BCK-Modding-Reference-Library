@@ -1,6 +1,26 @@
 # PROFILE-0016 — Ingredient icon integration
 
-Preliminary proposal for BCK-80c15acf. Use the linked references for native values and exceptions.
+Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md). Apply once per role. Tests pending.
+
+| Decision | Implementation |
+| --- | --- |
+| Mandatory | Map item, count, avoidance and preparation to display state. |
+| Recommended default | Reuse native rows for supported states. |
+| Optional | Count badge |
+| Choose one | native renderer / owned replacement for same mark |
+| Lifecycle | Cancel owned effects before reuse. Respect pending native hides. |
+| Compatibility | Leave sibling marks and layout interaction intact. |
+| Clarify only if unresolved | How should unusual counts and variants appear? |
+
+**Technical acceptance**
+
+- [ ] Rapidly hide and reuse a row with different counts. No stale badge or exception.
+
+**Dependencies** · [UI-0001](../docs/UI-0001.md) · [ANIM-0009](../docs/ANIM-0009.md) · [FIX-0001](../docs/FIX-0001.md)
+
+## Application notes
+
+Use the linked references for native values and exceptions.
 
 1. Map item and units to an owned sprite, frame and status badge. Preserve required, avoided and preparation distinctions. Allocate count space without covering the ingredient.
 2. Check slot capacity and remembered order capture. Cancel owned animations before row replacement. A native immediate hide can leave a delayed callback pending.

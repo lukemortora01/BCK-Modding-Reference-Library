@@ -1,12 +1,31 @@
 # PROFILE-0003 — Dockable object
 
-**Preliminary proposal.** Select the dock admission list and any separate item-side restrictions. Track occupancy, target offsets and parent. Define scale on withdrawal, clear overlaps after replacement and handle a destroyed dock.
+Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md) and [PROFILE-0001](PROFILE-0001.md). Apply once per role. Tests pending.
+
+| Decision | Implementation |
+| --- | --- |
+| Mandatory | Validate receiver, availability and item before committing once. |
+| Recommended default | Reuse counter admission and alignment for equivalent docks. |
+| Optional | Flight interception |
+| Choose one | exclusive dock / shared counter policy |
+| Lifecycle | Forget stale overlaps and clear both owners on removal. |
+| Compatibility | Reject foreign receivers before changing occupancy. |
+| Clarify only if unresolved | Exclusive hooks or any valid counter? Allow thrown returns? |
+
+**Technical acceptance**
+
+- [ ] Release into two overlaps then remove the dock mid-align. No duplicate or stale attachment.
+
+**Dependencies** · [OBJ-0003](../docs/OBJ-0003.md) · [ANIM-0002](../docs/ANIM-0002.md) · [SFX-0002](../docs/SFX-0002.md)
+
+## Application notes
+
+Select the dock admission list and any separate item-side restrictions. Track occupancy, target offsets and parent. Define scale on withdrawal, clear overlaps after replacement and handle a destroyed dock.
 
 ## Acceptance scenario to run
 
 Try a wrong dock, occupied slot, overlapping receivers and a thrown return. Change theme while attached.
 
-Keep feedback choices open pending the [Phase 4 investigation](../investigation/feedback.md).
 
 ## Scope and retrieval
 
