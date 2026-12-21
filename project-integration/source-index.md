@@ -2,7 +2,7 @@
 
 Authoritative repository: https://github.com/lukemortora01/BCK-Modding-Reference-Library
 
-Use `investigation/phase-1-foundation` while PR #2 is pending. After merge verify P11-01 or a later checkpoint on main. A saved copy of this page is a pointer, not a synchronized library. When used outside GitHub, resolve the following paths from the selected repository root.
+Use `investigation/phase-1-foundation` while PR #2 is pending. After merge verify P12-01 or a later checkpoint on main. A saved copy of this page is a pointer, not a synchronized library. When used outside GitHub, resolve the following paths from the selected repository root.
 
 | Need | Open |
 | --- | --- |

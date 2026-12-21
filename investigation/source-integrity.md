@@ -41,6 +41,6 @@ Six pages linked to the removed report. In the baseline related-ID graph the two
 
 ## Governance and limits
 
-Changes to README.md, AGENTS.md, CONTRIBUTING.md, docs/standards.md, templates/reference.md, .github/pull_request_template.md and the ChatGPT instructions and source index apply the provenance gate. The policy, register, counts, validator, roadmap, validation report and this audit document the safeguards. The draft PR summary was updated separately.
+Changes to README.md, AGENTS.md, CONTRIBUTING.md, docs/standards.md, templates/reference.md, .github/pull_request_template.md and the ChatGPT instructions and source index apply the provenance gate. The policy, register, counts, validator, roadmap, quick start, validation report and this audit document the safeguards. See the investigation draft PR for review status.
 
 The [validation results](validation.md) address known identifiers and structural consistency in the current snapshot. Historical Git objects remain accessible. A clean scan cannot establish the origin of an unrecorded suggestion, prove that no historical inspiration existed, or certify renamed material. Reopen uncertain findings only from independently eligible evidence. No actual mod edits, game execution or new native investigation.

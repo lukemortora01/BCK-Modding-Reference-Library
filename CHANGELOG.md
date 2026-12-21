@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.0 — 2026-12-21
+
+Phase 12 draft. [Source review](investigation/source-integrity.md) removed an ineligible comparison report, loader comparisons and dependent guidance. Rebuilt [LESSON-0015](design/LESSON-0015.md) from native onion states and approved project evidence. Preserved Fridge Expansion and other project findings. Added [permanent eligibility rules](docs/source-eligibility.md), an identification register and [validation checks](investigation/validation.md). No IDs retired, 130 references and 1,706 native members retained. No mod changes.
+
 ## 0.11.0 — 2026-12-21
 
 Phase 11 draft. Added [offline validation](investigation/validation.md), [six retrieval exercises](investigation/retrieval.md), [compatibility register](compatibility/README.md), [beginner setup](docs/quick-start.md), project instructions, six issue templates and review and testing checklists. Corrected shared-symbol lookup and expanded aliases. Retained 130 references, 22 profiles and 1,706 managed members. Licensing remains proposed. No game or mod changes.

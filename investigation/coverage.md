@@ -24,7 +24,7 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | ING physical lifecycle | Complete | [Seven representative routes](../docs/ingredients.md), [44 asset mappings](../index/ingredients.json), [board](../docs/ING-0002.md), [heat](../docs/ING-0003.md), [assembly](../docs/ING-0004.md) and prior disposal paths | 5 |
 | STOCK | Complete | [Seven sampled boxes](../docs/STOCK-0001.md), refill direction, customer and [fridge freshness](../docs/STOCK-0002.md) | 5 |
 | ING scoring | Complete | [Required and avoided checks](../docs/ING-0005.md), [complaints and star deductions](../docs/ING-0006.md), [random requests](../docs/ING-0007.md) | 5 |
-| Mod comparisons | Partial | [Four approved project sources](../docs/ING-0008.md). Runtime interactions unknown | 5 |
+| Mod comparisons | Partial | [Four approved project sources](../docs/ING-0008.md). Runtime interactions unknown | 5, 12 |
 | CUST visit and feedback | Complete | [Mode gates, service, reactions and bell](../docs/customers.md) on selected paths | 6 |
 | CUST appearance and exceptions | Complete | [Breed and outfit records](../index/customers.json), [skin commands](../docs/CUST-0005.md), [special behaviour](../docs/CUST-0007.md) | 6 |
 | LIVE | Partial | [Commands](../docs/LIVE-0002.md), [parser](../docs/LIVE-0001.md), [eligibility, priority and history](../docs/LIVE-0003.md). Live delivery and reconnect untested | 5–6 |
@@ -44,5 +44,6 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | HELPER | Partial | [Eight source templates](../helpers/README.md) documented. Build and lifecycle tests pending | 4, 8, 10 |
 | Documentation validation | Complete | [Report](validation.md), [six retrieval routes](retrieval.md) and [repeatable checks](../tools/validate.py). Static scope only | 11 |
 | Integration and contributions | Complete | [Project guidance](../project-integration/README.md), [quick start](../docs/quick-start.md), [compatibility register](../compatibility/README.md) and [templates](../CONTRIBUTING.md). Setup and owner decisions pending | 11 |
+| Source integrity | Complete | [Current tree and dependency review](source-integrity.md), [eligibility rules](../docs/source-eligibility.md), [validation and limits](validation.md). Historical causal influence cannot be exhaustively established | 12 |
 
 Split rows as findings accumulate. Link each result by ID and keep unresolved checks in [outstanding work](outstanding.md).

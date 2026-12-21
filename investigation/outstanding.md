@@ -76,5 +76,10 @@ Owner decisions pending are review of the draft before any merge and [licensing 
 
 - Review [validation scope](validation.md) and draft PR #2. Owner approval is required for merging. Neither website publication nor a licence grant is included.
 - Decide the [split licence proposal](../docs/licensing.md) and [design defaults](../design/Design-Decisions.md) separately.
-- Follow [project setup](../docs/quick-start.md) in the intended host. Confirm actual model selection and a fresh read of P11-01. Host integration, compilation, in-game tests and usage savings are unverified.
+- Follow [project setup](../docs/quick-start.md) in the intended host. Confirm actual model selection and a fresh read of P12-01 or later. Host integration, compilation, in-game tests and usage savings are unverified.
 - Prioritise a known game release, a representative helper compile and [test record](../templates/testing.md) for pickup, docking and theme replacement before promoting any runtime claims.
+
+## Phase 12 limits
+
+- Review [source integrity](source-integrity.md) when applying older notes or accepting new material. Identify the eligible origin independently. Withhold uncertain claims. No investigation of permanently excluded material is pending or permitted.
+- The [onion comparison](../design/LESSON-0015.md) is a proposed gameplay check based on static evidence. If validated later, record the game build, other mods, actual served ID and separate failure outcomes.

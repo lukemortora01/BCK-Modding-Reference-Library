@@ -62,7 +62,7 @@ register = "investigation/source-exclusions.md"
 policy = read(register)
 expected_digest = "a2299fcc5516548794f639609471d47508d719a06c4c862dc56591bf48fd572c"
 check(sha256(policy.encode("utf-8")).hexdigest() == expected_digest, "review exclusion register change")
-rows = [line.strip("|").split("|") for line in policy.splitlines() if line.startswith("| ExampleMod-")]
+rows = [line.strip("|").split("|") for line in policy.splitlines() if line.startswith("| ") and ".zip |" in line]
 check(len(rows) == 4, "permanent exclusions incomplete")
 
 
