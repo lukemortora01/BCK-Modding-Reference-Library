@@ -34,12 +34,12 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | Visual presentation | Partial | [Sampled assets](../index/visuals.json) and [geometry, materials and lighting](../design/DESIGN-0002.md). Effective rendering and wider themes untested | 7 |
 | Customer mod compatibility | Partial | [Six source comparisons](../docs/LIVE-0004.md) and [Order Queue binary](queue-binary.md). No combined tests | 6 |
 | MECH | Planned | Systems outside the representative routes | TBD |
-| DESIGN | Partial | [Observed implementation and hypotheses](../design/DESIGN-0001.md) and [visual comparisons](../design/DESIGN-0002.md) | 3, 7 and 9 |
+| DESIGN | Complete | [Six static references and four review guides](../design/Design-Principles.md). Intent inferred. [Six defaults pending approval](../design/Design-Decisions.md) | 3, 7, 9 |
 | ARCH lifetime | Complete | [Replacement boundaries](../docs/ARCH-0009.md) and [tween ownership](../docs/ARCH-0010.md) for inspected paths | 8 |
 | FIX | Partial | [Eight records](issues.md). H1 correlated to module IDs. Suspected causes and mitigations await controlled trials | 8 |
 | Development standards | Complete | [Proposed review and acceptance matrix](../docs/reliability.md), [compatibility review](../compatibility/patches.md) and [issue template](../templates/issue.md) | 8 |
-| LESSON | Planned | Corroborate broader lessons separately | TBD |
-| PROFILE | Partial | [Eighteen drafts](../profiles/README.md) await validation | 3, 5, 6, 7, 8 and follow-up |
+| LESSON | Partial | [15 lessons](../design/Lessons-Learned.md) cover 11 project mods and four examples. [Missing history and runtime checks](design-evidence.md) | 9 |
+| PROFILE | Partial | [Eighteen drafts](../profiles/README.md) include design checks and await validation | 3, 5, 6, 7, 8, 9 and follow-up |
 | HELPER | Partial | [Five proposed patterns](../helpers/README.md) await compilation and lifecycle tests | 4, 8 and follow-up |
 
 Split rows as findings accumulate. Link each result by ID and keep unresolved checks in [outstanding work](outstanding.md).

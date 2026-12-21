@@ -96,3 +96,7 @@ BurgiesOrderQueue.dll SHA-256 dd42c8bd6cc3bbab2afbb40b73fc3e840a482e35205f15cafa
 | FridgeExpansion 0.5.6 | 605394c4c2eb8cb876b331a4ec4153c45caa1f584883f93e1c75e4f4ebcff6e9 |
 
 Reused Phase 5 source snapshots for MoreStock 0.3.5, FridgeExpansion 0.5.7, BiggerBurgies 0.4.5 and Bananas4Burgies 0.5.1. Checked selected declarations in UnityEngine.CoreModule, BepInEx, 0Harmony and DOTween, including scene events, coroutine overloads, logger methods, patch registration and sequence methods. Static metadata checks do not substitute for a compiler or a Unity run. No new dependency, raw diagnostic output or third-party source is included.
+
+## Phase 9 comparisons
+
+See [design evidence](design-evidence.md) for 21 package fingerprints, visual observations, partial development history and missing tests. The [lesson register](../design/Lessons-Learned.md) links individual findings. No source packages or images are redistributed.

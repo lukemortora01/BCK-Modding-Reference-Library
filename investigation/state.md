@@ -4,12 +4,12 @@ Read this first at each phase boundary. Use the active investigation branch whil
 
 | Field | Value |
 | --- | --- |
-| Library | 0.8.0 draft, index schema 1 |
-| Current phase | 8 complete for static review and standards, pending review |
-| Completed phases | 1 foundation and inventory · 2 architecture · 3 object interactions and physics · 4 native animations and sounds · 5 ingredients, stock and preparation · 6 customers, orders and livestream · 7 UI, configuration and visual standards · 8 reliability and compatibility |
-| Last successful checkpoint | 2026-12-21 · P8-01 · commit subject “P8-01 Record reliability, compatibility and development standards checkpoint” |
-| Prior checkpoints | P7-01 at 2b7479a3b6cfc0f6d798512fb9ef102cedddbba3 · P6-01 at 46c2132f7cc22f7d68374b343e93f67efe79923b · P5-01 at 15394860f6dc4240406c1d94ca1568514dc72932 · P4-01 at f959c04596f2cf9a6d52400224fb66497023a934 · P3-02 at 28baa3b419a72aa58a0a9872997af65f0fa49a08 · P3-01 at 240a6668a4ab4cf5741754de1535bcba1eb5dc71 · P2-01 at 0b7161e739a1f7560c204a5e693f4f738ae999d0 · P1-01 at e8a3a2ab496ea21e5985156cb18cc8bb446b6481 |
-| Branch | investigation/phase-1-foundation · draft PR #2 for Phases 3–8 · PR #1 merged through Phase 2 |
+| Library | 0.9.0 draft, index schema 1 |
+| Current phase | 9 complete for static design synthesis and available history, defaults pending approval |
+| Completed phases | 1 foundation and inventory · 2 architecture · 3 object interactions and physics · 4 native animations and sounds · 5 ingredients, stock and preparation · 6 customers, orders and livestream · 7 UI, configuration and visual standards · 8 reliability and compatibility · 9 design and lessons |
+| Last successful checkpoint | 2026-12-21 · P9-01 · commit subject “P9-01 Record design standards and lessons learned checkpoint” |
+| Prior checkpoints | P8-01 at ca23a42b4b7c656557b516d1710f155557991977 · P7-01 at 2b7479a3b6cfc0f6d798512fb9ef102cedddbba3 · P6-01 at 46c2132f7cc22f7d68374b343e93f67efe79923b · P5-01 at 15394860f6dc4240406c1d94ca1568514dc72932 · P4-01 at f959c04596f2cf9a6d52400224fb66497023a934 · P3-02 at 28baa3b419a72aa58a0a9872997af65f0fa49a08 · P3-01 at 240a6668a4ab4cf5741754de1535bcba1eb5dc71 · P2-01 at 0b7161e739a1f7560c204a5e693f4f738ae999d0 · P1-01 at e8a3a2ab496ea21e5985156cb18cc8bb446b6481 |
+| Branch | investigation/phase-1-foundation · draft PR #2 for Phases 3–9 · PR #1 merged through Phase 2 |
 | Release and Steam build | Unknown. Unity header 6000.3.26f1 |
 | Snapshot | BCK-80c15acf · [full hashes](../compatibility/ARCH-0001.md) · game ZIP, Assembly-CSharp.dll and DOTween.dll matched |
 | Evidence | Static CLI metadata, IL, selected asset records and mod-source checks plus selected example binary metadata and IL. No gameplay verification |
@@ -22,13 +22,15 @@ Phase 5 adds ING-0001–0008, STOCK-0001–0002, LIVE-0001, UI-0001 and prelimin
 
 Phase 6 adds CUST-0001–0007, LIVE-0002–0004, UI-0002 and preliminary PROFILE-0011–0012. The [customer guide](../docs/customers.md) connects modes, visits, skins, complaints, viewer orders and score displays. The [asset index](../index/customers.json) covers 42 breeds and nine outfits. [Mod comparisons](../docs/LIVE-0004.md) use six source packages and one binary. No live platform, gameplay or combined mod tests. See the [remaining checks](outstanding.md).
 
-Phase 7 adds UI-0003–0009, DESIGN-0002 and preliminary PROFILE-0013–0018. Start with the [UI guide](../docs/ui.md), [visual metadata](../index/visuals.json) and [BurgiesModMenu 0.4.6 source findings](../docs/UI-0007.md). The Phase 7 index had 91 entries. Supplied screenshots establish visible examples only. No live UI, configuration file write, render or cross-mod test. Keep visual intent open for Phase 9.
+Phase 7 adds UI-0003–0009, DESIGN-0002 and preliminary PROFILE-0013–0018. Start with the [UI guide](../docs/ui.md), [visual metadata](../index/visuals.json) and [BurgiesModMenu 0.4.6 source findings](../docs/UI-0007.md). The Phase 7 index had 91 entries. Supplied screenshots establish visible examples only. No live UI, configuration file write, render or cross-mod test. Visual intent remains inferred.
 
-Phase 8 adds ARCH-0009–0010, FIX-0001–0008 and HELPER-0003–0005. The master index now has 104 entries. Start with the [reliability matrix](../docs/reliability.md), [issue register](issues.md) and [patch review](../compatibility/patches.md). H1 is a historical log with matching game and tween module IDs. Only the star index failure has a confirmed native index-capture defect. Keep unknown creators and later source mitigations separate. The examples are uncompiled. No live tests or repairs were performed.
+Phase 8 adds ARCH-0009–0010, FIX-0001–0008 and HELPER-0003–0005. The Phase 8 index had 104 entries. Start with the [reliability matrix](../docs/reliability.md), [issue register](issues.md) and [patch review](../compatibility/patches.md). H1 is a historical log with matching game and tween module IDs. Only the star index failure has a confirmed native index-capture defect. Keep unknown creators and later source mitigations separate. The examples are uncompiled. No live tests or repairs were performed.
+
+Phase 9 adds [DESIGN-0003–0006](../design/Design-Principles.md) and [LESSON-0001–0015](../design/Lessons-Learned.md) for 123 references. All 18 preliminary profiles include design acceptance. Native symbols remain unchanged. [Source, image and history coverage](design-evidence.md) is partial. Reported outcomes are separate from controlled trials.
 
 ## Resume
 
-1. Locate P8-01 in history and check for newer work. Read [coverage](coverage.md), [questions](outstanding.md) and [resources](resources.md). Check relevant hashes before reusing tokens or asset IDs.
-2. Await the next authorised scope. For feedback validation use the [test queue](feedback.md). Generic pickup growth, bell timing, impact bindings, effective audio mix and helper execution remain open.
-3. Effective friction, rolling, native slip behaviour, callback timing, exact release identity and cross-build support remain open. Reserve [design hypotheses](../design/DESIGN-0001.md) for Phase 9. See the [roadmap](roadmap.md) for remaining areas.
+1. Locate P9-01 in history and check for newer work. Read [coverage](coverage.md), [questions](outstanding.md) and [resources](resources.md). Check relevant hashes before reusing tokens or asset IDs.
+2. Check [six pending decisions](../design/Design-Decisions.md) for explicit owner approval. Await the next authorised scope. For feedback validation use the [test queue](feedback.md). Generic pickup growth, bell timing, impact bindings, effective audio mix and helper execution remain open.
+3. Effective friction, rolling, native slip behaviour, callback timing, exact release identity and cross-build support remain open. Record future design checks against [specific gaps](design-evidence.md). See the [roadmap](roadmap.md) for remaining areas.
 4. Finish each phase by updating indexes, coverage, questions, changelog and this state. Use a unique checkpoint commit subject.

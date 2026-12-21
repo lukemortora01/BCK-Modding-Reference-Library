@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0 — 2026-12-21
+
+Phase 9 draft. Added four [design references and review guides](design/Design-Principles.md), [15 lessons](design/Lessons-Learned.md) and [six pending decisions](design/Design-Decisions.md). Integrated design checks into 18 profiles. The indexes contain 123 references with 1,706 native members unchanged. [Evidence gaps](investigation/design-evidence.md) distinguish reported experience, source changes and unrun tests. No mods changed.
+
 ## 0.8.0 — 2026-12-21
 
 Phase 8 draft. Added [eight issue records](investigation/issues.md), two architecture references and three independent C# examples. Linked [acceptance cases](docs/reliability.md) from all 18 preliminary profiles. Added 16 game members and 12 DOTween declarations, retaining the prior 1,678 entries. Correlated historical log frames with matching module IDs and compared earlier and later mod sources. No repairs, compilation, gameplay tests or performance measurements.
