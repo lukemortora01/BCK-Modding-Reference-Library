@@ -10,8 +10,8 @@
 
 **Why it matters.** Use the stock silhouette and one visible mark to establish identity, then prioritise state changes at cooking and serving distance. A two-strip model does not necessarily mean two ordered units.
 
-**Acceptance check.** 18–19 Dec feedback and 0.5.7 generator and C# source. Source geometry is verified. Readability is a proposed test, not a measured result.
+**Acceptance check.** Check recognition in the door and while held, warm and burnt variants on the grill, quantity on the ticket and clearance at the burger edge. Confirm a film surface does not steal aim.
 
-**Evidence and limits.** Check recognition in the door and while held, warm and burnt variants on the grill, quantity on the ticket and clearance at the burger edge. Confirm a film surface does not steal aim. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
+**Evidence and limits.** 18–19 Dec feedback and 0.5.7 generator and C# source. Source geometry is verified. Readability is a proposed test, not a measured result. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
 
 **Related** · [DESIGN-0004](DESIGN-0004.md) · [DESIGN-0006](DESIGN-0006.md) · [ING-0003](../docs/ING-0003.md) · [ING-0008](../docs/ING-0008.md) · [UI-0001](../docs/UI-0001.md) · [PROFILE-0009](../profiles/PROFILE-0009.md) · [PROFILE-0018](../profiles/PROFILE-0018.md)

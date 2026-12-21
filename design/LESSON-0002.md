@@ -10,8 +10,8 @@
 
 **Why it matters.** Author stable, varied poses where produce is loose. Preserve alignment where stacked packs or the read order require it. Adjust free space and selection together.
 
-**Acceptance check.** Source/MoreStock.cs 0.1.0 expansion and growth versus 0.3.5 StoredScale, Expand, Shelf and Growth. Source evolution confirmed. Exact acceptance of each layout is open.
+**Acceptance check.** Withdraw one at a time, inspect the penultimate and last units, return one and refill from empty. Check both ends of the transfer, accessible outlines and no sudden shift of remaining units.
 
-**Evidence and limits.** Withdraw one at a time, inspect the penultimate and last units, return one and refill from empty. Check both ends of the transfer, accessible outlines and no sudden shift of remaining units. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
+**Evidence and limits.** Source/MoreStock.cs 0.1.0 expansion and growth versus 0.3.5 StoredScale, Expand, Shelf and Growth. Source evolution confirmed. Exact acceptance of each layout is open. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
 
 **Related** · [DESIGN-0003](DESIGN-0003.md) · [DESIGN-0004](DESIGN-0004.md) · [DESIGN-0005](DESIGN-0005.md) · [OBJ-0004](../docs/OBJ-0004.md) · [STOCK-0001](../docs/STOCK-0001.md) · [ANIM-0003](../docs/ANIM-0003.md) · [ANIM-0006](../docs/ANIM-0006.md) · [PROFILE-0006](../profiles/PROFILE-0006.md)

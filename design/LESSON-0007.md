@@ -10,8 +10,8 @@
 
 **Why it matters.** Generosity belongs on the intended axis. A short strike can coexist with deliberate dwell. LateUpdate has a 0.10 s approach, a wind-up ending at 0.24, contact at 0.29 and return from 0.52 to 0.67 s. These are phase boundaries, not one 0.30 s action.
 
-**Acceptance check.** 20 Dec feedback, B2 and World.cs 0.1.0, 0.1.2 and 0.1.3. Source confirms query-based clearance, not a fully simulated held body. Final contact alignment untested.
+**Acceptance check.** Sweep above short and tall customers, miss laterally, turn away during dwell and cross the counter lip. Watch the grip at impact and verify the dock centre stays fixed during the final pulse.
 
-**Evidence and limits.** Sweep above short and tall customers, miss laterally, turn away during dwell and cross the counter lip. Watch the grip at impact and verify the dock centre stays fixed during the final pulse. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
+**Evidence and limits.** 20 Dec feedback, B2 and World.cs 0.1.0, 0.1.2 and 0.1.3. Source confirms query-based clearance, not a fully simulated held body. Final contact alignment untested. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
 
 **Related** · [DESIGN-0003](DESIGN-0003.md) · [DESIGN-0005](DESIGN-0005.md) · [OBJ-0001](../docs/OBJ-0001.md) · [PHYS-0001](../docs/PHYS-0001.md) · [ANIM-0002](../docs/ANIM-0002.md) · [CUST-0004](../docs/CUST-0004.md) · [PROFILE-0001](../profiles/PROFILE-0001.md) · [PROFILE-0003](../profiles/PROFILE-0003.md)

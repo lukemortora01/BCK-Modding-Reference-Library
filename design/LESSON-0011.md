@@ -10,8 +10,8 @@
 
 **Why it matters.** A label can simplify navigation without changing the native DLC or time predicate. Prefer a permission scoped to the requested feature. Never persist a cosmetic elevation as order eligibility.
 
-**Acceptance check.** 19 Dec grouping decision. Source and native references confirm separate paths. Cross-mod rank leakage remains a risk to test.
+**Acceptance check.** Check existing configuration migration, an allowed viewer, a reserved breed, unavailable DLC and a later subscriber-only order by the same synthetic viewer.
 
-**Evidence and limits.** Check existing configuration migration, an allowed viewer, a reserved breed, unavailable DLC and a later subscriber-only order by the same synthetic viewer. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
+**Evidence and limits.** 19 Dec grouping decision. Source and native references confirm separate paths. Cross-mod rank leakage remains a risk to test. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
 
 **Related** · [DESIGN-0006](DESIGN-0006.md) · [CUST-0005](../docs/CUST-0005.md) · [CUST-0006](../docs/CUST-0006.md) · [LIVE-0002](../docs/LIVE-0002.md) · [LIVE-0004](../docs/LIVE-0004.md) · [PROFILE-0011](../profiles/PROFILE-0011.md) · [PROFILE-0015](../profiles/PROFILE-0015.md)

@@ -10,8 +10,8 @@
 
 **Why it matters.** Mirror the effective condition in the editor and the action. Retain disabled values for future use, while preventing inactive penalties. An optional menu hook needs a fallback if the consumer is absent.
 
-**Acceptance check.** 18 Dec requests and 0.1.3 source. Exact defaults and jam rules are local decisions. A successful combined test with other rating mods remains open.
+**Acceptance check.** Toggle parents without saving and verify the visible chain. Compare automatic arrival, chat rings and manual repair. With penalties off expect feedback without a deduction.
 
-**Evidence and limits.** Toggle parents without saving and verify the visible chain. Compare automatic arrival, chat rings and manual repair. With penalties off expect feedback without a deduction. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
+**Evidence and limits.** 18 Dec requests and 0.1.3 source. Exact defaults and jam rules are local decisions. A successful combined test with other rating mods remains open. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
 
 **Related** · [DESIGN-0005](DESIGN-0005.md) · [DESIGN-0006](DESIGN-0006.md) · [CUST-0003](../docs/CUST-0003.md) · [CUST-0004](../docs/CUST-0004.md) · [LIVE-0004](../docs/LIVE-0004.md) · [UI-0007](../docs/UI-0007.md) · [PROFILE-0011](../profiles/PROFILE-0011.md) · [PROFILE-0015](../profiles/PROFILE-0015.md)

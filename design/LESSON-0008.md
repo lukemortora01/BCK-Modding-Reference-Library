@@ -10,8 +10,8 @@
 
 **Why it matters.** Use one obvious primary navigation path and explain consequences near the control. A larger library may warrant search. A staged editor should preserve choices while a dependency temporarily hides them.
 
-**Acceptance check.** 17 Dec feedback confirms earlier navigation and control trials only. Source/Menu.cs in BurgiesModMenu 0.4.6 supersedes some earlier layout requests. Final build parity is untested.
+**Acceptance check.** Open an unconfigurable mod, change a dependency, show help at an edge, reset then cancel, and attempt Escape with dirty edits. Verify disabled rows cannot intercept input.
 
-**Evidence and limits.** Open an unconfigurable mod, change a dependency, show help at an edge, reset then cancel, and attempt Escape with dirty edits. Verify disabled rows cannot intercept input. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
+**Evidence and limits.** 17 Dec feedback confirms earlier navigation and control trials only. Source/Menu.cs in BurgiesModMenu 0.4.6 supersedes some earlier layout requests. Final build parity is untested. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
 
 **Related** · [DESIGN-0005](DESIGN-0005.md) · [DESIGN-0006](DESIGN-0006.md) · [UI-0005](../docs/UI-0005.md) · [UI-0006](../docs/UI-0006.md) · [UI-0007](../docs/UI-0007.md) · [UI-0008](../docs/UI-0008.md) · [PROFILE-0015](../profiles/PROFILE-0015.md)

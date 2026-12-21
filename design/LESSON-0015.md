@@ -10,8 +10,8 @@
 
 **Why it matters.** Separate what the player sees from the data later handlers consume. Trace detachment, serving, error feedback and cleanup before calling a new interaction complete.
 
-**Acceptance check.** [Four binary inspections](../investigation/ingredient-examples.md) identify exact plugin methods. Comparison only. No original design history, C# source, compatible build or successful combined run established.
+**Acceptance check.** Attach then detach a cup, break up a burger and interrupt a basket transfer. Check visible state, quantities, score and restored collision independently.
 
-**Evidence and limits.** Attach then detach a cup, break up a burger and interrupt a basket transfer. Check visible state, quantities, score and restored collision independently. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
+**Evidence and limits.** [Four binary inspections](../investigation/ingredient-examples.md) identify exact plugin methods. Comparison only. No original design history, C# source, compatible build or successful combined run established. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
 
 **Related** · [DESIGN-0003](DESIGN-0003.md) · [DESIGN-0006](DESIGN-0006.md) · [OBJ-0005](../docs/OBJ-0005.md) · [ING-0005](../docs/ING-0005.md) · [ARCH-0009](../docs/ARCH-0009.md) · [PROFILE-0005](../profiles/PROFILE-0005.md) · [PROFILE-0010](../profiles/PROFILE-0010.md)
