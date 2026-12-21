@@ -15,7 +15,7 @@ Open a record for the requirement, earlier approach, alternative, reason, accept
 | [LESSON-0009](LESSON-0009.md) | Bigger Burgies | Keep preparation and quantity legible together | Rejected competing marks |
 | [LESSON-0010](LESSON-0010.md) | Bell Tweaks | Show consequences only when they can occur | Conditional policy, live test pending |
 | [LESSON-0011](LESSON-0011.md) | Customer Skin Tweaks | Keep a cosmetic permission narrowly scoped | Grouping revision, permissions untested |
-| [LESSON-0012](LESSON-0012.md) | Order Queue | Preserve edits and distinguish priority from arrival order | Rejected pure FIFO, binary evidence |
+| [LESSON-0012](LESSON-0012.md) | Order Queue | Preserve edits and distinguish priority from arrival order | Rejected replacing native edits, binary evidence |
 | [LESSON-0013](LESSON-0013.md) | Bun Top QOL | Test pickup after granting placement permission | Positive report, isolated tests pending |
 | [LESSON-0014](LESSON-0014.md) | Fridge Expansion | Preserve identity across packaging and serving | Packaging revision, rendering untested |
 | [LESSON-0015](LESSON-0015.md) | Example mod comparison | Follow the object through the next action | General recommendation from binary comparisons |
