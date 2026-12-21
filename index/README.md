@@ -69,7 +69,7 @@
 
 ## Lookup contract
 
-For ingredients see the [ingredient routes](../docs/ingredients.md). Filter symbols by type ItemId, ChatCommandKeys, CookingFail, DeliveryFail or CriticalFail for numeric values in aliases.
+For ingredients see the [ingredient routes](../docs/ingredients.md) and [ingredients.json](ingredients.json). Filter entries by itemId or value. Each optional prefab or topping includes the registry key and resources.assets pathId. The optional contents field is the carton’s numeric ingredient ID. Omitted fields indicate no match in this selection. Filter symbols by type ItemId, ChatCommandKeys, CookingFail, DeliveryFail or CriticalFail for numeric values in aliases.
 
 For animation and sound see the [task catalogue](../docs/catalogue.md) and [audio.json](audio.json). Filter cues by cueId, soundId, aliases, clip key or uses[].caller. Stable cue IDs pair a reference ID and name. Numeric values and path IDs are build-specific. Playback routes follow [SFX-0001](../docs/SFX-0001.md). PROFILE entries are preliminary. Search by type and identifier across phases. A reused member keeps its first reference ID.
 
@@ -77,7 +77,7 @@ Search [references.json](references.json) by exact ID, then case-insensitive nam
 
 Schema version 1 uses unique string IDs, name and path strings, and string arrays for aliases, builds, evidence and related IDs. Empty builds mean no build assigned. Never interpret an empty list as universal compatibility.
 
-[symbols.json](symbols.json) contains 1154 native members across 155 declaring types for BCK-80c15acf. Each row has string fields build, assembly, namespace, type, kind, identifier, signature, alias and referenceId. Use an empty namespace only for verified global scope. Match exact case and signature including obfuscated names. One row per build, overload and linked reference. An empty search result means undocumented.
+[symbols.json](symbols.json) contains 1161 native members across 156 declaring types for BCK-80c15acf. Each row has string fields build, assembly, namespace, type, kind, identifier, signature, alias and referenceId. Use an empty namespace only for verified global scope. Match exact case and signature including obfuscated names. One row per build, overload and linked reference. An empty search result means undocumented.
 
 The alias summarises responsibility. Use referenceId to resolve behaviour and related systems in references.json. The token is the exact assembly metadata locator (06 MethodDef or 04 Field). The build key limits compatibility. Access records visibility. Method dispatch records the declaration flags, not the opcode at every call site. A plus separates nested types. Parameter types are ordered, with C# primitive aliases.
 
