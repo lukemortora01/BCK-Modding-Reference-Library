@@ -71,3 +71,10 @@ Owner decisions pending are review of the draft before any merge and [licensing 
 - [Six project defaults](../design/Design-Decisions.md) remain open. No further global approval is required to use the profiles as guidance. Approve each default only for the intended scope.
 - Leave capacity, freshness onset, recipe yield, heat stages, substitutions and penalties with the ingredient. Resolve receiver exclusivity, throw catches, hazard severity, skin access, command privileges and edit persistence per feature only when no counterpart or settled decision applies.
 - Compile selected [templates](../helpers/README.md) against the mod's actual target and references. No C# compiler available for this checkpoint. Exercise ownership, collisions, repeated callbacks, partial failure and teardown in game. Confirm the [worked plans](../examples/requests.md) against the latest relevant source before implementation.
+
+## Phase 11 handoff
+
+- Review [validation scope](validation.md) and draft PR #2. Owner approval is required for merging. Neither website publication nor a licence grant is included.
+- Decide the [split licence proposal](../docs/licensing.md) and [design defaults](../design/Design-Decisions.md) separately.
+- Follow [project setup](../docs/quick-start.md) in the intended host. Confirm actual model selection and a fresh read of P11-01. Host integration, compilation, in-game tests and usage savings are unverified.
+- Prioritise a known game release, a representative helper compile and [test record](../templates/testing.md) for pickup, docking and theme replacement before promoting any runtime claims.

@@ -2,7 +2,7 @@
 
 An **unofficial community modding reference** for Burgie's Cozy Kitchen. Independent of the game's developer and publisher. Native findings cover one [identified snapshot](compatibility/README.md). Examples and recommendations are labelled separately.
 
-[Contribution guide](CONTRIBUTING.md) · [Coverage](investigation/coverage.md) · [Retrieval exercises](investigation/retrieval.md) · [Proposed licensing](docs/licensing.md)
+[Contribution guide](CONTRIBUTING.md) · [Coverage](investigation/coverage.md) · [Retrieval exercises](investigation/retrieval.md) · [Validation report](investigation/validation.md) · [Proposed licensing](docs/licensing.md)
 
 [Beginner quick start](docs/quick-start.md) · [ChatGPT project setup](project-integration/README.md) · [Other tools](project-integration/environments.md)
 

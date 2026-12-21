@@ -42,5 +42,7 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | PROFILE | Complete | [22 profiles](../profiles/README.md), [common checks](../profiles/common.md) and [inheritance](../index/profiles.json) cover all requested roles. Runtime acceptance pending | 3, 5–10 |
 | Vocabulary and workflow | Complete | [Glossary](../index/glossary.md), [quick choices](../index/quick.md), [instructions](../AGENTS.md) and [seven worked requests](../examples/requests.md) | 10 |
 | HELPER | Partial | [Eight source templates](../helpers/README.md) documented. Build and lifecycle tests pending | 4, 8, 10 |
+| Documentation validation | Complete | [Report](validation.md), [six retrieval routes](retrieval.md) and [repeatable checks](../tools/validate.py). Static scope only | 11 |
+| Integration and contributions | Complete | [Project guidance](../project-integration/README.md), [quick start](../docs/quick-start.md), [compatibility register](../compatibility/README.md) and [templates](../CONTRIBUTING.md). Setup and owner decisions pending | 11 |
 
 Split rows as findings accumulate. Link each result by ID and keep unresolved checks in [outstanding work](outstanding.md).

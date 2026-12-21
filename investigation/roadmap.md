@@ -1,6 +1,6 @@
 # Investigation roadmap
 
-Phases 1–10 have static checkpoints. Later topics without confirmed numbering remain unassigned. Each phase begins with [state](state.md) and ends with updated state, [coverage](coverage.md), indexes, gaps and a checkpoint commit. Scope each investigation to a small reproducible example before expanding.
+Phases 1–11 have static checkpoints. Later topics without confirmed numbering remain unassigned. Each phase begins with [state](state.md) and ends with updated state, [coverage](coverage.md), indexes, gaps and a checkpoint commit. Scope each investigation to a small reproducible example before expanding.
 
 | Phase | Deliverable | Completion check |
 | --- | --- | --- |
@@ -14,6 +14,7 @@ Phases 1–10 have static checkpoints. Later topics without confirmed numbering 
 | 8. Reliability and compatibility | [Issue register](issues.md) and [standards](../docs/reliability.md) | Distinguish symptoms, attribution, mitigations and unrun tests across lifecycle boundaries |
 | 9. Design | [Principles and checks](../design/Design-Principles.md) and [lessons](../design/Lessons-Learned.md) | Separate observed behaviour, inferred rationale and pending defaults. Map checks to profiles and record gaps. |
 | 10. Implementation profiles and workflow | [Profiles](../profiles/README.md), [vocabulary](../index/glossary.md), [templates](../helpers/README.md) and [agent instructions](../AGENTS.md) | Resolve aliases and inheritance, check acceptance coverage, identify untested examples and pending decisions |
+| 11. Final validation | [Checks](validation.md), [community review](../CONTRIBUTING.md) and [integration](../project-integration/README.md) | Resolve six tasks from documentation, validate references and separate pending decisions from verified findings |
 
 Unassigned topics from the original proposal include remaining food, stock and evaluation variants, wider UI, live platform verification, further lesson capture, runtime repairs and validation of profiles and helpers. Retain these topics until their phase numbers are confirmed.
 

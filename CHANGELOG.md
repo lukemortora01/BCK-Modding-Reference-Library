@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.0 — 2026-12-21
+
+Phase 11 draft. Added [offline validation](investigation/validation.md), [six retrieval exercises](investigation/retrieval.md), [compatibility register](compatibility/README.md), [beginner setup](docs/quick-start.md), project instructions, six issue templates and review and testing checklists. Corrected shared-symbol lookup and expanded aliases. Retained 130 references, 22 profiles and 1,706 managed members. Licensing remains proposed. No game or mod changes.
+
 ## 0.10.0 — 2026-12-21
 
 Phase 10 draft. Consolidated 18 prior profiles and added standard ingredient, stock container, customer skin and livestream extension. Added [inheritance](index/profiles.json), [common checks](profiles/common.md), [glossary](index/glossary.md), [quick choices](index/quick.md), [agent workflow](AGENTS.md) and [seven worked requests](examples/requests.md). Moved five illustrative snippets into source files and added three [helper templates](helpers/README.md). All remain uncompiled and untested. 130 references, 1,706 unchanged native members. No mod changes or new runtime dependencies.
