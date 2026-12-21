@@ -21,11 +21,15 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | ANIM | Complete | [Twelve selected static recipes](../docs/catalogue.md) including dock, stock, grill, overlays and cleanup | 4 |
 | SFX | Complete | [Routes](../docs/SFX-0001.md), [selection](../docs/SFX-0002.md), [105 non-sentinel IDs](../index/audio.json), 104 matched pools and 103 IDs with mapped calls | 4 |
 | Animation and audio validation | Partial | [Open checks](outstanding.md) include pickup growth, bell timing, drop binding and live interruption | 4 and follow-up |
-| ING, STOCK and MECH | Planned | Preparation, replenishment and evaluation beyond the selected object paths | TBD |
-| UI, CUST and LIVE | Planned | Displays, customers and chat-driven orders | TBD |
+| ING physical lifecycle | Complete | [Seven representative routes](../docs/ingredients.md), [44 asset mappings](../index/ingredients.json), [board](../docs/ING-0002.md), [heat](../docs/ING-0003.md), [assembly](../docs/ING-0004.md) and prior disposal paths | 5 |
+| STOCK | Complete | [Seven sampled boxes](../docs/STOCK-0001.md), refill direction, customer and [fridge freshness](../docs/STOCK-0002.md) | 5 |
+| ING scoring | Complete | [Required and avoided checks](../docs/ING-0005.md), [complaints and star deductions](../docs/ING-0006.md), [random requests](../docs/ING-0007.md) | 5 |
+| Mod comparisons | Partial | [Four source packages](../docs/ING-0008.md), [four binary-only examples](ingredient-examples.md). Runtime interactions unknown | 5 |
+| UI, CUST and LIVE | Partial | [Ingredient rows](../docs/UI-0001.md), customer evaluation and [viewer parsing](../docs/LIVE-0001.md) only. Platform and broader systems remain open | 5 and follow-up |
+| MECH | Planned | Systems outside the representative routes | TBD |
 | DESIGN | Partial | [Observed implementation and hypotheses](../design/DESIGN-0001.md) | 3 and 9 |
 | LESSON and FIX | Planned | Corroborate lessons and reproduce issues | TBD |
-| PROFILE | Partial | [Seven drafts](../profiles/README.md) await validation | 3 and follow-up |
+| PROFILE | Partial | [Ten drafts](../profiles/README.md) await validation | 3, 5 and follow-up |
 | HELPER | Partial | [Two proposed patterns](../helpers/README.md) await compilation and lifecycle tests | 4 and follow-up |
 
 Split rows as findings accumulate. Link each result by ID and keep unresolved checks in [outstanding work](outstanding.md).

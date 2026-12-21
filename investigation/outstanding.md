@@ -10,7 +10,7 @@
 | Which loader is actually installed? | Compare local loader and Harmony hashes with the standalone and example packages | Avoid assuming package compatibility |
 | Are exact mod revisions available? | Match source and DLL versions. Seek Order Queue source and any available original example sources | Three packages checked for selected declarations only |
 | What did prior reports establish? | Reproduce individual observations or locate primary evidence without publishing private material | Keep historical leads unverified |
-| Which ordering rules apply? | Check the linked instructions against the target build and mode | No command semantics documented yet |
+| Which ordering rules apply? | Check the linked instructions against the target build and mode | [Native viewer parsing](../docs/LIVE-0001.md) is documented for one build. External instructions and live behaviour remain unverified |
 | Can runtime checks be reproduced? | Establish a test environment, build, enabled mods and expected outcomes | No tested claims yet |
 
 ## Phase 3 checks still needed
@@ -28,3 +28,11 @@ Owner decisions pending are review of the draft before any merge and [licensing 
 - Interrupt a return, carton transfer, sauce turn and delayed icon hide. Check callback counts and state after theme changes. Compare [test prompts](feedback.md).
 - Resolve FreezerCreak use, unmatched resource names, collision source bindings and cleaning spatial settings. Trace runtime-selected IDs and mixer attenuation. Verify startup silence and loop replacement during fade.
 - Compile and test both [helper candidates](../helpers/README.md) on the fingerprinted build before treating them as tested patterns.
+
+## Phase 5 checks still needed
+
+- Run the [onion acceptance test](../docs/ingredients.md) on the matching build. Compare raw and cooked returns, fresh food left on a stationary slot during customer change, cheese after fridge closure and two consecutive global resets.
+- Measure cooking timing, smoke, extinguishing and smash interruption under turbo and extractor. Verify other kitchens and runtime collider sizes.
+- Check alias collisions across languages, unsupported quantities, visible and remembered orders, Twitch queue changes, review text and actual rewards. An ingredient score is not proof of a currency award.
+- Compare the four source packages against installed binaries and each other. Check custom loose food ageing in Fridge Expansion and locate any later banana order code. Obtain original source for the four [compiled examples](ingredient-examples.md) if deeper attribution is needed.
+- Before implementing a new ingredient, settle capacity, allowed returns, state carryover, raw order eligibility, odds, substitutes, count limits and penalties using the [profiles](../profiles/README.md). No new project convention is assumed.

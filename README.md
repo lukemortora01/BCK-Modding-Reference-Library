@@ -17,6 +17,10 @@ Phase 3 covers [aim and input](docs/OBJ-0001.md), [pickup](docs/OBJ-0002.md), [d
 
 Find an effect by [ordinary action name](docs/catalogue.md), [receiver and branch](docs/SFX-0002.md) or [exact clip and caller](index/audio.json). Start with the [scale punch](docs/ANIM-0001.md) and [audio routes](docs/SFX-0001.md) before copying timing or pitch.
 
+## Ingredients, stock and preparation
+
+Start with [seven ingredient routes](docs/ingredients.md) and the [asset index](index/ingredients.json). Check [capacity](docs/STOCK-0001.md), [freshness](docs/STOCK-0002.md), [cooking](docs/ING-0003.md), [viewer requests](docs/LIVE-0001.md) and [evaluation](docs/ING-0005.md). Compare [ingredient mod source](docs/ING-0008.md) and [preliminary profiles](profiles/README.md) before implementing a variant.
+
 ## Library map
 
 | Need | Start here |

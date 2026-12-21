@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0 — 2026-12-21
+
+Phase 5 draft. Added [seven ingredient routes](docs/ingredients.md), eight ING, two STOCK, one LIVE, one UI and three preliminary PROFILE entries. Added 403 symbols while retaining all 758 earlier entries. [Ingredient metadata](index/ingredients.json) covers 44 IDs, 40 prefab records and 31 topping records. Compared four mod source packages and four binary-only examples. No gameplay tests or mod changes.
+
 ## 0.4.0 — 2026-12-21
 
 Phase 4 draft. Added [23 action lookups](docs/catalogue.md), twelve ANIM and nine SFX references, two proposed helpers and 331 symbol records. [Audio metadata](index/audio.json) maps 104 pools to 236 clip records and 103 cue IDs to 184 call associations. Preserved all 427 earlier symbol records. Static inspection only. No extracted media or mod changes.

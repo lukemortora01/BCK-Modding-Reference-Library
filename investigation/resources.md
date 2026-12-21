@@ -51,3 +51,18 @@ Matched the ZIP and Assembly-CSharp.dll to [ARCH-0001](../compatibility/ARCH-000
 ## Phase 4 update
 
 Rechecked ZIP, Assembly-CSharp.dll and DOTween.dll against [ARCH-0001](../compatibility/ARCH-0001.md). Inspected managed call operands, callbacks, field defaults, enum metadata, selected serialized objects and the ResourceManager audio registry. The [audio index](../index/audio.json) records strings and locators only. Check the method token and IL offset against the indicated AudioPlayer route. Shared branch instructions can occur under multiple IDs. The scan covers selected literal and manually resolved branches, without claiming all dynamic callers or serialized events. No playback or game execution.
+
+## Phase 5 update
+
+The ZIP and Assembly-CSharp.dll match [ARCH-0001](../compatibility/ARCH-0001.md). Reused the managed and serialized readers. Reconcile [asset keys](../index/ingredients.json) with ResourceManager 13, file 4. For stock descend level1 Transform children including inactive objects. For aliases and review keys see level1 LanguageManager 10097 and sharedassets1.assets TextAssets 755 and 753. The external command page was not used as build evidence.
+
+[Source comparison](../docs/ING-0008.md) package fingerprints use SHA-256 over the ZIP bytes. Versions are package labels. No claim of source-to-binary equivalence.
+
+| Package | SHA-256 |
+| --- | --- |
+| FridgeExpansion 0.5.7 | a6db55394bc92d92cc65e8319a0e7135e56fbdfe8f656491a3c4da730acad644 |
+| Bananas4Burgies 0.5.1 | b9af5900db7f72d7054965d70483b9c6846e59aea2bdd8fbfc7315db6f24395f |
+| MoreStock 0.3.5 | f8b6c9dba95c5772838fe521da6e306e2c8c9cb36338dd3f429fd43a977572c2 |
+| BiggerBurgies 0.4.5 | b4ca1ad4cb2828385dc2b72dd9aa9a12d831212153b52f9cc1627553f16fa673 |
+
+The [four additional examples](ingredient-examples.md) have separate DLL fingerprints and selected managed IL observations. No assemblies, mod source, proprietary assets or private discussions are included.
