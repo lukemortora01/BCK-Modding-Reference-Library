@@ -1968,6 +1968,353 @@
       "evidence": [
         "proposed"
       ]
+    },
+    {
+      "id": "UI-0003",
+      "name": "Panel ownership, Escape and window changes",
+      "aliases": [
+        "menu close",
+        "minimize",
+        "minimise",
+        "pause",
+        "focus",
+        "slider drawer"
+      ],
+      "related": [
+        "ARCH-0003",
+        "ANIM-0008",
+        "SFX-0007",
+        "UI-0002",
+        "OBJ-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0004",
+      "name": "Shop navigation, selection and item detail",
+      "aliases": [
+        "shop tablet",
+        "gamepad",
+        "price tag",
+        "tooltip placement",
+        "purchase"
+      ],
+      "related": [
+        "UI-0003",
+        "OBJ-0003",
+        "SFX-0007",
+        "ANIM-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0004.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0005",
+      "name": "Buttons, hover, tooltips and slider feedback",
+      "aliases": [
+        "ScaleOnHover",
+        "SliderHandleDot",
+        "TooltipHandler",
+        "tickbox",
+        "selection"
+      ],
+      "related": [
+        "UI-0004",
+        "ANIM-0008",
+        "SFX-0006",
+        "SFX-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0005.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0006",
+      "name": "Native options, defaults and persistence",
+      "aliases": [
+        "configuration",
+        "PlayerPrefs",
+        "reset controls",
+        "categories",
+        "VSync",
+        "toggle"
+      ],
+      "related": [
+        "UI-0003",
+        "UI-0005",
+        "LIVE-0003",
+        "ARCH-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0006.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0007",
+      "name": "Shared Mod Menu registration and draft lifecycle",
+      "aliases": [
+        "BurgiesModMenu",
+        "conditional visibility",
+        "reset",
+        "cancel",
+        "Done",
+        "restart",
+        "BepInEx"
+      ],
+      "related": [
+        "UI-0003",
+        "UI-0006",
+        "UI-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0007.md",
+      "evidence": [
+        "mod-source",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0008",
+      "name": "Layout, typography and mode colours",
+      "aliases": [
+        "palette",
+        "TMP",
+        "font",
+        "spacing",
+        "grid",
+        "CanvasScaler",
+        "panel width"
+      ],
+      "related": [
+        "UI-0003",
+        "UI-0005",
+        "UI-0006",
+        "UI-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0008.md",
+      "evidence": [
+        "native",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0009",
+      "name": "Customer panels, status banners and chat slots",
+      "aliases": [
+        "order monitor",
+        "waiting",
+        "customer information",
+        "chat display",
+        "stars"
+      ],
+      "related": [
+        "UI-0001",
+        "UI-0002",
+        "CUST-0002",
+        "LIVE-0002",
+        "ANIM-0009",
+        "SFX-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0009.md",
+      "evidence": [
+        "native",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "DESIGN-0002",
+      "name": "Material, geometry and lighting observations for Phase 9",
+      "aliases": [
+        "Standard shader",
+        "rounded corners",
+        "transparency",
+        "stock arrangement",
+        "packaging",
+        "outline",
+        "lighting"
+      ],
+      "related": [
+        "OBJ-0001",
+        "STOCK-0001",
+        "UI-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/DESIGN-0002.md",
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0013",
+      "name": "Native-style menu",
+      "aliases": [
+        "drawer",
+        "modal",
+        "panel animation"
+      ],
+      "related": [
+        "UI-0003",
+        "UI-0008",
+        "ANIM-0008",
+        "SFX-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0013.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0014",
+      "name": "Interactive interface",
+      "aliases": [
+        "keyboard",
+        "gamepad",
+        "hover",
+        "tooltip"
+      ],
+      "related": [
+        "UI-0004",
+        "UI-0005",
+        "ANIM-0010",
+        "SFX-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0014.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0015",
+      "name": "Configuration panel",
+      "aliases": [
+        "plugin settings",
+        "conditional controls",
+        "draft save"
+      ],
+      "related": [
+        "UI-0006",
+        "UI-0007",
+        "UI-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0015.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0016",
+      "name": "Ingredient icon integration",
+      "aliases": [
+        "order tile",
+        "badge",
+        "quantity",
+        "remembered order"
+      ],
+      "related": [
+        "UI-0001",
+        "UI-0009",
+        "ANIM-0009",
+        "PROFILE-0010"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0016.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0017",
+      "name": "Physical object opening a UI",
+      "aliases": [
+        "shop tablet",
+        "book",
+        "right-click",
+        "dock"
+      ],
+      "related": [
+        "OBJ-0001",
+        "OBJ-0003",
+        "ANIM-0002",
+        "UI-0003",
+        "UI-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0017.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0018",
+      "name": "Native-style physical presentation",
+      "aliases": [
+        "prop design",
+        "scale",
+        "packaging",
+        "translucency"
+      ],
+      "related": [
+        "DESIGN-0002",
+        "OBJ-0001",
+        "STOCK-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0018.md",
+      "evidence": [
+        "proposed"
+      ]
     }
   ]
 }

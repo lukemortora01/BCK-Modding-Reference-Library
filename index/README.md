@@ -79,8 +79,24 @@
 | LIVE-0004 | [Harmony overlaps across customer and order mods](../docs/LIVE-0004.md) | Order Queue, Bigger Burgies, Customer Catalogue, Customer Skin Tweaks, Bell Tweaks, Fridge Expansion, Bananas4Burgies | mod-source, proposed |
 | PROFILE-0011 | [Customer interaction and penalty checklist](../profiles/PROFILE-0011.md) | custom complaint, witness, rating penalty, customer skin | proposed |
 | PROFILE-0012 | [Viewer orders and ingredient extensions](../profiles/PROFILE-0012.md) | additional ingredients, custom command, queue preview, quantity, Harmony compatibility | proposed |
+| UI-0003 | [Panel ownership, Escape and window changes](../docs/UI-0003.md) | menu close, minimize, minimise, pause, focus, slider drawer | native, proposed |
+| UI-0004 | [Shop navigation, selection and item detail](../docs/UI-0004.md) | shop tablet, gamepad, price tag, tooltip placement, purchase | native, proposed |
+| UI-0005 | [Buttons, hover, tooltips and slider feedback](../docs/UI-0005.md) | ScaleOnHover, SliderHandleDot, TooltipHandler, tickbox, selection | native, proposed |
+| UI-0006 | [Native options, defaults and persistence](../docs/UI-0006.md) | configuration, PlayerPrefs, reset controls, categories, VSync, toggle | native, proposed |
+| UI-0007 | [Shared Mod Menu registration and draft lifecycle](../docs/UI-0007.md) | BurgiesModMenu, conditional visibility, reset, cancel, Done, restart, BepInEx | mod-source, proposed |
+| UI-0008 | [Layout, typography and mode colours](../docs/UI-0008.md) | palette, TMP, font, spacing, grid, CanvasScaler, panel width | native, observed, proposed |
+| UI-0009 | [Customer panels, status banners and chat slots](../docs/UI-0009.md) | order monitor, waiting, customer information, chat display, stars | native, observed, proposed |
+| DESIGN-0002 | [Material, geometry and lighting observations for Phase 9](../design/DESIGN-0002.md) | Standard shader, rounded corners, transparency, stock arrangement, packaging, outline, lighting | native, inferred, proposed |
+| PROFILE-0013 | [Native-style menu](../profiles/PROFILE-0013.md) | drawer, modal, panel animation | proposed |
+| PROFILE-0014 | [Interactive interface](../profiles/PROFILE-0014.md) | keyboard, gamepad, hover, tooltip | proposed |
+| PROFILE-0015 | [Configuration panel](../profiles/PROFILE-0015.md) | plugin settings, conditional controls, draft save | proposed |
+| PROFILE-0016 | [Ingredient icon integration](../profiles/PROFILE-0016.md) | order tile, badge, quantity, remembered order | proposed |
+| PROFILE-0017 | [Physical object opening a UI](../profiles/PROFILE-0017.md) | shop tablet, book, right-click, dock | proposed |
+| PROFILE-0018 | [Native-style physical presentation](../profiles/PROFILE-0018.md) | prop design, scale, packaging, translucency | proposed |
 
 ## Lookup contract
+
+See [UI and visual routes](../docs/ui.md) and [visuals.json](visuals.json). Match objects[].mesh and material to pathId in meshes and materials. Scene component IDs refer to level1. Mesh, material, shader, texture and font IDs refer to resources.assets. Rotations are local quaternions in XYZW order. Image colours are floats and label color32 is RGBA bytes.
 
 See [customer routes](../docs/customers.md) and [customers.json](customers.json). Search by breed or name, then inspect times by season and compare outfit exclusions and ignored failure IDs with the enum aliases in symbols.json.
 
@@ -92,7 +108,7 @@ Search [references.json](references.json) by exact ID, then case-insensitive nam
 
 Schema version 1 uses unique string IDs, name and path strings, and string arrays for aliases, builds, evidence and related IDs. Empty builds mean no build assigned. Never interpret an empty list as universal compatibility.
 
-[symbols.json](symbols.json) contains 1529 native members across 198 declaring types for BCK-80c15acf. Each row has string fields build, assembly, namespace, type, kind, identifier, signature, alias and referenceId. Use an empty namespace only for verified global scope. Match exact case and signature including obfuscated names. One row per build, overload and linked reference. An empty search result means undocumented.
+[symbols.json](symbols.json) contains 1678 native members across 203 declaring types for BCK-80c15acf. Each row has string fields build, assembly, namespace, type, kind, identifier, signature, alias and referenceId. Use an empty namespace only for verified global scope. Match exact case and signature including obfuscated names. One row per build, overload and linked reference. An empty search result means undocumented.
 
 The alias summarises responsibility. Use referenceId to resolve behaviour and related systems in references.json. The token is the exact assembly metadata locator (06 MethodDef or 04 Field). The build key limits compatibility. Access records visibility. Method dispatch records the declaration flags, not the opcode at every call site. A plus separates nested types. Parameter types are ordered, with C# primitive aliases.
 

@@ -25,6 +25,10 @@ Start with [seven ingredient routes](docs/ingredients.md) and the [asset index](
 
 Start with the [customer guide](docs/customers.md) and [breed and outfit index](index/customers.json). For mod development check [Harmony overlaps](docs/LIVE-0004.md), [customer penalties](profiles/PROFILE-0011.md) and [order extensions](profiles/PROFILE-0012.md).
 
+## UI, configuration and visual presentation
+
+Start with the [UI guide](docs/ui.md). Compare [native settings](docs/UI-0006.md) with [Shared Mod Menu registration](docs/UI-0007.md). Find [layout values](docs/UI-0008.md), [object and lighting samples](design/DESIGN-0002.md) and [visual metadata](index/visuals.json).
+
 ## Library map
 
 | Need | Start here |
