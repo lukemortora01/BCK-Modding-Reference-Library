@@ -1,0 +1,15 @@
+# PROFILE-0001 — Holdable object
+
+**Preliminary proposal.** Choose fixed or derived yaw and a local hand offset. Preserve base pickup guards, withdraw from the prior owner and account for main collider delay. Pair release and destruction with joint, layer, hand and subscription cleanup.
+
+## Acceptance scenario to run
+
+Pick up twice in both control modes, obstruct movement and reset mid-hold. Check one held object and no stale hand state.
+
+Keep feedback choices open pending the [Phase 4 investigation](../investigation/feedback.md).
+
+## Scope and retrieval
+
+[BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
+
+Search terms include pickup, hand pose. See [OBJ-0002](../docs/OBJ-0002.md), [PHYS-0001](../docs/PHYS-0001.md), [OBJ-0003](../docs/OBJ-0003.md).
