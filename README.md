@@ -4,6 +4,8 @@ An **unofficial community modding reference** for Burgie's Cozy Kitchen. Indepen
 
 [Contribution guide](CONTRIBUTING.md) · [Coverage](investigation/coverage.md) · [Retrieval exercises](investigation/retrieval.md) · [Proposed licensing](docs/licensing.md)
 
+[Beginner quick start](docs/quick-start.md) · [ChatGPT project setup](project-integration/README.md) · [Other tools](project-integration/environments.md)
+
 ## Build a feature
 
 Describe the action in ordinary language. Use [quick choices](index/quick.md) or the [glossary](index/glossary.md), combine [profiles](profiles/README.md) and check [worked requests](examples/requests.md). [Agent instructions](AGENTS.md) and [C# templates](helpers/README.md) are independent of any AI provider.

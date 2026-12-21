@@ -26,3 +26,5 @@ Include the game version or explicit unknown, affected IDs, evidence location, [
 2. Check affected profiles, alternative implementations, rejected approaches and users of the same hook. Keep approvals within their stated scope.
 3. Run the repository checks and inspect rendered Markdown, file provenance and the complete diff. Treat examples as untested until supported. Use the [pull request checklist](.github/pull_request_template.md).
 4. Request revisions for ambiguous claims or missing rights. Leave the draft open for owner review. Issue templates are also usable as ordinary Markdown before they reach the default branch.
+
+Run `python3 tools/validate.py` from the repository root with Python 3.9 or later. The [validator](tools/validate.py) uses the standard library and reads repository files only. Inspect any failure before submitting.

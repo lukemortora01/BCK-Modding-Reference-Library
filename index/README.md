@@ -167,7 +167,7 @@ Schema version 1 uses unique string IDs, name and path strings, and string array
 
 [symbols.json](symbols.json) contains 1706 indexed members across 210 declaring types for BCK-80c15acf. Each row has string fields build, assembly, namespace, type, kind, identifier, signature, alias and referenceId. Use an empty namespace only for verified global scope. Match exact case and signature including obfuscated names. One row per build, overload and linked reference. An empty search result means undocumented.
 
-The alias summarises responsibility. Use referenceId to resolve behaviour and related systems in references.json. The token is the exact assembly metadata locator (06 MethodDef or 04 Field). The build key limits compatibility. Access records visibility. Method dispatch records the declaration flags, not the opcode at every call site. A plus separates nested types. Parameter types are ordered, with C# primitive aliases.
+The alias may name a broader system or the first page that indexed the member. Search the declaring type and identifier to find shared members even when the current page ID has no symbol rows. Use referenceId to resolve behaviour and related systems in references.json. The token is the exact assembly metadata locator (06 MethodDef or 04 Field). The build key limits compatibility. Access records visibility. Method dispatch records the declaration flags, not the opcode at every call site. A plus separates nested types. Parameter types are ordered, with C# primitive aliases.
 
 For example, filter by identifier NFNJMPDLJLG and compare SeasonDetector with SeasonModelSpawner. For a task such as door refill, search alias text first. From the repository root in PowerShell run
 
