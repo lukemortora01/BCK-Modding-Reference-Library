@@ -3,6 +3,7 @@
 <One-sentence answer and scope>
 
 - Aliases and search terms
+- [Eligibility](../docs/source-eligibility.md), origin, implementation, permitted scope and approval basis for each claim
 - Build or revision and verification labels
 - Dependencies and related IDs with relative links
 

@@ -7,6 +7,7 @@ Use `investigation/phase-1-foundation` while PR #2 is pending. After merge verif
 | Need | Open |
 | --- | --- |
 | Revision, rules, supported build | `investigation/state.md`, `AGENTS.md`, `compatibility/README.md` |
+| Before choosing sources | `docs/source-eligibility.md`, `investigation/source-exclusions.md` |
 | Ordinary words | `index/quick.md`, `index/glossary.md` |
 | Exact page | Filter `index/references.json` by name, alias or ID. Resolve path from index/ |
 | Behaviour checklist | `profiles/common.md`, `profiles/README.md`, `index/profiles.json` |

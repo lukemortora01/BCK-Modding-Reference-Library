@@ -1,5 +1,7 @@
 # Contributing a finding
 
+Before research, apply [source eligibility](docs/source-eligibility.md) and the [permanent exclusions](investigation/source-exclusions.md). Third-party mods are out of scope without prior explicit owner approval of the implementation and purpose. For each finding give the source class, implementation, revision, locator, eligibility basis and scope. Do not submit excluded material or derived comparisons. Preserve independent project evidence.
+
 1. Check [coverage](investigation/coverage.md) and search [the index](index/README.md). Add evidence to an existing ID where possible.
 2. Branch from the relevant base. Copy the [reference template](templates/reference.md) into the appropriate section. Keep one independently useful subject per page.
 3. Give each claim an evidence label and a reproducible locator. Document a counterexample or an untested edge case. Distinguish expected outcomes from actual results.
@@ -22,7 +24,7 @@ Include the game version or explicit unknown, affected IDs, evidence location, [
 
 ## Maintainer review
 
-1. Match the build and reproduce the cited lookup independently. Separate the reported symptom from its attribution. Ask for stronger evidence or narrow the claim where necessary.
+1. Verify provenance and scoped approval before reviewing an implementation. Trace aliases, inherited checks and related recommendations. Match the build and reproduce the cited lookup independently. Separate the reported symptom from its attribution. Ask for stronger evidence or narrow the claim where necessary.
 2. Check affected profiles, alternative implementations, rejected approaches and users of the same hook. Keep approvals within their stated scope.
 3. Run the repository checks and inspect rendered Markdown, file provenance and the complete diff. Treat examples as untested until supported. Use the [pull request checklist](.github/pull_request_template.md).
 4. Request revisions for ambiguous claims or missing rights. Leave the draft open for owner review. Issue templates are also usable as ordinary Markdown before they reach the default branch.

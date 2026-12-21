@@ -1,5 +1,7 @@
 # Resource inventory
 
+Apply the [source policy](../docs/source-eligibility.md) and [exclusion register](source-exclusions.md) before using any revision. This inventory records eligibility for the project’s own work and independent native or framework evidence. Availability alone does not authorise new sources.
+
 Checked 2026-12-21 by listing archives and reading selected metadata. Inputs remain outside GitHub. Availability in another workspace must be checked again.
 
 ## Phase 1 inventory at intake

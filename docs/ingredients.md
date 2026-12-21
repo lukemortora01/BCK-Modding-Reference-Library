@@ -18,8 +18,10 @@
 2. Follow [board](ING-0002.md), [grill or pan](ING-0003.md) and [freshness](STOCK-0002.md). Then check [admission and sauce rules](ING-0004.md) and [stack geometry](OBJ-0005.md). Account for each change of object identity.
 3. Compare [random](ING-0007.md) and [viewer](LIVE-0001.md) requests. Check the [icon](UI-0001.md), [evaluator](ING-0005.md) and [rating](ING-0006.md) separately. A displayed ingredient is not evidence of a working score rule.
 4. For discarded items trace [trash, explosion, paper and reset](PHYS-0003.md), [shrink and disposal](ANIM-0012.md) and [room replacement](ARCH-0006.md). Test closed cover and deadzone separately. Do not register every impact as a splatter.
-5. Build from [stocked](../profiles/PROFILE-0008.md), [cookable](../profiles/PROFILE-0009.md) and [orderable](../profiles/PROFILE-0010.md) profiles. Compare [source implementations](ING-0008.md) only for the relevant variant.
+5. Start with [standard ingredient](../profiles/PROFILE-0019.md). Add [stock container](../profiles/PROFILE-0020.md), [choppable](../profiles/PROFILE-0008.md), [cookable](../profiles/PROFILE-0009.md) and [orderable](../profiles/PROFILE-0010.md) profiles. Compare [project-owned implementations](ING-0008.md) only for the relevant variant.
 
 ## Proposed end-to-end acceptance test
+
+Use [LESSON-0015](../design/LESSON-0015.md) to distinguish preparation requirements from the onion-family capacity rule.
 
 In a clean test kitchen log IDs and active counts at each transition. Take one onion, return it, take again, cut, grill to 34, assemble and serve against a matching request with all other requirements satisfied. Check exactly one stock decrement, one playable portion, no stale slot, one topping and no missing-onion failure. Repeat with 13, then 35, then an avoided onion. Separately discard the loose portion, clean a tomato spill and switch themes mid-transfer. Confirm inventory recovery, no duplicate callbacks and no retained audio. Record build, mode, unlocks and mod set. No test here has been executed.

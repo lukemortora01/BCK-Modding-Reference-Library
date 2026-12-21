@@ -19,6 +19,8 @@ Use a short descriptive filename prefixed by ID. Put technical entries in docs, 
 
 ## Evidence per claim
 
+First establish [source eligibility](source-eligibility.md). Record origin and authority alongside each locator. No verification label overrides an exclusion. Unknown provenance cannot support published implementation advice.
+
 | Label | Required evidence and limits |
 | --- | --- |
 | native | Direct code or asset inspection. Give build hash and exact member or container and object locator. State which source was inspected. |

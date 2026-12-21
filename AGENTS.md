@@ -1,5 +1,9 @@
 # Working on BCK-MRL
 
+## Screen evidence before use
+
+Read [source eligibility](docs/source-eligibility.md) and the [permanent register](investigation/source-exclusions.md) before selecting inputs. This also applies to historical branches, summaries, source comparisons, examples and inherited guidance. Never request, retrieve or investigate permanently excluded material. Third-party mods require explicit owner approval for the specific implementation and scope. An upload is not approval. Preserve independent native and project evidence, including Fridge Expansion. Stop using uncertain findings until provenance is resolved. Record the basis of each claim and trace affected dependencies.
+
 ## Investigation and library changes
 
 1. Begin every phase by reading [state](investigation/state.md) on the active investigation branch. Check the checkpoint, build hashes, scope, [coverage](investigation/coverage.md) and [open questions](investigation/outstanding.md). Stop at the requested phase boundary.

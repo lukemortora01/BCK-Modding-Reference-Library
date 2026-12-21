@@ -7,6 +7,8 @@
 
 ## Review
 
+- [ ] Origin, eligibility and any scoped approvals are documented. I checked the exclusion register and traced downstream uses.
+
 - [ ] Stable IDs, related links, evidence, build scope and both indexes agree.
 - [ ] Profiles, aliases, coverage and changelog updated where relevant.
 - [ ] Validation results recorded. No gameplay claim rests on static checks.
