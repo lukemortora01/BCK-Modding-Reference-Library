@@ -28,16 +28,39 @@
 | PROFILE-0005 | [Stackable object](../profiles/PROFILE-0005.md) | content, height | proposed |
 | PROFILE-0006 | [Ingredient container](../profiles/PROFILE-0006.md) | stock, refill, sauce | proposed |
 | PROFILE-0007 | [Floor hazard](../profiles/PROFILE-0007.md) | spill, slip, cleanup | proposed |
+| ANIM-0001 | [Item scale punch and tween conventions](../docs/ANIM-0001.md) | scale bounce, PunchAnim, elasticity, native helper | native, proposed |
+| ANIM-0002 | [Tablet docking and onion sack landing](../docs/ANIM-0002.md) | dock scale bounce, shop tablet return, onion sack bounce, undock | native, proposed |
+| ANIM-0003 | [Stock withdrawal, restoration and container punch](../docs/ANIM-0003.md) | pickup scale grow, return shrink, stock bounce, onion pickup, bun pickup | native, proposed |
+| ANIM-0004 | [Grill landing and cook-state changes](../docs/ANIM-0004.md) | patty placement, grill scale bounce, cooking, burning | native, proposed |
+| ANIM-0005 | [Chopping and dish placement](../docs/ANIM-0005.md) | cutting board, back pieces, ingredient placement bounce, stack punch | native, proposed |
+| ANIM-0006 | [Cardbox opening and arcing refill](../docs/ANIM-0006.md) | stock transfer, onion sack interaction, bulk refill, lid rotation | native, proposed |
+| ANIM-0007 | [Spawn growth, throw motion and sauce rotation](../docs/ANIM-0007.md) | grow from zero, throw animation, sauce pour, return arc | native, proposed |
+| ANIM-0008 | [Shop, options and restock overlays](../docs/ANIM-0008.md) | menu open, menu close, shop tablet UI, restock screen, panel slide | native, proposed |
+| ANIM-0009 | [Ingredient icon appearance and delayed hide](../docs/ANIM-0009.md) | ingredient display, quantity icon, popSeq, Hide(false), FEGAGKGPNJL | native, inferred, proposed |
+| ANIM-0010 | [Button press, hover and positional rejection](../docs/ANIM-0010.md) | click pulse, tickbox, slider, hover growth, positional bounce, fence | native, proposed |
+| ANIM-0011 | [Customer expressions and bell animation](../docs/ANIM-0011.md) | happy, angry, disappointed, BellPlayingAnim | native, proposed |
+| ANIM-0012 | [Splatter growth, paper crumple and disposal](../docs/ANIM-0012.md) | mess appearance, cleaning, paper punch, trash shrink | native, proposed |
+| SFX-0001 | [Audio lookup and playback](../docs/SFX-0001.md) | SoundId, pitch, volume, spatial audio, loop stop, startup silence | native, proposed |
+| SFX-0002 | [Which interaction plays which sound](../docs/SFX-0002.md) | bun pickup, onion pickup, onion sack, tablet dock, drop, cleaning song, tickbox | native, proposed |
+| SFX-0003 | [Bell, cooking, fire and switches](../docs/SFX-0003.md) | Bell, Cleaning, PotBoil, PanFry, PanFryLoud, PanFrySoft, PanFireStart, PanFireLoop, PanFireStop, Fireball, StoveOn, StoveOff, SwitchOn, SwitchOff | native, proposed |
+| SFX-0004 | [Storage, surfaces and chopping](../docs/SFX-0004.md) | GetFromWoodCounter, PutOnMetalCounter, GetFromMetalCounter, PutOnStorage, GetFromStorage, PutOnFryingPan, GetFromFryingPan, CookState, TapWater, PutOnDishrack, GetFromDishrack, CuttingBoard | native, proposed |
+| SFX-0005 | [Doors, fence, coins, trash and sauce](../docs/SFX-0005.md) | FreezerOpen, FreezerClose, FreezerCreak, FenceOpen, FenceClose, FenceTryOpen, CoinGetSmall, CoinGetMid, CoinGetBig, CoinPutSmall, CoinPutMid, TrashUse, TrashOpen, TrashClose, SplashSauce | native, proposed |
+| SFX-0006 | [Customers, interface controls and seasons](../docs/SFX-0006.md) | CustomerHappy, CustomerDisappoint, CustomerAngry, CustomerTalk, CustomerLeave, UIClick, ToggleSnap, UIToggleOff, UIClickSelectable, UISliderTick, UITwitchConnected, UITwitchError, HeadHit, WolfHowl, ChristmasBells, DungeonGrowl | native, proposed |
+| SFX-0007 | [Drinks, throws, options and shop](../docs/SFX-0007.md) | DrinkPour, DrinkSuddenlyStopped, DrinkKick, DrinkStretch, DrinkDoorOpen, DrinkDoorClose, SoftWhoosh, UICameraSwitch, UIOptionsOn, UIOptionsOff, TabletOn, TabletOff, TabletForward, TabletBack, TabletError, TabletHover | native, proposed |
+| SFX-0008 | [Popups, dialogue, cleaning and warehouse](../docs/SFX-0008.md) | PopOn, PopOff, TypingEnd, TextScroll, PaperAbsorb, SauceSplat, ResetBoxBreak, ResetBoxPunch, OpenDoorWarehouse, WhooshDoorWarehouse, CloseDoorWarehouse, FreezerSlideDoorOpen, FreezerSlideDoorClose, DrawerOpen, DrawerClose | native, proposed |
+| SFX-0009 | [Collectibles, dungeon and crossbow](../docs/SFX-0009.md) | CardOnAlbum, AlbumOpen, AlbumClose, AlbumPage, BoosterOpen, PopClick, WiltCheese, SplashDungeonRiver, DarkKnightVoice, DarkKnightMove, SeasonSwitcherNormal, SeasonSwitcherHalloween, SeasonSwitcherDungeonOn, SeasonSwitcherDungeonOff, ArrowBounce, ArrowStick, CrossbowShoot | native, proposed |
+| HELPER-0001 | [Cancellable visual punch](../helpers/HELPER-0001.md) | owned tween, scale reset, repeat landing | proposed |
+| HELPER-0002 | [Guarded storage sound](../helpers/HELPER-0002.md) | safe audio, pickup sound, active source | proposed |
 
 ## Lookup contract
 
-For Phase 3, see the [Phase 4 feedback handoff](../investigation/feedback.md) for animation and sound call sites. PROFILE entries are preliminary. Search by type and identifier across phases. A reused member keeps its first reference ID.
+For animation and sound see the [task catalogue](../docs/catalogue.md) and [audio.json](audio.json). Filter cues by cueId, soundId, aliases, clip key or uses[].caller. Stable cue IDs pair a reference ID and name. Numeric values and path IDs are build-specific. Playback routes follow [SFX-0001](../docs/SFX-0001.md). PROFILE entries are preliminary. Search by type and identifier across phases. A reused member keeps its first reference ID.
 
 Search [references.json](references.json) by exact ID, then case-insensitive name or alias. Paths resolve from this directory. Filter builds before following related IDs. Evidence lists the [labels](../docs/standards.md) present on the page. Read individual claims for scope.
 
 Schema version 1 uses unique string IDs, name and path strings, and string arrays for aliases, builds, evidence and related IDs. Empty builds mean no build assigned. Never interpret an empty list as universal compatibility.
 
-[symbols.json](symbols.json) contains 427 native members across 75 declaring types for BCK-80c15acf. Each row has string fields build, assembly, namespace, type, kind, identifier, signature, alias and referenceId. Use an empty namespace only for verified global scope. Match exact case and signature including obfuscated names. One row per build, overload and linked reference. An empty search result means undocumented.
+[symbols.json](symbols.json) contains 758 native members across 135 declaring types for BCK-80c15acf. Each row has string fields build, assembly, namespace, type, kind, identifier, signature, alias and referenceId. Use an empty namespace only for verified global scope. Match exact case and signature including obfuscated names. One row per build, overload and linked reference. An empty search result means undocumented.
 
 The alias summarises responsibility. Use referenceId to resolve behaviour and related systems in references.json. The token is the exact assembly metadata locator (06 MethodDef or 04 Field). The build key limits compatibility. Access records visibility. Method dispatch records the declaration flags, not the opcode at every call site. A plus separates nested types. Parameter types are ordered, with C# primitive aliases.
 
@@ -49,4 +72,4 @@ $symbols | Where-Object { $_.alias -match 'door refill' } |
     Select-Object type, signature, token, referenceId
 ```
 
-Keep both JSON files and this table in sync. Check paths, IDs and related links before publishing. See [coverage](../investigation/coverage.md) for planned areas.
+Keep all JSON files and this table in sync. Check paths, IDs and related links before publishing. See [coverage](../investigation/coverage.md) for planned areas.

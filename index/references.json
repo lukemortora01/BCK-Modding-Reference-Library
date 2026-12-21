@@ -615,6 +615,620 @@
       "evidence": [
         "proposed"
       ]
+    },
+    {
+      "id": "ANIM-0001",
+      "name": "Item scale punch and tween conventions",
+      "aliases": [
+        "scale bounce",
+        "PunchAnim",
+        "elasticity",
+        "native helper"
+      ],
+      "related": [
+        "OBJ-0003",
+        "ARCH-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0002",
+      "name": "Tablet docking and onion sack landing",
+      "aliases": [
+        "dock scale bounce",
+        "shop tablet return",
+        "onion sack bounce",
+        "undock"
+      ],
+      "related": [
+        "OBJ-0003",
+        "ANIM-0001",
+        "ANIM-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0003",
+      "name": "Stock withdrawal, restoration and container punch",
+      "aliases": [
+        "pickup scale grow",
+        "return shrink",
+        "stock bounce",
+        "onion pickup",
+        "bun pickup"
+      ],
+      "related": [
+        "OBJ-0004",
+        "ANIM-0001",
+        "ANIM-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0004",
+      "name": "Grill landing and cook-state changes",
+      "aliases": [
+        "patty placement",
+        "grill scale bounce",
+        "cooking",
+        "burning"
+      ],
+      "related": [
+        "OBJ-0005",
+        "ANIM-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0004.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0005",
+      "name": "Chopping and dish placement",
+      "aliases": [
+        "cutting board",
+        "back pieces",
+        "ingredient placement bounce",
+        "stack punch"
+      ],
+      "related": [
+        "OBJ-0005",
+        "ANIM-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0005.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0006",
+      "name": "Cardbox opening and arcing refill",
+      "aliases": [
+        "stock transfer",
+        "onion sack interaction",
+        "bulk refill",
+        "lid rotation"
+      ],
+      "related": [
+        "OBJ-0004",
+        "ANIM-0002",
+        "ANIM-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0006.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0007",
+      "name": "Spawn growth, throw motion and sauce rotation",
+      "aliases": [
+        "grow from zero",
+        "throw animation",
+        "sauce pour",
+        "return arc"
+      ],
+      "related": [
+        "PHYS-0001",
+        "OBJ-0006",
+        "ANIM-0003",
+        "ANIM-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0007.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0008",
+      "name": "Shop, options and restock overlays",
+      "aliases": [
+        "menu open",
+        "menu close",
+        "shop tablet UI",
+        "restock screen",
+        "panel slide"
+      ],
+      "related": [
+        "ARCH-0003",
+        "ARCH-0006",
+        "OBJ-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0008.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0009",
+      "name": "Ingredient icon appearance and delayed hide",
+      "aliases": [
+        "ingredient display",
+        "quantity icon",
+        "popSeq",
+        "Hide(false)",
+        "FEGAGKGPNJL"
+      ],
+      "related": [
+        "ARCH-0008",
+        "ANIM-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0009.md",
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0010",
+      "name": "Button press, hover and positional rejection",
+      "aliases": [
+        "click pulse",
+        "tickbox",
+        "slider",
+        "hover growth",
+        "positional bounce",
+        "fence"
+      ],
+      "related": [
+        "OBJ-0001",
+        "ANIM-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0010.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0011",
+      "name": "Customer expressions and bell animation",
+      "aliases": [
+        "happy",
+        "angry",
+        "disappointed",
+        "BellPlayingAnim"
+      ],
+      "related": [
+        "OBJ-0006",
+        "ARCH-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0011.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0012",
+      "name": "Splatter growth, paper crumple and disposal",
+      "aliases": [
+        "mess appearance",
+        "cleaning",
+        "paper punch",
+        "trash shrink"
+      ],
+      "related": [
+        "PHYS-0003",
+        "ANIM-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0012.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0001",
+      "name": "Audio lookup and playback",
+      "aliases": [
+        "SoundId",
+        "pitch",
+        "volume",
+        "spatial audio",
+        "loop stop",
+        "startup silence"
+      ],
+      "related": [
+        "ARCH-0007",
+        "ANIM-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0002",
+      "name": "Which interaction plays which sound",
+      "aliases": [
+        "bun pickup",
+        "onion pickup",
+        "onion sack",
+        "tablet dock",
+        "drop",
+        "cleaning song",
+        "tickbox"
+      ],
+      "related": [
+        "SFX-0001",
+        "ANIM-0002",
+        "ANIM-0003",
+        "ANIM-0004",
+        "ANIM-0012"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0003",
+      "name": "Bell, cooking, fire and switches",
+      "aliases": [
+        "Bell",
+        "Cleaning",
+        "PotBoil",
+        "PanFry",
+        "PanFryLoud",
+        "PanFrySoft",
+        "PanFireStart",
+        "PanFireLoop",
+        "PanFireStop",
+        "Fireball",
+        "StoveOn",
+        "StoveOff",
+        "SwitchOn",
+        "SwitchOff"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "ANIM-0004",
+        "ANIM-0011"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0004",
+      "name": "Storage, surfaces and chopping",
+      "aliases": [
+        "GetFromWoodCounter",
+        "PutOnMetalCounter",
+        "GetFromMetalCounter",
+        "PutOnStorage",
+        "GetFromStorage",
+        "PutOnFryingPan",
+        "GetFromFryingPan",
+        "CookState",
+        "TapWater",
+        "PutOnDishrack",
+        "GetFromDishrack",
+        "CuttingBoard"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "ANIM-0003",
+        "ANIM-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0004.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0005",
+      "name": "Doors, fence, coins, trash and sauce",
+      "aliases": [
+        "FreezerOpen",
+        "FreezerClose",
+        "FreezerCreak",
+        "FenceOpen",
+        "FenceClose",
+        "FenceTryOpen",
+        "CoinGetSmall",
+        "CoinGetMid",
+        "CoinGetBig",
+        "CoinPutSmall",
+        "CoinPutMid",
+        "TrashUse",
+        "TrashOpen",
+        "TrashClose",
+        "SplashSauce"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "ANIM-0010",
+        "ANIM-0012"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0005.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0006",
+      "name": "Customers, interface controls and seasons",
+      "aliases": [
+        "CustomerHappy",
+        "CustomerDisappoint",
+        "CustomerAngry",
+        "CustomerTalk",
+        "CustomerLeave",
+        "UIClick",
+        "ToggleSnap",
+        "UIToggleOff",
+        "UIClickSelectable",
+        "UISliderTick",
+        "UITwitchConnected",
+        "UITwitchError",
+        "HeadHit",
+        "WolfHowl",
+        "ChristmasBells",
+        "DungeonGrowl"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "ANIM-0010",
+        "ANIM-0011"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0006.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0007",
+      "name": "Drinks, throws, options and shop",
+      "aliases": [
+        "DrinkPour",
+        "DrinkSuddenlyStopped",
+        "DrinkKick",
+        "DrinkStretch",
+        "DrinkDoorOpen",
+        "DrinkDoorClose",
+        "SoftWhoosh",
+        "UICameraSwitch",
+        "UIOptionsOn",
+        "UIOptionsOff",
+        "TabletOn",
+        "TabletOff",
+        "TabletForward",
+        "TabletBack",
+        "TabletError",
+        "TabletHover"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "ANIM-0007",
+        "ANIM-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0007.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0008",
+      "name": "Popups, dialogue, cleaning and warehouse",
+      "aliases": [
+        "PopOn",
+        "PopOff",
+        "TypingEnd",
+        "TextScroll",
+        "PaperAbsorb",
+        "SauceSplat",
+        "ResetBoxBreak",
+        "ResetBoxPunch",
+        "OpenDoorWarehouse",
+        "WhooshDoorWarehouse",
+        "CloseDoorWarehouse",
+        "FreezerSlideDoorOpen",
+        "FreezerSlideDoorClose",
+        "DrawerOpen",
+        "DrawerClose"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "ANIM-0012",
+        "ANIM-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0008.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0009",
+      "name": "Collectibles, dungeon and crossbow",
+      "aliases": [
+        "CardOnAlbum",
+        "AlbumOpen",
+        "AlbumClose",
+        "AlbumPage",
+        "BoosterOpen",
+        "PopClick",
+        "WiltCheese",
+        "SplashDungeonRiver",
+        "DarkKnightVoice",
+        "DarkKnightMove",
+        "SeasonSwitcherNormal",
+        "SeasonSwitcherHalloween",
+        "SeasonSwitcherDungeonOn",
+        "SeasonSwitcherDungeonOff",
+        "ArrowBounce",
+        "ArrowStick",
+        "CrossbowShoot"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "PHYS-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0009.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "HELPER-0001",
+      "name": "Cancellable visual punch",
+      "aliases": [
+        "owned tween",
+        "scale reset",
+        "repeat landing"
+      ],
+      "related": [
+        "ANIM-0001",
+        "ANIM-0002",
+        "ANIM-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../helpers/HELPER-0001.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "HELPER-0002",
+      "name": "Guarded storage sound",
+      "aliases": [
+        "safe audio",
+        "pickup sound",
+        "active source"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "SFX-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../helpers/HELPER-0002.md",
+      "evidence": [
+        "proposed"
+      ]
     }
   ]
 }
