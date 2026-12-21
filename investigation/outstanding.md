@@ -44,3 +44,10 @@ Owner decisions pending are review of the draft before any merge and [licensing 
 - Exercise [commands](../docs/LIVE-0002.md) using synthetic inputs by role and language. Check badge precedence, repeat toggles, expiry, tied priority, interrupted service, bot fallback and reconnect history. Do not store messages or account identifiers.
 - Test [patch overlaps](../docs/LIVE-0004.md) individually and together. Compare two penalties, native warnings, quantity icons, preview and served dish. Obtain matching Order Queue source if available. Check load order and interrupted bell sequences.
 - Compare local and displayed stars, elapsed score, delayed errors and rank boundaries. Server sorting and live availability remain outside the inspected client evidence.
+
+## Phase 7 checks
+
+- Compare [panel ownership](../docs/UI-0003.md) with actual Escape priority, gamepad selection, OS focus loss, review interruption, active camera change and minimisation during dirty plugin edits. Check pause and cursor after two open/close cycles.
+- On the matching build verify [Shared Mod Menu](../docs/UI-0007.md) source against the installed plugin. Exercise invalid drafts, concurrent edits, reset and cancel, save failures and actual consumer restart handling. Compile the proposed example before adoption.
+- Check alternate language fonts, glyph fallback, accessibility, non-16:9 layouts, tooltip clipping and order icon teardown with multiple mods.
+- For Phase 9 compare [visual samples](../design/DESIGN-0002.md) in held, stocked and placed states across lighting changes. Check actual shader rendering, transparency sorting, outline overlap and silhouette at gameplay distance. Do not infer a universal corner radius, polygon budget or palette from this sample.

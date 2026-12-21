@@ -79,3 +79,9 @@ Reused the Phase 5 BiggerBurgies, FridgeExpansion and Bananas4Burgies packages a
 | BurgiesOrderQueue 0.4.2 | [Managed IL](queue-binary.md) | b94c937810b12a77cf4d464f9c7de1a0f8e7817de81bf0078a15fbcb255f4b97 |
 
 BurgiesOrderQueue.dll SHA-256 dd42c8bd6cc3bbab2afbb40b73fc3e840a482e35205f15cafa3c3c1105163816. No source-to-binary equivalence check.
+
+## Phase 7 evidence
+
+- BurgiesModMenu 0.4.6 ZIP SHA-256 f1fb25380efded5eca39ca8c8c0829811094a8c4de04ac52fae4a63ba7001f1b. Inspected Source/Menu.cs and compared Source/Integration.md (heading 0.4.0). No plugin execution or source-to-binary equivalence test.
+- Rechecked Assembly-CSharp.dll against [the snapshot](../compatibility/ARCH-0001.md). Read level1 and resources.assets records, resolving level1 external file 2 to resources.assets. [Visual metadata](../index/visuals.json) includes local transform, material, bounds and UI samples. Only numeric summaries and identifiers are published.
+- Livestream Settings.webp and Panel-in-livestream-mode-with-order.webp support [layout](../docs/UI-0008.md) and [display](../docs/UI-0009.md) observations. Their game version is unknown. No screenshot or account content included.

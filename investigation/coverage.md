@@ -28,12 +28,15 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | CUST visit and feedback | Complete | [Mode gates, service, reactions and bell](../docs/customers.md) on selected paths | 6 |
 | CUST appearance and exceptions | Complete | [Breed and outfit records](../index/customers.json), [skin commands](../docs/CUST-0005.md), [special behaviour](../docs/CUST-0007.md) | 6 |
 | LIVE | Partial | [Commands](../docs/LIVE-0002.md), [parser](../docs/LIVE-0001.md), [eligibility, priority and history](../docs/LIVE-0003.md). Live delivery and reconnect untested | 5–6 |
-| UI | Partial | [Ingredient rows](../docs/UI-0001.md), [score and leaderboard](../docs/UI-0002.md). Remote ranking unknown | 5–6 |
+| UI | Partial | [Ingredient rows](../docs/UI-0001.md), [score and leaderboard](../docs/UI-0002.md). [Customer panels](../docs/UI-0009.md). Remote ranking unknown | 5–7 |
+| UI panels and controls | Complete | Selected [panel and window paths](../docs/UI-0003.md), [shop](../docs/UI-0004.md), [input feedback](../docs/UI-0005.md) and [layout](../docs/UI-0008.md) | 7 |
+| Configuration | Complete | Selected [native settings](../docs/UI-0006.md) and [Shared Mod Menu source](../docs/UI-0007.md). Save failure and restart tests pending | 7 |
+| Visual presentation | Partial | [Sampled assets](../index/visuals.json) and [geometry, materials and lighting](../design/DESIGN-0002.md). Effective rendering and wider themes untested | 7 |
 | Customer mod compatibility | Partial | [Six source comparisons](../docs/LIVE-0004.md) and [Order Queue binary](queue-binary.md). No combined tests | 6 |
 | MECH | Planned | Systems outside the representative routes | TBD |
-| DESIGN | Partial | [Observed implementation and hypotheses](../design/DESIGN-0001.md) | 3 and 9 |
+| DESIGN | Partial | [Observed implementation and hypotheses](../design/DESIGN-0001.md) and [visual comparisons](../design/DESIGN-0002.md) | 3, 7 and 9 |
 | LESSON and FIX | Planned | Corroborate lessons and reproduce issues | TBD |
-| PROFILE | Partial | [Twelve drafts](../profiles/README.md) await validation | 3, 5, 6 and follow-up |
+| PROFILE | Partial | [Eighteen drafts](../profiles/README.md) await validation | 3, 5, 6, 7 and follow-up |
 | HELPER | Partial | [Two proposed patterns](../helpers/README.md) await compilation and lifecycle tests | 4 and follow-up |
 
 Split rows as findings accumulate. Link each result by ID and keep unresolved checks in [outstanding work](outstanding.md).

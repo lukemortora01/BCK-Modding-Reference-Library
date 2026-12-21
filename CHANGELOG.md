@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0 — 2026-12-21
+
+Phase 7 draft. Added the [UI guide](docs/ui.md), seven UI entries, [Phase 9 visual observations](design/DESIGN-0002.md), six preliminary profiles and [sampled visual metadata](index/visuals.json). Compared native preferences and BurgiesModMenu 0.4.6 drafts. Added 149 unique native members, preserving all 1,529 earlier entries. Static code, assets, mod source and two screenshot observations. No gameplay verification.
+
 ## 0.6.0 — 2026-12-21
 
 Phase 6 draft. Added [customer routes](docs/customers.md), seven CUST, three LIVE, one UI and two preliminary PROFILE entries. Indexed 42 breed and nine outfit records. Added 368 native members while retaining all 1,161 earlier records. Compared six mod source packages and one compiled queue plugin. Static evidence only.
