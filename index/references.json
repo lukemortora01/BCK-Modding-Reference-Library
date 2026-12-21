@@ -231,7 +231,10 @@
         "right click",
         "outline",
         "reticle",
-        "aim assist"
+        "aim assist",
+        "hover outline",
+        "aim at it",
+        "click priority"
       ],
       "related": [
         "ARCH-0003",
@@ -256,7 +259,10 @@
         "hand offset",
         "rotation",
         "held scale",
-        "release frame"
+        "release frame",
+        "pick it up",
+        "hand pose",
+        "put it down"
       ],
       "related": [
         "OBJ-0001",
@@ -282,7 +288,10 @@
         "undock",
         "return area",
         "tablet",
-        "shop"
+        "shop",
+        "snap into place",
+        "return to holder",
+        "dock the tablet"
       ],
       "related": [
         "OBJ-0001",
@@ -308,7 +317,9 @@
         "cardbox",
         "refill",
         "fridge",
-        "ingredient return"
+        "ingredient return",
+        "put it back",
+        "return to stock"
       ],
       "related": [
         "OBJ-0003",
@@ -384,7 +395,10 @@
         "mass",
         "linear damping",
         "throw impulse",
-        "snap before throw"
+        "snap before throw",
+        "held hitbox",
+        "throw it",
+        "collision grace"
       ],
       "related": [
         "OBJ-0002",
@@ -435,7 +449,8 @@
         "paper sheet",
         "floor hazard",
         "trash",
-        "tomato"
+        "tomato",
+        "clean mess"
       ],
       "related": [
         "PHYS-0002",
@@ -674,7 +689,9 @@
         "scale bounce",
         "PunchAnim",
         "elasticity",
-        "native helper"
+        "native helper",
+        "landing pulse",
+        "item punch"
       ],
       "related": [
         "OBJ-0003",
@@ -696,7 +713,8 @@
         "dock scale bounce",
         "shop tablet return",
         "onion sack bounce",
-        "undock"
+        "undock",
+        "docking scale bounce"
       ],
       "related": [
         "OBJ-0003",
@@ -743,7 +761,8 @@
         "patty placement",
         "grill scale bounce",
         "cooking",
-        "burning"
+        "burning",
+        "grill bounce"
       ],
       "related": [
         "OBJ-0005",
@@ -765,7 +784,9 @@
         "cutting board",
         "back pieces",
         "ingredient placement bounce",
-        "stack punch"
+        "stack punch",
+        "stack bounce",
+        "chopping bounce"
       ],
       "related": [
         "OBJ-0005",
@@ -810,7 +831,9 @@
         "grow from zero",
         "throw animation",
         "sauce pour",
-        "return arc"
+        "return arc",
+        "spawn growth",
+        "pop into existence"
       ],
       "related": [
         "PHYS-0001",
@@ -884,7 +907,8 @@
         "slider",
         "hover growth",
         "positional bounce",
-        "fence"
+        "fence",
+        "blocked movement"
       ],
       "related": [
         "OBJ-0001",
@@ -952,7 +976,10 @@
         "volume",
         "spatial audio",
         "loop stop",
-        "startup silence"
+        "startup silence",
+        "play a sound",
+        "local sound",
+        "global sound"
       ],
       "related": [
         "ARCH-0007",
@@ -977,7 +1004,9 @@
         "tablet dock",
         "drop",
         "cleaning song",
-        "tickbox"
+        "tickbox",
+        "sack placement",
+        "docking sound"
       ],
       "related": [
         "SFX-0001",
@@ -1288,7 +1317,9 @@
         "ItemId",
         "prefab registration",
         "height",
-        "ItemCategories"
+        "ItemCategories",
+        "register food",
+        "add topping"
       ],
       "related": [
         "ARCH-0007",
@@ -1312,7 +1343,9 @@
         "chopping",
         "bun top blocker",
         "sliced vegetables",
-        "prepared cheese"
+        "prepared cheese",
+        "chop on board",
+        "cut into slices"
       ],
       "related": [
         "STOCK-0001",
@@ -1341,7 +1374,10 @@
         "smoke",
         "fire",
         "extractor",
-        "turbo"
+        "turbo",
+        "grill it",
+        "cook levels",
+        "burn food"
       ],
       "related": [
         "OBJ-0005",
@@ -1394,7 +1430,9 @@
         "double cheese",
         "missing topping",
         "raw vs burnt",
-        "extra ingredient"
+        "extra ingredient",
+        "extra portions",
+        "wrong doneness"
       ],
       "related": [
         "ING-0004",
@@ -1624,7 +1662,10 @@
         "stock capacity",
         "finite slots",
         "unlimited cheese",
-        "reverse refill"
+        "reverse refill",
+        "more stock",
+        "refill shelf",
+        "unlimited supply"
       ],
       "related": [
         "OBJ-0004",
@@ -1651,7 +1692,9 @@
         "unfresh",
         "dirty",
         "cheese wilt",
-        "fridge timer"
+        "fridge timer",
+        "freshness",
+        "stale food"
       ],
       "related": [
         "STOCK-0001",
@@ -1676,7 +1719,10 @@
         "fire icon",
         "doubleIcon",
         "display slots",
-        "lastOrder"
+        "lastOrder",
+        "show quantity",
+        "flame icon",
+        "order row"
       ],
       "related": [
         "ANIM-0009",
@@ -1753,7 +1799,9 @@
         "customer mood",
         "critical fail",
         "complaint timing",
-        "tip"
+        "tip",
+        "customer complaint",
+        "lose a star"
       ],
       "related": [
         "ING-0005",
@@ -1780,7 +1828,9 @@
         "ViewerRank",
         "subscriber",
         "cancelburgie",
-        "chat callback"
+        "chat callback",
+        "chat command",
+        "twitch command"
       ],
       "related": [
         "LIVE-0001",
@@ -1805,7 +1855,10 @@
         "bits priority",
         "repeat orders",
         "subscriber only",
-        "bot fallback"
+        "bot fallback",
+        "repeat order",
+        "queue order",
+        "who is next"
       ],
       "related": [
         "LIVE-0001",
@@ -1856,7 +1909,9 @@
         "breed cache",
         "unique streamer skins",
         "gender",
-        "skin selection"
+        "skin selection",
+        "change skin",
+        "choose breed"
       ],
       "related": [
         "CUST-0006",
@@ -1882,7 +1937,9 @@
         "Skeleton",
         "customer models",
         "daytime",
-        "new skins"
+        "new skins",
+        "seasonal skin",
+        "random appearance"
       ],
       "related": [
         "CUST-0005",
@@ -1911,7 +1968,9 @@
         "BurgerLover",
         "BadKid",
         "Pirate",
-        "Hero"
+        "Hero",
+        "special customer",
+        "special outfit"
       ],
       "related": [
         "CUST-0001",
@@ -2059,7 +2118,9 @@
         "minimise",
         "pause",
         "focus",
-        "slider drawer"
+        "slider drawer",
+        "close on minimise",
+        "escape menu"
       ],
       "related": [
         "ARCH-0003",
@@ -2136,7 +2197,9 @@
         "reset controls",
         "categories",
         "VSync",
-        "toggle"
+        "toggle",
+        "live setting",
+        "apply immediately"
       ],
       "related": [
         "UI-0003",
@@ -2163,7 +2226,10 @@
         "cancel",
         "Done",
         "restart",
-        "BepInEx"
+        "BepInEx",
+        "shared mod menu",
+        "cancel edits",
+        "conditional setting"
       ],
       "related": [
         "UI-0003",
@@ -2729,7 +2795,10 @@
         "main menu",
         "scene unload",
         "duplicate setup",
-        "cache"
+        "cache",
+        "theme change",
+        "restart game",
+        "stale object"
       ],
       "related": [
         "ARCH-0002",
@@ -2758,7 +2827,9 @@
         "nested sequence",
         "OnKill",
         "OnComplete",
-        "recycling"
+        "recycling",
+        "stop animation",
+        "cancel tween"
       ],
       "related": [
         "ANIM-0001",

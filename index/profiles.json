@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "common": "../profiles/common.md",
+  "profiles": [
+    {
+      "id": "PROFILE-0001",
+      "inherits": [
+        "PROFILE-0002",
+        "PROFILE-0018"
+      ]
+    },
+    {
+      "id": "PROFILE-0002",
+      "inherits": []
+    },
+    {
+      "id": "PROFILE-0003",
+      "inherits": [
+        "PROFILE-0001"
+      ]
+    },
+    {
+      "id": "PROFILE-0004",
+      "inherits": [
+        "PROFILE-0001"
+      ]
+    },
+    {
+      "id": "PROFILE-0005",
+      "inherits": []
+    },
+    {
+      "id": "PROFILE-0006",
+      "inherits": [
+        "PROFILE-0002",
+        "PROFILE-0018"
+      ]
+    },
+    {
+      "id": "PROFILE-0007",
+      "inherits": [
+        "PROFILE-0018"
+      ]
+    },
+    {
+      "id": "PROFILE-0008",
+      "inherits": [
+        "PROFILE-0019"
+      ]
+    },
+    {
+      "id": "PROFILE-0009",
+      "inherits": [
+        "PROFILE-0019"
+      ]
+    },
+    {
+      "id": "PROFILE-0010",
+      "inherits": [
+        "PROFILE-0019"
+      ]
+    },
+    {
+      "id": "PROFILE-0011",
+      "inherits": []
+    },
+    {
+      "id": "PROFILE-0012",
+      "inherits": [
+        "PROFILE-0022"
+      ]
+    },
+    {
+      "id": "PROFILE-0013",
+      "inherits": [
+        "PROFILE-0014"
+      ]
+    },
+    {
+      "id": "PROFILE-0014",
+      "inherits": []
+    },
+    {
+      "id": "PROFILE-0015",
+      "inherits": [
+        "PROFILE-0014"
+      ]
+    },
+    {
+      "id": "PROFILE-0016",
+      "inherits": []
+    },
+    {
+      "id": "PROFILE-0017",
+      "inherits": [
+        "PROFILE-0002",
+        "PROFILE-0013",
+        "PROFILE-0018"
+      ]
+    },
+    {
+      "id": "PROFILE-0018",
+      "inherits": []
+    },
+    {
+      "id": "PROFILE-0019",
+      "inherits": []
+    },
+    {
+      "id": "PROFILE-0020",
+      "inherits": [
+        "PROFILE-0006"
+      ]
+    },
+    {
+      "id": "PROFILE-0021",
+      "inherits": []
+    },
+    {
+      "id": "PROFILE-0022",
+      "inherits": []
+    }
+  ]
+}
