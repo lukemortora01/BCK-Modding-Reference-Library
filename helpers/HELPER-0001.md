@@ -2,36 +2,7 @@
 
 **Proposed, uncompiled.** Prefer InteractableItem.PunchAnim for a native item with an unused punch channel. For one exclusively owned visual child use the following Unity and DOTween example. It returns no value and does nothing on an inactive object. Capture the local rest pose after layout, before the first punch.
 
-```csharp
-using UnityEngine;
-using DG.Tweening;
-
-public sealed class LandingVisual : MonoBehaviour
-{
-    Tween pulse;
-    Vector3 rest;
-
-    public void Play()
-    {
-        if (!isActiveAndEnabled) return;
-        Cancel();
-        rest = transform.localScale;
-        pulse = transform.DOPunchScale(Vector3.one * 0.1f, 0.2f, 10, 1f)
-                         .SetEase(Ease.OutSine).SetAutoKill(false);
-    }
-
-    public void Cancel()
-    {
-        if (pulse == null) return;
-        pulse.Kill(false);
-        pulse = null;
-        transform.localScale = rest;
-    }
-
-    void OnDisable() => Cancel();
-    void OnDestroy() => Cancel();
-}
-```
+[C# source template](LandingVisual.cs) · Adapt in your own namespace.
 
 Cancel before reparenting, reassigning layout or removing the component. Retaining one completed tween until cancellation simplifies baseline restoration. Never assign this to a shared layout root. Verify rapid repeats, cancellation midway and pool reuse at a different scale. See [examples](../examples/README.md).
 

@@ -4,22 +4,7 @@
 
 When a separate source needs explicit lifetime checks, pass an exclusive Unity AudioSource already routed to the game's SFX mixer group, configured for [local playback](../docs/SFX-0001.md). Call after the manager has populated its pools and the initial silence window has elapsed. Requires Unity and Assembly-CSharp.
 
-```csharp
-static bool TryStorage(UnityEngine.AudioSource source, bool placing)
-{
-    var manager = AudioManager.instance;
-    if (!manager || !manager.isActiveAndEnabled || !manager.audioMixer ||
-        !source || !source.isActiveAndEnabled || !source.outputAudioMixerGroup)
-        return false;
-
-    var clip = manager.GetSFXClip(placing
-        ? SoundId.PutOnStorage : SoundId.GetFromStorage);
-    if (!clip || !source || !source.isActiveAndEnabled) return false;
-    source.pitch = 1f;
-    source.PlayOneShot(clip);
-    return true;
-}
-```
+[C# source template](StorageAudio.cs) · Adapt in your own namespace.
 
 True means requested. Repeats can overlap. This preserves variant selection but bypasses AudioPlayer startup checks. Gate once per accepted action, stop the owned source on disable, release it on teardown and reacquire on theme change. Check inactive sources, both branches and mixer mute. See [examples](../examples/README.md).
 

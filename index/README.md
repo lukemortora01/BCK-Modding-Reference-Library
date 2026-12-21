@@ -129,6 +129,9 @@
 | PROFILE-0020 | [Stock container](../profiles/PROFILE-0020.md) | stock container, shelf capacity | proposed |
 | PROFILE-0021 | [Customer skin](../profiles/PROFILE-0021.md) | customer skin, breed, avatar | proposed |
 | PROFILE-0022 | [Livestream extension](../profiles/PROFILE-0022.md) | livestream extension, chat command | proposed |
+| HELPER-0006 | [Route one accepted interaction to a dock or feedback](../helpers/HELPER-0006.md) | exclusive dock, snap back, interaction gate, native placement bounce, storage cue | proposed |
+| HELPER-0007 | [Map food variants to a bounded order count](../helpers/HELPER-0007.md) | ingredient integration, variant mapping, quantity cap, serving count | proposed |
+| HELPER-0008 | [Select a finite stock slot without spending twice](../helpers/HELPER-0008.md) | stock management, reverse refill, depletion, empty shelf | proposed |
 
 ## Lookup contract
 
