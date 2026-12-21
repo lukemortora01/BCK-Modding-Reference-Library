@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "references": [
+    {
+      "id": "ARCH-0001",
+      "name": "Game data and loader fingerprints",
+      "aliases": [
+        "build identity",
+        "assembly hashes",
+        "Assembly-CSharp.dll",
+        "Unity version",
+        "BepInEx",
+        "0Harmony.dll"
+      ],
+      "path": "../compatibility/ARCH-0001.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "native"
+      ],
+      "related": []
+    }
+  ]
+}
