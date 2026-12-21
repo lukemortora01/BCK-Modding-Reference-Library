@@ -20,6 +20,180 @@
         "native"
       ],
       "related": []
+    },
+    {
+      "id": "ARCH-0002",
+      "name": "Startup and persistent services",
+      "aliases": [
+        "boot",
+        "loading scene",
+        "input",
+        "Steam",
+        "save",
+        "scene activation"
+      ],
+      "path": "../docs/ARCH-0002.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "native",
+        "proposed"
+      ],
+      "related": [
+        "ARCH-0003",
+        "ARCH-0007"
+      ]
+    },
+    {
+      "id": "ARCH-0003",
+      "name": "Mode, pause and service callbacks",
+      "aliases": [
+        "gamemode",
+        "window",
+        "timer",
+        "livestream",
+        "customer",
+        "cursor"
+      ],
+      "path": "../docs/ARCH-0003.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "native",
+        "proposed"
+      ],
+      "related": [
+        "ARCH-0002",
+        "ARCH-0004",
+        "ARCH-0005",
+        "ARCH-0006"
+      ]
+    },
+    {
+      "id": "ARCH-0004",
+      "name": "Kitchen season replacement",
+      "aliases": [
+        "theme",
+        "DLC",
+        "kitchen change",
+        "season detector"
+      ],
+      "path": "../docs/ARCH-0004.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "native",
+        "proposed"
+      ],
+      "related": [
+        "ARCH-0003",
+        "ARCH-0005",
+        "ARCH-0006"
+      ]
+    },
+    {
+      "id": "ARCH-0005",
+      "name": "Item ownership and interaction contracts",
+      "aliases": [
+        "grab",
+        "hand",
+        "area",
+        "destroy",
+        "admission",
+        "inheritance"
+      ],
+      "path": "../docs/ARCH-0005.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "native",
+        "proposed"
+      ],
+      "related": [
+        "ARCH-0006",
+        "ARCH-0007",
+        "ARCH-0008"
+      ]
+    },
+    {
+      "id": "ARCH-0006",
+      "name": "Restock and warehouse lifecycle",
+      "aliases": [
+        "storeroom",
+        "door",
+        "reset",
+        "respawn",
+        "refill",
+        "kitchen"
+      ],
+      "path": "../docs/ARCH-0006.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "native",
+        "proposed"
+      ],
+      "related": [
+        "ARCH-0004",
+        "ARCH-0005",
+        "ARCH-0007"
+      ]
+    },
+    {
+      "id": "ARCH-0007",
+      "name": "Resource caches and utility methods",
+      "aliases": [
+        "prefab lookup",
+        "Resources.LoadAll",
+        "asset path",
+        "layer",
+        "scriptable"
+      ],
+      "path": "../docs/ARCH-0007.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "native",
+        "proposed"
+      ],
+      "related": [
+        "ARCH-0002",
+        "ARCH-0005",
+        "ARCH-0006"
+      ]
+    },
+    {
+      "id": "ARCH-0008",
+      "name": "Harmony patch selection",
+      "aliases": [
+        "hooks",
+        "patch points",
+        "postfix",
+        "overload",
+        "obfuscation"
+      ],
+      "path": "../docs/ARCH-0008.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "native",
+        "mod-source",
+        "proposed"
+      ],
+      "related": [
+        "ARCH-0003",
+        "ARCH-0004",
+        "ARCH-0005",
+        "ARCH-0006",
+        "ARCH-0007"
+      ]
     }
   ]
 }
