@@ -43,3 +43,7 @@ On a changed build retain the earlier evidence, flag affected claims for recheck
 ## Historical design evidence
 
 For [lessons](../design/Lessons-Learned.md), identify the mod, version or decision date, rejected approach if documented, outcome and remaining test. An observed report records feedback about an iteration. A requested change alone is a preference. Keep binary inspection separate from mod-source evidence. Cite [scope and gaps](../investigation/design-evidence.md) without publishing correspondence. Require explicit approval before marking a proposal as a convention.
+
+## Index evidence checks
+
+Update [counts](../index/counts.json) when inventory changes. Use only documented evidence labels. To introduce a tested or convention label, include a testRecord or approvalRecord file path respectively in the reference JSON row, relative to index/. Record only public, sanitised evidence. Register a new build in the compatibility register and validation allowlist before indexing it. The validator checks for locators and structure. A reviewer must verify the cited evidence and approval scope.

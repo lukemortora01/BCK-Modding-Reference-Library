@@ -1,5 +1,6 @@
 """Read-only checks for the BCK-MRL repository. Python 3.9+ standard library."""
 import json
+from hashlib import sha256
 import re
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -27,7 +28,8 @@ def resolve(origin, target):
         return "<outside repository>"
 
 
-required = """README.md AGENTS.md CONTRIBUTING.md CHANGELOG.md docs/standards.md
+required = """docs/source-eligibility.md investigation/source-exclusions.md index/counts.json
+README.md AGENTS.md CONTRIBUTING.md CHANGELOG.md docs/standards.md
 docs/quick-start.md docs/licensing.md design/Design-Principles.md design/Lessons-Learned.md
 index/glossary.md index/quick.md profiles/common.md compatibility/README.md
 investigation/coverage.md investigation/state.md investigation/retrieval.md
@@ -53,7 +55,59 @@ for name, path in files.items():
         check(not url.path.startswith("/") and resolve(name, url.path) in files,
               f"{name} missing relative destination {target}")
 
-data = {n: json.loads(read(n)) for n in files if n.endswith(".json")}
+
+# The register is the only identifier exception. Review changes to its digest
+# alongside the exact diff. Normalize line endings via read_text.
+register = "investigation/source-exclusions.md"
+policy = read(register)
+expected_digest = "a2299fcc5516548794f639609471d47508d719a06c4c862dc56591bf48fd572c"
+check(sha256(policy.encode("utf-8")).hexdigest() == expected_digest, "review exclusion register change")
+rows = [line.strip("|").split("|") for line in policy.splitlines() if line.startswith("| ExampleMod-")]
+check(len(rows) == 4, "permanent exclusions incomplete")
+
+
+def compact(value):
+    return re.sub(r"[^a-z0-9]", "", unquote(value).casefold())
+
+
+blocked = set()
+for archive, assembly, namespace, aliases in rows:
+    for value in (archive, Path(archive.strip()).stem, assembly, namespace, *aliases.split(",")):
+        blocked.add(compact(value))
+retired = re.search(r"report path is " + chr(96) + r"([^" + chr(96) + r"]+)", policy)
+check(bool(retired), "missing retired path")
+if retired:
+    blocked.add(compact(Path(retired.group(1)).stem))
+for name in files:
+    if name == register:
+        continue
+    check(not any(item in compact(name) for item in blocked), "restricted filename " + name)
+    try:
+        body = read(name)
+    except UnicodeDecodeError:
+        check(False, "unreviewed non-text file " + name)
+        continue
+    scan = compact(body)
+    check(not any(item in scan for item in blocked), "restricted source or removed page in " + name)
+
+
+def unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        check(key not in result, "duplicate JSON key " + key)
+        result[key] = value
+    return result
+
+
+def reject_constant(value):
+    raise ValueError("invalid JSON constant " + value)
+
+
+def strings(value):
+    return isinstance(value, list) and all(isinstance(v, str) and v.strip() for v in value)
+
+
+data = {n: json.loads(read(n), object_pairs_hook=unique_object, parse_constant=reject_constant) for n in files if n.endswith(".json")}
 refs = data["index/references.json"]["references"]
 by_id = {r["id"]: r for r in refs}
 check(len(refs) == len(by_id), "duplicate reference ID")
@@ -78,6 +132,34 @@ for path in files:
               by_id[Path(path).stem]["path"]) == path, "orphan or duplicate " + path)
 check(sum(bool(re.match(r"^\| [A-Z]+-\d{4} \|", line)) for line in master) == len(refs),
       "unexpected master rows")
+
+
+for filename, obj in data.items():
+    if filename.startswith("index/"):
+        check(obj.get("schemaVersion") == 1, "unknown schema " + filename)
+    check(not any(t in compact(json.dumps(obj, ensure_ascii=False)) for t in blocked),
+          "restricted decoded JSON in " + filename)
+for name in files:
+    if name.endswith((".md", ".cs", ".json")):
+        missing = set(re.findall(r"\b[A-Z]+-\d{4}\b", read(name))) - by_id.keys()
+        check(not missing, "orphan IDs in " + name + " " + str(sorted(missing)))
+for ref in refs:
+    key = ref["id"]
+    for field in ("aliases", "related", "builds", "evidence"):
+        entries = ref[field]
+        check(strings(entries) and len(entries) == len(set(entries)), key + " invalid " + field)
+    check(all(isinstance(ref[v], str) and ref[v].strip() for v in ("id", "name", "path")), key)
+    check(set(ref["builds"]) <= {"BCK-80c15acf"}, key + " unregistered build")
+    if "native" in ref["evidence"]:
+        check(re.search(r"native|BCK-80c15acf", pages[key], re.I), key + " missing native scope")
+    if "mod-source" in ref["evidence"]:
+        check(re.search(r"\b\d+\.\d+\.\d+|\.cs\b", pages[key]), key + " missing source locator")
+    for status, field in (("tested", "testRecord"), ("convention", "approvalRecord")):
+        if status in ref["evidence"]:
+            check(bool(ref.get(field)) and resolve("index/references.json", ref[field]) in files,
+                  key + " missing " + field)
+for key in ("AGENTS.md", "CONTRIBUTING.md", "docs/standards.md"):
+    check("source-eligibility.md" in read(key), "missing provenance gate in " + key)
 
 graph = data["index/profiles.json"]
 parents = {p["id"]: p["inherits"] for p in graph["profiles"]}
@@ -150,6 +232,14 @@ bun = cues["SFX-0004/GetFromStorage"]
 check(bun["value"] == 19 and len(bun["clips"]) == 8 and
       any(u["caller"].startswith("ItemBox") and u["pitch"] == 1 and not u["bypass"]
           for u in bun["uses"]), "storage evidence")
+
+actual = {"references": len(refs), "symbols": len(symbols), "profiles": len(parents),
+          "methods": sum(s["kind"] == "method" for s in symbols),
+          "fields": sum(s["kind"] == "field" for s in symbols),
+          "lessons": sum(k.startswith("LESSON-") for k in by_id),
+          "helpers": sum(k.startswith("HELPER-") for k in by_id)}
+check(data["index/counts.json"] == dict(schemaVersion=1, **actual), "inventory count mismatch")
+
 if errors:
     raise SystemExit("\n".join(errors))
 print(f"OK: {len(refs)} references, {len(parents)} profiles, {len(tokens)} symbols, "

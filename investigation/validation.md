@@ -1,4 +1,16 @@
-# Phase 11 validation report
+# Library validation
+
+## Phase 12 source integrity
+
+Run `python3 tools/validate.py` from a clean checkout with Python 3.9 or later. The script reads the [exclusion register](source-exclusions.md) as identification data and checks its reviewed SHA-256 after newline normalisation. For an authorised register update review the change and its digest together. This drift check does not protect against someone changing both files.
+
+The scan checks filenames, text and decoded JSON values, ignoring case and punctuation for distinctive identifiers. Only the register is exempt. It checks the former report basename, package and assembly identifiers, recorded namespaces and distinctive class or member aliases. No independent plugin GUID was available. Review ambiguous hits by origin. Generic ingredient names are deliberately excluded from matching. Do not recreate old inputs to test the scanner.
+
+[Current counts](../index/counts.json) must match computed totals. Checks also cover unexpected labels, unsupported test or convention claims, source locators, duplicate JSON keys, unknown builds and orphan IDs. Historical phase counts are not live totals. Eligibility, causal dependence, authorship and evidence quality require human review. A renamed, disguised or paraphrased source can escape detection.
+
+At P12-01 all six existing retrieval exercises passed. In isolated copies, 17 negative controls failed as intended. These covered an archive, assembly, namespace, class, removed path, broken link, orphan ID, incorrect total, invalid JSON, duplicate key, duplicate reference, profile cycle, duplicate token, absent evidence, unknown label and unbacked test and approval statuses. A positive control with Fridge Expansion and generic ingredient terms passed. No excluded binaries were used. See the [audit and disposition](source-integrity.md).
+
+## Phase 11 baseline
 
 2026-12-21 · P11-01 · 0.11.0 draft · BCK-80c15acf. This review checks the library against its recorded evidence. It neither reruns the original investigation nor verifies gameplay.
 

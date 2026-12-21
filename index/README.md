@@ -137,6 +137,8 @@
 
 ## Lookup contract
 
+Check [current counts](counts.json) against the records when adding or retiring entries. Apply [source eligibility](../docs/source-eligibility.md) before using material from older revisions. A historical count in the changelog describes its own checkpoint.
+
 Match a full ID first, then a name or alias ignoring case, then partial words. For ambiguous hits compare the action and receiver in [quick choices](quick.md). For profiles follow only profiles.json inherits edges recursively, deduplicate by ID per role and add common once. Use the conditional composition notes for other roles. Never recursively fetch all related pages.
 
 From the repository root in PowerShell, change the phrase as needed.
