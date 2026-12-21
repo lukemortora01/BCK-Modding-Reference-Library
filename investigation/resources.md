@@ -47,3 +47,7 @@ To reproduce, open the matching Assembly-CSharp.dll in a managed IL reader. Reso
 ## Phase 3 update
 
 Matched the ZIP and Assembly-CSharp.dll to [ARCH-0001](../compatibility/ARCH-0001.md). A session-local Python reader inspected Unity serialized object records without executing the game. Use the exact archive for path IDs. Resolve GameObject component pointers in the named file and check MonoBehaviour script references against globalgamemanagers.assets. The selected records include level1, resources.assets, sharedassets1.assets and globalgamemanagers. See [layer and shape evidence](../docs/PHYS-0002.md). Local shape dimensions and constructor defaults do not predict final world dimensions or runtime behaviour.
+
+## Phase 4 update
+
+Rechecked ZIP, Assembly-CSharp.dll and DOTween.dll against [ARCH-0001](../compatibility/ARCH-0001.md). Inspected managed call operands, callbacks, field defaults, enum metadata, selected serialized objects and the ResourceManager audio registry. The [audio index](../index/audio.json) records strings and locators only. Check the method token and IL offset against the indicated AudioPlayer route. Shared branch instructions can occur under multiple IDs. The scan covers selected literal and manually resolved branches, without claiming all dynamic callers or serialized events. No playback or game execution.

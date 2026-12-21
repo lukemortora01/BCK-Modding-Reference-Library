@@ -21,3 +21,10 @@
 - Keep [profiles](../profiles/README.md) preliminary and [design intent](../design/DESIGN-0001.md) inferred pending validation.
 
 Owner decisions pending are review of the draft before any merge and [licensing scope](../docs/licensing.md). No dependency change is proposed in Phase 1.
+
+## Phase 4 checks still needed
+
+- Record hand and visual child scale during actual withdrawals. Separate prefab or parent changes from a dedicated pickup tween. Measure competing grill punches and verify bell clip curves, speed and duration.
+- Interrupt a return, carton transfer, sauce turn and delayed icon hide. Check callback counts and state after theme changes. Compare [test prompts](feedback.md).
+- Resolve FreezerCreak use, unmatched resource names, collision source bindings and cleaning spatial settings. Trace runtime-selected IDs and mixer attenuation. Verify startup silence and loop replacement during fade.
+- Compile and test both [helper candidates](../helpers/README.md) on the fingerprinted build before treating them as tested patterns.

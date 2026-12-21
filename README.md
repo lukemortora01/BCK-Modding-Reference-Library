@@ -13,6 +13,10 @@ Phase 2 maps the native architecture of one [game snapshot](compatibility/ARCH-0
 
 Phase 3 covers [aim and input](docs/OBJ-0001.md), [pickup](docs/OBJ-0002.md), [docks](docs/OBJ-0003.md), [stock](docs/OBJ-0004.md), [stacking](docs/OBJ-0005.md) and [object exceptions](docs/OBJ-0006.md). For physical behaviour see [held bodies](docs/PHYS-0001.md), [layers and materials](docs/PHYS-0002.md), [messes](docs/PHYS-0003.md) and [projectiles](docs/PHYS-0004.md). [Preliminary profiles](profiles/README.md) and [design observations](design/DESIGN-0001.md) remain open for validation.
 
+## Animations and sounds
+
+Find an effect by [ordinary action name](docs/catalogue.md), [receiver and branch](docs/SFX-0002.md) or [exact clip and caller](index/audio.json). Start with the [scale punch](docs/ANIM-0001.md) and [audio routes](docs/SFX-0001.md) before copying timing or pitch.
+
 ## Library map
 
 | Need | Start here |

@@ -18,12 +18,14 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | OBJ variants | Complete | [Stock](../docs/OBJ-0004.md), [grill and dish](../docs/OBJ-0005.md), [overrides](../docs/OBJ-0006.md) | 3 |
 | PHYS static contracts | Complete | [Held bodies](../docs/PHYS-0001.md), [collisions](../docs/PHYS-0002.md), [impact mess](../docs/PHYS-0003.md), [bolt](../docs/PHYS-0004.md) | 3 |
 | PHYS floor response | Partial | Material and cleaning evidence only. Slip behaviour and rolling outcomes unverified | Follow-up |
-| ANIM and SFX | Planned | [Feedback handoff](feedback.md) for ownership, cancellation, sound and cleanup | 4 |
+| ANIM | Complete | [Twelve selected static recipes](../docs/catalogue.md) including dock, stock, grill, overlays and cleanup | 4 |
+| SFX | Complete | [Routes](../docs/SFX-0001.md), [selection](../docs/SFX-0002.md), [105 non-sentinel IDs](../index/audio.json), 104 matched pools and 103 IDs with mapped calls | 4 |
+| Animation and audio validation | Partial | [Open checks](outstanding.md) include pickup growth, bell timing, drop binding and live interruption | 4 and follow-up |
 | ING, STOCK and MECH | Planned | Preparation, replenishment and evaluation beyond the selected object paths | TBD |
 | UI, CUST and LIVE | Planned | Displays, customers and chat-driven orders | TBD |
 | DESIGN | Partial | [Observed implementation and hypotheses](../design/DESIGN-0001.md) | 3 and 9 |
 | LESSON and FIX | Planned | Corroborate lessons and reproduce issues | TBD |
 | PROFILE | Partial | [Seven drafts](../profiles/README.md) await validation | 3 and follow-up |
-| HELPER | Planned | Test original patterns and examples | TBD |
+| HELPER | Partial | [Two proposed patterns](../helpers/README.md) await compilation and lifecycle tests | 4 and follow-up |
 
 Split rows as findings accumulate. Link each result by ID and keep unresolved checks in [outstanding work](outstanding.md).

@@ -1,6 +1,6 @@
-# Phase 4 handoff — animation and sound
+# Phase 4 feedback trace and test queue
 
-These are call sites identified in Phase 3. No standalone animation or sound findings are claimed. Trace timing, cue identity, interruption, disable, pooling and destruction before assigning ANIM or SFX IDs.
+The Phase 3 leads below now map to the [animation and sound finder](../docs/catalogue.md), [cue selection](../docs/SFX-0002.md) and [exact sites](../index/audio.json). Use the questions as runtime test prompts. Follow [open checks](outstanding.md) for limits of the static evidence.
 
 | Entry | Native starting points | Questions |
 | --- | --- | --- |

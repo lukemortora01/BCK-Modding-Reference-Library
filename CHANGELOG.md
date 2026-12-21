@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 — 2026-12-21
+
+Phase 4 draft. Added [23 action lookups](docs/catalogue.md), twelve ANIM and nine SFX references, two proposed helpers and 331 symbol records. [Audio metadata](index/audio.json) maps 104 pools to 236 clip records and 103 cue IDs to 184 call associations. Preserved all 427 earlier symbol records. Static inspection only. No extracted media or mod changes.
+
 ## 0.3.0 — 2026-12-21
 
 Phase 3 draft. Added six OBJ and four PHYS entries, [design observations](design/DESIGN-0001.md) and seven preliminary profiles. Added 217 symbol records while retaining all 210 prior records. Matched the game ZIP and assembly, inspected selected serialized objects and tracked [feedback call sites](investigation/feedback.md). No runtime tests or mod changes.
