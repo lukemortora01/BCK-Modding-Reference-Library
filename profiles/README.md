@@ -19,3 +19,8 @@ Check creation, interaction, feedback, state transitions, cancellation, disposal
 - [PROFILE-0008 — Stocked or choppable](PROFILE-0008.md)
 - [PROFILE-0009 — Cookable](PROFILE-0009.md)
 - [PROFILE-0010 — Orderable or dispensed](PROFILE-0010.md)
+
+## Preliminary Phase 6 requirements
+
+- [PROFILE-0011 — Customer interaction and penalties](PROFILE-0011.md)
+- [PROFILE-0012 — Viewer orders and ingredient extensions](PROFILE-0012.md)

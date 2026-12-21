@@ -1,0 +1,17 @@
+# PROFILE-0011 — Customer interaction and penalty checklist
+
+Proposed for a customer who reacts once to an action, with an optional rating effect.
+
+1. Resolve the current controller after spawn. Key state to the visit instance. Use IsWaitingOrder for a waiting-only action or IsOnPenalizableTime for a witnessed offence. Check location and outfit exceptions before recording it.
+2. Choose cosmetic, warning or scored behaviour. Mark the trigger consumed before dispatch to prevent re-entry. For an existing warning use the manager path so auto-complaint, immunity and viewer response still work. Avoid also playing its reaction manually.
+3. For a new reason, decide whether it changes mood, text, coins and timed score. Prefer one evaluation adjustment before consumers read the grade. Keep a separate per-visit ledger if the native failure enum is unsuitable. Recompute from the unmodified result and clamp once. Never subtract again on redraw.
+4. For skins, choose replacement versus a new persistent breed first. Follow the selection and model checklists in CUST-0005 and CUST-0006. Keep outfit rules independent.
+5. Clear state on departure or replacement. Cancel owned delays, detach callbacks and validate the current instance again after awaits. Reacquire the controller after theme or game changes.
+
+**Acceptance.** Repeat the action twice. Expect one reaction and at most one intended deduction. Replay with penalties disabled, an immune outfit, a viewer awaiting escalation, a simultaneous independent complaint and a new customer. Verify review, mood and reward separately.
+
+## Scope and retrieval
+
+[BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
+
+Search terms include custom complaint, witness, rating penalty, customer skin. See [CUST-0002](../docs/CUST-0002.md), [CUST-0003](../docs/CUST-0003.md), [CUST-0005](../docs/CUST-0005.md), [CUST-0006](../docs/CUST-0006.md), [CUST-0007](../docs/CUST-0007.md), [LIVE-0004](../docs/LIVE-0004.md), [UI-0002](../docs/UI-0002.md).

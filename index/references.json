@@ -1622,6 +1622,352 @@
         "native",
         "proposed"
       ]
+    },
+    {
+      "id": "CUST-0001",
+      "name": "Customer generation and mode gates",
+      "aliases": [
+        "spawn",
+        "bots",
+        "fence",
+        "timer",
+        "salad odds",
+        "timeout"
+      ],
+      "related": [
+        "ARCH-0003",
+        "ING-0007",
+        "CUST-0002",
+        "LIVE-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/CUST-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "CUST-0002",
+      "name": "Arrival, waiting, handoff and departure",
+      "aliases": [
+        "CustomerState",
+        "LeaveCounter",
+        "counter dish",
+        "despawn",
+        "customer callback"
+      ],
+      "related": [
+        "CUST-0001",
+        "CUST-0003",
+        "STOCK-0002",
+        "ANIM-0011",
+        "UI-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/CUST-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "CUST-0003",
+      "name": "Satisfaction, complaints and review finalisation",
+      "aliases": [
+        "stars",
+        "customer mood",
+        "critical fail",
+        "complaint timing",
+        "tip"
+      ],
+      "related": [
+        "ING-0005",
+        "ING-0006",
+        "CUST-0002",
+        "CUST-0004",
+        "ANIM-0011",
+        "SFX-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/CUST-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LIVE-0002",
+      "name": "Stream messages and native command routing",
+      "aliases": [
+        "Twitch",
+        "ViewerRank",
+        "subscriber",
+        "cancelburgie",
+        "chat callback"
+      ],
+      "related": [
+        "LIVE-0001",
+        "LIVE-0003",
+        "CUST-0004",
+        "CUST-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/LIVE-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LIVE-0003",
+      "name": "Viewer order pool, expiry and repeat policy",
+      "aliases": [
+        "queue",
+        "bits priority",
+        "repeat orders",
+        "subscriber only",
+        "bot fallback"
+      ],
+      "related": [
+        "LIVE-0001",
+        "LIVE-0002",
+        "CUST-0001",
+        "CUST-0002",
+        "UI-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/LIVE-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "CUST-0004",
+      "name": "Bell, songs and customer reactions",
+      "aliases": [
+        "bell spam",
+        "bell2",
+        "bellsong",
+        "BadKid",
+        "head hit"
+      ],
+      "related": [
+        "ANIM-0011",
+        "SFX-0003",
+        "CUST-0003",
+        "LIVE-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/CUST-0004.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "CUST-0005",
+      "name": "Identity, skin commands and special breeds",
+      "aliases": [
+        "subscriber skin",
+        "breed cache",
+        "unique streamer skins",
+        "gender",
+        "skin selection"
+      ],
+      "related": [
+        "CUST-0006",
+        "CUST-0007",
+        "LIVE-0002",
+        "ARCH-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/CUST-0005.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "CUST-0006",
+      "name": "Seasonal eligibility, body meshes and avatars",
+      "aliases": [
+        "Panda",
+        "Reindeer",
+        "Skeleton",
+        "customer models",
+        "daytime",
+        "new skins"
+      ],
+      "related": [
+        "CUST-0005",
+        "CUST-0007",
+        "ARCH-0004",
+        "ARCH-0007",
+        "ANIM-0011"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/CUST-0006.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "CUST-0007",
+      "name": "Special outfit selection and gameplay exceptions",
+      "aliases": [
+        "Critic",
+        "Rider",
+        "Vampire",
+        "Hood",
+        "BurgerLover",
+        "BadKid",
+        "Pirate",
+        "Hero"
+      ],
+      "related": [
+        "CUST-0001",
+        "CUST-0003",
+        "CUST-0004",
+        "CUST-0006",
+        "ING-0006",
+        "ING-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/CUST-0007.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0002",
+      "name": "Review score and leaderboard display",
+      "aliases": [
+        "star rating",
+        "monitor",
+        "rank",
+        "top six",
+        "time deduction",
+        "score upload"
+      ],
+      "related": [
+        "CUST-0003",
+        "ING-0006",
+        "ARCH-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LIVE-0004",
+      "name": "Harmony overlaps across customer and order mods",
+      "aliases": [
+        "Order Queue",
+        "Bigger Burgies",
+        "Customer Catalogue",
+        "Customer Skin Tweaks",
+        "Bell Tweaks",
+        "Fridge Expansion",
+        "Bananas4Burgies"
+      ],
+      "related": [
+        "LIVE-0002",
+        "LIVE-0003",
+        "CUST-0003",
+        "CUST-0004",
+        "CUST-0005",
+        "ING-0008",
+        "UI-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/LIVE-0004.md",
+      "evidence": [
+        "mod-source",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0011",
+      "name": "Customer interaction and penalty checklist",
+      "aliases": [
+        "custom complaint",
+        "witness",
+        "rating penalty",
+        "customer skin"
+      ],
+      "related": [
+        "CUST-0002",
+        "CUST-0003",
+        "CUST-0005",
+        "CUST-0006",
+        "CUST-0007",
+        "LIVE-0004",
+        "UI-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0011.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0012",
+      "name": "Viewer orders and ingredient extensions",
+      "aliases": [
+        "additional ingredients",
+        "custom command",
+        "queue preview",
+        "quantity",
+        "Harmony compatibility"
+      ],
+      "related": [
+        "LIVE-0001",
+        "LIVE-0002",
+        "LIVE-0003",
+        "LIVE-0004",
+        "ING-0007",
+        "ING-0005",
+        "UI-0001",
+        "PROFILE-0010"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0012.md",
+      "evidence": [
+        "proposed"
+      ]
     }
   ]
 }

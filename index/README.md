@@ -66,8 +66,23 @@
 | STOCK-0001 | [Capacity, depletion and refill order](../docs/STOCK-0001.md) | stock capacity, finite slots, unlimited cheese, reverse refill | native, proposed |
 | STOCK-0002 | [Customer freshness and fridge staleness](../docs/STOCK-0002.md) | old food, unfresh, dirty, cheese wilt, fridge timer | native, proposed |
 | UI-0001 | [Order icons, quantities and remembered rows](../docs/UI-0001.md) | ingredient sprite, fire icon, doubleIcon, display slots, lastOrder | native, proposed |
+| CUST-0001 | [Customer generation and mode gates](../docs/CUST-0001.md) | spawn, bots, fence, timer, salad odds, timeout | native, proposed |
+| CUST-0002 | [Arrival, waiting, handoff and departure](../docs/CUST-0002.md) | CustomerState, LeaveCounter, counter dish, despawn, customer callback | native, proposed |
+| CUST-0003 | [Satisfaction, complaints and review finalisation](../docs/CUST-0003.md) | stars, customer mood, critical fail, complaint timing, tip | native, proposed |
+| LIVE-0002 | [Stream messages and native command routing](../docs/LIVE-0002.md) | Twitch, ViewerRank, subscriber, cancelburgie, chat callback | native, proposed |
+| LIVE-0003 | [Viewer order pool, expiry and repeat policy](../docs/LIVE-0003.md) | queue, bits priority, repeat orders, subscriber only, bot fallback | native, proposed |
+| CUST-0004 | [Bell, songs and customer reactions](../docs/CUST-0004.md) | bell spam, bell2, bellsong, BadKid, head hit | native, proposed |
+| CUST-0005 | [Identity, skin commands and special breeds](../docs/CUST-0005.md) | subscriber skin, breed cache, unique streamer skins, gender, skin selection | native, proposed |
+| CUST-0006 | [Seasonal eligibility, body meshes and avatars](../docs/CUST-0006.md) | Panda, Reindeer, Skeleton, customer models, daytime, new skins | native, proposed |
+| CUST-0007 | [Special outfit selection and gameplay exceptions](../docs/CUST-0007.md) | Critic, Rider, Vampire, Hood, BurgerLover, BadKid, Pirate, Hero | native, proposed |
+| UI-0002 | [Review score and leaderboard display](../docs/UI-0002.md) | star rating, monitor, rank, top six, time deduction, score upload | native, proposed |
+| LIVE-0004 | [Harmony overlaps across customer and order mods](../docs/LIVE-0004.md) | Order Queue, Bigger Burgies, Customer Catalogue, Customer Skin Tweaks, Bell Tweaks, Fridge Expansion, Bananas4Burgies | mod-source, proposed |
+| PROFILE-0011 | [Customer interaction and penalty checklist](../profiles/PROFILE-0011.md) | custom complaint, witness, rating penalty, customer skin | proposed |
+| PROFILE-0012 | [Viewer orders and ingredient extensions](../profiles/PROFILE-0012.md) | additional ingredients, custom command, queue preview, quantity, Harmony compatibility | proposed |
 
 ## Lookup contract
+
+See [customer routes](../docs/customers.md) and [customers.json](customers.json). Search by breed or name, then inspect times by season and compare outfit exclusions and ignored failure IDs with the enum aliases in symbols.json.
 
 For ingredients see the [ingredient routes](../docs/ingredients.md) and [ingredients.json](ingredients.json). Filter entries by itemId or value. Each optional prefab or topping includes the registry key and resources.assets pathId. The optional contents field is the carton’s numeric ingredient ID. Omitted fields indicate no match in this selection. Filter symbols by type ItemId, ChatCommandKeys, CookingFail, DeliveryFail or CriticalFail for numeric values in aliases.
 
@@ -77,7 +92,7 @@ Search [references.json](references.json) by exact ID, then case-insensitive nam
 
 Schema version 1 uses unique string IDs, name and path strings, and string arrays for aliases, builds, evidence and related IDs. Empty builds mean no build assigned. Never interpret an empty list as universal compatibility.
 
-[symbols.json](symbols.json) contains 1161 native members across 156 declaring types for BCK-80c15acf. Each row has string fields build, assembly, namespace, type, kind, identifier, signature, alias and referenceId. Use an empty namespace only for verified global scope. Match exact case and signature including obfuscated names. One row per build, overload and linked reference. An empty search result means undocumented.
+[symbols.json](symbols.json) contains 1529 native members across 198 declaring types for BCK-80c15acf. Each row has string fields build, assembly, namespace, type, kind, identifier, signature, alias and referenceId. Use an empty namespace only for verified global scope. Match exact case and signature including obfuscated names. One row per build, overload and linked reference. An empty search result means undocumented.
 
 The alias summarises responsibility. Use referenceId to resolve behaviour and related systems in references.json. The token is the exact assembly metadata locator (06 MethodDef or 04 Field). The build key limits compatibility. Access records visibility. Method dispatch records the declaration flags, not the opcode at every call site. A plus separates nested types. Parameter types are ordered, with C# primitive aliases.
 
