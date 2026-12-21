@@ -7,7 +7,7 @@ A reference library for Burgie's Cozy Kitchen to aid and assist in mod developme
 2. Compare your assemblies with the [build fingerprints](compatibility/ARCH-0001.md). Read the matching entry and its evidence labels.
 3. If a topic is missing, check [coverage](investigation/coverage.md) before starting a new investigation.
 
-Phase 1 establishes the research process and build inventory. Gameplay and implementation findings are still pending.
+Phase 2 maps the native architecture of one [game snapshot](compatibility/ARCH-0001.md). Start with [startup and services](docs/ARCH-0002.md), [game state](docs/ARCH-0003.md), [theme replacement](docs/ARCH-0004.md), [item ownership](docs/ARCH-0005.md), [restocking](docs/ARCH-0006.md), [resource lookup](docs/ARCH-0007.md) or [patch selection](docs/ARCH-0008.md). Findings come from static inspection. Runtime checks remain open.
 
 ## Library map
 

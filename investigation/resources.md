@@ -37,3 +37,9 @@ Archive entry counts only. All listed versions are package labels. Each archive 
 GitHub connector reads repository metadata, branches, commits and files. It supports branch creation, trees, commits, ref updates and draft PRs. Check permissions each session. The connector does not expose a dedicated recursive tree listing here. Use commit history and file reads to verify changes.
 
 Python 3 with zipfile and hashlib, unzip and Git are available. No dotnet, mono, monodis or ilspycmd found on PATH. UnityPy, dnfile, dncil and pefile were unavailable in the checked Python environment. Bundled libraries do not establish a working decompiler. No dependency was installed. No playable runtime was verified.
+
+## Phase 2 update
+
+The inventory above records Phase 1 availability. Phase 2 matched all four [Managed hashes](../compatibility/ARCH-0001.md). A session-local Python standard-library reader inspected CLI metadata and method bodies without executing assemblies. No external dependency was installed. The [patch reference](../docs/ARCH-0008.md) also checks selected source declarations from three packages.
+
+To reproduce, open the matching Assembly-CSharp.dll in a managed IL reader. Resolve the [index](../index/symbols.json) token in that module, check declaring type, signature and flags, then inspect calls, field operands, conditional branches and delegate targets. Follow generated MoveNext and closure bodies when the caller schedules work. For enum values use Constant rows. Do not assume two methods with the same obfuscated name share semantics. No distinct obfuscated type or field names were established in the selected paths. Compiler-generated names are retained where relevant.
