@@ -1,5 +1,8 @@
 # BCK-Modding-Reference-Library
-A reference library for Burgie's Cozy Kitchen to aid and assist in mod development
+
+An **unofficial community modding reference** for Burgie's Cozy Kitchen. Independent of the game's developer and publisher. Native findings cover one [identified snapshot](compatibility/README.md). Examples and recommendations are labelled separately.
+
+[Contribution guide](CONTRIBUTING.md) · [Coverage](investigation/coverage.md) · [Retrieval exercises](investigation/retrieval.md) · [Proposed licensing](docs/licensing.md)
 
 ## Build a feature
 

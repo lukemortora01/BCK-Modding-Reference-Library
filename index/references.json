@@ -551,7 +551,8 @@
         "dock",
         "snap",
         "undock",
-        "snap back to holder"
+        "snap back to holder",
+        "new dockable object"
       ],
       "related": [
         "OBJ-0003",
@@ -714,7 +715,8 @@
         "shop tablet return",
         "onion sack bounce",
         "undock",
-        "docking scale bounce"
+        "docking scale bounce",
+        "native docking scale bounce"
       ],
       "related": [
         "OBJ-0003",
@@ -1006,7 +1008,9 @@
         "cleaning song",
         "tickbox",
         "sack placement",
-        "docking sound"
+        "docking sound",
+        "bun pickup sound",
+        "native bun pickup sound"
       ],
       "related": [
         "SFX-0001",
@@ -1597,7 +1601,8 @@
         "burn",
         "heat carryover",
         "cooking states",
-        "cookable ingredient"
+        "cookable ingredient",
+        "new cookable ingredient"
       ],
       "related": [
         "PROFILE-0008",
@@ -2798,7 +2803,9 @@
         "cache",
         "theme change",
         "restart game",
-        "stale object"
+        "stale object",
+        "lifecycle requirements",
+        "object lifecycle"
       ],
       "related": [
         "ARCH-0002",
@@ -2992,7 +2999,10 @@
         "Fridge Expansion",
         "rail",
         "jar pickup",
-        "throw return"
+        "throw return",
+        "rejected approach",
+        "previously rejected design approach",
+        "pickle jar lift"
       ],
       "related": [
         "DESIGN-0003",

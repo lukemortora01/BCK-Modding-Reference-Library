@@ -2,12 +2,14 @@
 
 Checked 2026-12-21 by listing archives and reading selected metadata. Inputs remain outside GitHub. Availability in another workspace must be checked again.
 
-## Supplied project inputs
+## Phase 1 inventory at intake
+
+Later sections supersede these initial access limits. For cross-phase results use the [coverage register](coverage.md).
 
 | Input | Available evidence | Boundary |
 | --- | --- | --- |
-| Game data | 172 DLLs under Managed, including [the fingerprinted assemblies](../compatibility/ARCH-0001.md) | No method inspection or game executable in this data archive |
-| Unity data | level0, level1, globalgamemanagers, four .assets files including resources and sharedassets0/1, resource sidecars | No loose .prefab files found. Embedded objects and paths unresolved |
+| Game data | 172 DLLs under Managed, including [the fingerprinted assemblies](../compatibility/ARCH-0001.md) | Methods inspected from Phase 2 onward. No playable executable established by this data archive |
+| Unity data | level0, level1, globalgamemanagers, four .assets files including resources and sharedassets0/1, resource sidecars | No loose .prefab files found. Selected [embedded records](../index/visuals.json) later mapped. Full hierarchy unresolved |
 | BepInEx Windows x64 | Standalone package labelled 5.4.23.6, 0Harmony.dll, 0Harmony20.dll, BepInEx.Harmony.dll, HarmonyXInterop.dll and Mono.Cecil.dll | Loader variants differ. Exact active Harmony version unknown |
 | Example mods | FriedEgg contains BurgiesChickenMod.dll, Pickles contains BurgiesPickleMod.dll, Icecream contains BurgiesIceCreamMod.dll, BurgiesFryerModSrc contains BurgiesFryerMod.dll | No .cs entries in these four ZIPs. Some include assets or configs |
 | Ordering instructions | Text file points to [the command page](https://heynaugames.com/burgie-commands) | No local rule text. Page contents and build applicability unchecked |

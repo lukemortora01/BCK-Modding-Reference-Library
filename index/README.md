@@ -25,13 +25,13 @@
 | PHYS-0004 | [Projectile bounce and sticking](../docs/PHYS-0004.md) | crossbow bolt, collision exception, rolling, projectile | native, proposed |
 | PROFILE-0001 | [Holdable object](../profiles/PROFILE-0001.md) | pickup, hand pose, grab item | proposed |
 | PROFILE-0002 | [Interactive object](../profiles/PROFILE-0002.md) | hover, right click, click object | proposed |
-| PROFILE-0003 | [Dockable object](../profiles/PROFILE-0003.md) | dock, snap, undock, snap back to holder | proposed |
+| PROFILE-0003 | [Dockable object](../profiles/PROFILE-0003.md) | dock, snap, undock, snap back to holder, new dockable object | proposed |
 | PROFILE-0004 | [Throwable object](../profiles/PROFILE-0004.md) | impulse, bounce, throw to return | proposed |
 | PROFILE-0005 | [Stackable object](../profiles/PROFILE-0005.md) | content, height, stack layers | proposed |
 | PROFILE-0006 | [Ingredient container](../profiles/PROFILE-0006.md) | stock, refill, sauce, ingredient dispenser | proposed |
 | PROFILE-0007 | [Floor hazard](../profiles/PROFILE-0007.md) | spill, slip, cleanup, slip hazard | proposed |
 | ANIM-0001 | [Item scale punch and tween conventions](../docs/ANIM-0001.md) | scale bounce, PunchAnim, elasticity, native helper, landing pulse, item punch | native, proposed |
-| ANIM-0002 | [Tablet docking and onion sack landing](../docs/ANIM-0002.md) | dock scale bounce, shop tablet return, onion sack bounce, undock, docking scale bounce | native, proposed |
+| ANIM-0002 | [Tablet docking and onion sack landing](../docs/ANIM-0002.md) | dock scale bounce, shop tablet return, onion sack bounce, undock, docking scale bounce, native docking scale bounce | native, proposed |
 | ANIM-0003 | [Stock withdrawal, restoration and container punch](../docs/ANIM-0003.md) | pickup scale grow, return shrink, stock bounce, onion pickup, bun pickup | native, proposed |
 | ANIM-0004 | [Grill landing and cook-state changes](../docs/ANIM-0004.md) | patty placement, grill scale bounce, cooking, burning, grill bounce | native, proposed |
 | ANIM-0005 | [Chopping and dish placement](../docs/ANIM-0005.md) | cutting board, back pieces, ingredient placement bounce, stack punch, stack bounce, chopping bounce | native, proposed |
@@ -43,7 +43,7 @@
 | ANIM-0011 | [Customer expressions and bell animation](../docs/ANIM-0011.md) | happy, angry, disappointed, BellPlayingAnim | native, proposed |
 | ANIM-0012 | [Splatter growth, paper crumple and disposal](../docs/ANIM-0012.md) | mess appearance, cleaning, paper punch, trash shrink | native, proposed |
 | SFX-0001 | [Audio lookup and playback](../docs/SFX-0001.md) | SoundId, pitch, volume, spatial audio, loop stop, startup silence, play a sound, local sound, global sound | native, proposed |
-| SFX-0002 | [Which interaction plays which sound](../docs/SFX-0002.md) | bun pickup, onion pickup, onion sack, tablet dock, drop, cleaning song, tickbox, sack placement, docking sound | native, proposed |
+| SFX-0002 | [Which interaction plays which sound](../docs/SFX-0002.md) | bun pickup, onion pickup, onion sack, tablet dock, drop, cleaning song, tickbox, sack placement, docking sound, bun pickup sound, native bun pickup sound | native, proposed |
 | SFX-0003 | [Bell, cooking, fire and switches](../docs/SFX-0003.md) | Bell, Cleaning, PotBoil, PanFry, PanFryLoud, PanFrySoft, PanFireStart, PanFireLoop, PanFireStop, Fireball, StoveOn, StoveOff, SwitchOn, SwitchOff | native, proposed |
 | SFX-0004 | [Storage, surfaces and chopping](../docs/SFX-0004.md) | GetFromWoodCounter, PutOnMetalCounter, GetFromMetalCounter, PutOnStorage, GetFromStorage, PutOnFryingPan, GetFromFryingPan, CookState, TapWater, PutOnDishrack, GetFromDishrack, CuttingBoard | native, proposed |
 | SFX-0005 | [Doors, fence, coins, trash and sauce](../docs/SFX-0005.md) | FreezerOpen, FreezerClose, FreezerCreak, FenceOpen, FenceClose, FenceTryOpen, CoinGetSmall, CoinGetMid, CoinGetBig, CoinPutSmall, CoinPutMid, TrashUse, TrashOpen, TrashClose, SplashSauce | native, proposed |
@@ -63,7 +63,7 @@
 | ING-0008 | [Ingredient mod implementation comparisons](../docs/ING-0008.md) | Fridge Expansion, Bananas4Burgies, More Stock, Bigger Burgies, pickle jar, egg, bacon | mod-source, proposed |
 | LIVE-0001 | [Viewer text to ingredient lists](../docs/LIVE-0001.md) | livestream, Twitch, ChatCommandKeys, viewer order, negation, raw request | native, proposed |
 | PROFILE-0008 | [Stocked and choppable ingredient](../profiles/PROFILE-0008.md) | new ingredient checklist, whole food, cut portions, held transform, choppable ingredient | proposed |
-| PROFILE-0009 | [Cookable and multi-stage ingredient](../profiles/PROFILE-0009.md) | custom grill, burn, heat carryover, cooking states, cookable ingredient | proposed |
+| PROFILE-0009 | [Cookable and multi-stage ingredient](../profiles/PROFILE-0009.md) | custom grill, burn, heat carryover, cooking states, cookable ingredient, new cookable ingredient | proposed |
 | PROFILE-0010 | [Orderable burger topping or dispenser](../profiles/PROFILE-0010.md) | order integration, random customer, raw variants, complaint text, review recap, burger topping | proposed |
 | STOCK-0001 | [Capacity, depletion and refill order](../docs/STOCK-0001.md) | stock capacity, finite slots, unlimited cheese, reverse refill, more stock, refill shelf, unlimited supply | native, proposed |
 | STOCK-0002 | [Customer freshness and fridge staleness](../docs/STOCK-0002.md) | old food, unfresh, dirty, cheese wilt, fridge timer, freshness, stale food | native, proposed |
@@ -106,13 +106,13 @@
 | HELPER-0003 | [Rebind one owned object after kitchen replacement](../helpers/HELPER-0003.md) | idempotent setup, sceneLoaded, sceneUnloaded, coroutine cancellation, unsubscribe | proposed |
 | HELPER-0004 | [Cancellable delay with a binding check](../helpers/HELPER-0004.md) | DOTween, safe callback, owned sequence, stale target, generation | proposed |
 | HELPER-0005 | [Observe an exact Harmony overload and limit diagnostic noise](../helpers/HELPER-0005.md) | BepInEx logging, patch owner, LogDebug, UnpatchSelf, rate limit | proposed |
-| ARCH-0009 | [Object lifetime and replacement boundaries](../docs/ARCH-0009.md) | Unity destroyed object, game restart, main menu, scene unload, duplicate setup, cache, theme change, restart game, stale object | native, proposed |
+| ARCH-0009 | [Object lifetime and replacement boundaries](../docs/ARCH-0009.md) | Unity destroyed object, game restart, main menu, scene unload, duplicate setup, cache, theme change, restart game, stale object, lifecycle requirements, object lifecycle | native, proposed |
 | ARCH-0010 | [Tween cancellation, completion and ownership](../docs/ARCH-0010.md) | DOTween Kill, SetLink, nested sequence, OnKill, OnComplete, recycling, stop animation, cancel tween | native, mod-source, proposed |
 | DESIGN-0003 | [Make actions forgiving and destinations specific](../design/DESIGN-0003.md) | aim tolerance, snap, receiver priority, collision grace, player convenience | native, inferred, proposed |
 | DESIGN-0004 | [Use silhouette, support and variation to communicate state](../design/DESIGN-0004.md) | natural stock, controlled randomness, rounded geometry, palette, packaging | native, inferred, proposed |
 | DESIGN-0005 | [Match motion and sound to the action](../design/DESIGN-0005.md) | scale bounce, positional punch, animation speed, sound timing, snappy return | native, inferred, proposed |
 | DESIGN-0006 | [Keep controls and displays consistent with effective state](../design/DESIGN-0006.md) | readable icons, customer feedback, conditional settings, order preview, UX | native, inferred, proposed |
-| LESSON-0001 | [Take the pickle jar through the retaining bar](../design/LESSON-0001.md) | Fridge Expansion, rail, jar pickup, throw return | mod-source, observed, proposed |
+| LESSON-0001 | [Take the pickle jar through the retaining bar](../design/LESSON-0001.md) | Fridge Expansion, rail, jar pickup, throw return, rejected approach, previously rejected design approach, pickle jar lift | mod-source, observed, proposed |
 | LESSON-0002 | [Keep stock poses independent of withdrawal order](../design/LESSON-0002.md) | More Stock, natural variation, shelf pile, pickup grow | mod-source, inferred, proposed |
 | LESSON-0003 | [Give the book one valid dock](../design/LESSON-0003.md) | Customer Catalogue, wildcard surface, hook area, book return | mod-source, observed, proposed |
 | LESSON-0004 | [Make the spine and reader agree with the book](../design/LESSON-0004.md) | Customer Catalogue, semicircular spine, binding, reader transition | mod-source, observed, proposed |

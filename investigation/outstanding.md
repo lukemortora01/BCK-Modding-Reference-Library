@@ -8,7 +8,7 @@
 | Which lifecycle operations overlap? | Trace startup ordering, season listener order, interrupted resets, held warehouse items, reloads and teardown | Method-local order cannot prove runtime order or counts |
 | Are other builds or mod sets compatible? | Recheck hashes, obfuscated identifiers, concrete overrides and competing patches | Tokens and signatures cover one snapshot |
 | Which loader is actually installed? | Compare local loader and Harmony hashes with the standalone and example packages | Avoid assuming package compatibility |
-| Are exact mod revisions available? | Match source and DLL versions. Seek Order Queue source and any available original example sources | Three packages checked for selected declarations only |
+| Are exact mod revisions available? | Match source and DLL versions. Seek Order Queue source and any available original example sources | See [version comparisons](design-evidence.md). Source-to-binary equivalence remains open |
 | What did prior reports establish? | Reproduce individual observations or locate primary evidence without publishing private material | Keep historical leads unverified |
 | Which ordering rules apply? | Check the linked instructions against the target build and mode | [Native viewer parsing](../docs/LIVE-0001.md) is documented for one build. External instructions and live behaviour remain unverified |
 | Can runtime checks be reproduced? | Establish a test environment, build, enabled mods and expected outcomes | No tested claims yet |
