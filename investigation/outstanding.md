@@ -7,8 +7,8 @@
 | What is actually instantiated? | Confirm the build-index 1 scene name, remaining bindings, cross-theme object IDs and scene hierarchy with an asset reader or runtime trace | Resource keys and code paths are verified, selected [asset records](../docs/PHYS-0002.md) were inspected. Full scene wiring remains open |
 | Which lifecycle operations overlap? | Trace startup ordering, season listener order, interrupted resets, held warehouse items, reloads and teardown | Method-local order cannot prove runtime order or counts |
 | Are other builds or mod sets compatible? | Recheck hashes, obfuscated identifiers, concrete overrides and competing patches | Tokens and signatures cover one snapshot |
-| Which loader is actually installed? | Compare local loader and Harmony hashes with the standalone and example packages | Avoid assuming package compatibility |
-| Are exact mod revisions available? | Match source and DLL versions. Seek Order Queue source and any available original example sources | See [version comparisons](design-evidence.md). Source-to-binary equivalence remains open |
+| Which loader is actually installed? | Compare local loader and Harmony hashes with the standalone framework package | Avoid assuming package compatibility |
+| Are exact mod revisions available? | Match source and DLL versions. Seek project-owned Order Queue source | See [version comparisons](design-evidence.md). Source-to-binary equivalence remains open |
 | What did prior reports establish? | Reproduce individual observations or locate primary evidence without publishing private material | Keep historical leads unverified |
 | Which ordering rules apply? | Check the linked instructions against the target build and mode | [Native viewer parsing](../docs/LIVE-0001.md) is documented for one build. External instructions and live behaviour remain unverified |
 | Can runtime checks be reproduced? | Establish a test environment, build, enabled mods and expected outcomes | No tested claims yet |
@@ -34,7 +34,7 @@ Owner decisions pending are review of the draft before any merge and [licensing 
 - Run the [onion acceptance test](../docs/ingredients.md) on the matching build. Compare raw and cooked returns, fresh food left on a stationary slot during customer change, cheese after fridge closure and two consecutive global resets.
 - Measure cooking timing, smoke, extinguishing and smash interruption under turbo and extractor. Verify other kitchens and runtime collider sizes.
 - Check alias collisions across languages, unsupported quantities, visible and remembered orders, Twitch queue changes, review text and actual rewards. An ingredient score is not proof of a currency award.
-- Compare the four source packages against installed binaries and each other. Check custom loose food ageing in Fridge Expansion and locate any later banana order code. Obtain original source for the four [compiled examples](ingredient-examples.md) if deeper attribution is needed.
+- Compare the four source packages against installed binaries and each other. Check custom loose food ageing in Fridge Expansion and locate any later banana order code.
 - Before implementing a new ingredient, settle capacity, allowed returns, state carryover, raw order eligibility, odds, substitutes, count limits and penalties using the [profiles](../profiles/README.md). No new project convention is assumed.
 
 ## Phase 6 checks

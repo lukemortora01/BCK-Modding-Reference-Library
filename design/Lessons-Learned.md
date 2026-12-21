@@ -1,6 +1,6 @@
 # Lessons learned
 
-Open a record for the requirement, earlier approach, alternative, reason, acceptance test and evidence. Rows 1–14 are mod-specific decisions. Rejections apply to that interaction only. A change in source establishes an implementation, while a report establishes experience with a particular iteration. Neither proves the current version passes.
+Open a record for the requirement, earlier approach, alternative, reason, acceptance test and evidence. Rows 1–14 are mod-specific decisions. Row 15 derives a proposed check from native onion handling. Rejections apply to that interaction only. A change in source establishes an implementation, while a report establishes experience with a particular iteration. Neither proves the current version passes.
 
 | ID | Origin | Question or action | Classification and limit |
 | --- | --- | --- | --- |
@@ -18,6 +18,6 @@ Open a record for the requirement, earlier approach, alternative, reason, accept
 | [LESSON-0012](LESSON-0012.md) | Order Queue | Preserve edits and distinguish priority from arrival order | Rejected replacing native edits, binary evidence |
 | [LESSON-0013](LESSON-0013.md) | Bun Top QOL | Test pickup after granting placement permission | Positive report, isolated tests pending |
 | [LESSON-0014](LESSON-0014.md) | Fridge Expansion | Preserve identity across packaging and serving | Packaging revision, rendering untested |
-| [LESSON-0015](LESSON-0015.md) | Example mod comparison | Follow the object through the next action | General recommendation from binary comparisons |
+| [LESSON-0015](LESSON-0015.md) | Native onion handling | Follow the object through the next action | Static admission and evaluation evidence, proposed state tests |
 
 [Evidence by version](../investigation/design-evidence.md) · [Proposed defaults](Design-Decisions.md) · [Design guide](Design-Principles.md)

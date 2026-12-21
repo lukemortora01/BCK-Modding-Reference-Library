@@ -12,7 +12,7 @@ Read this first at each phase boundary. Use the active investigation branch whil
 | Branch | investigation/phase-1-foundation · draft PR #2 for Phases 3–11 · PR #1 merged through Phase 2 |
 | Release and Steam build | Unknown. Unity header 6000.3.26f1 |
 | Snapshot | BCK-80c15acf · [full hashes](../compatibility/ARCH-0001.md) · game ZIP, Assembly-CSharp.dll and DOTween.dll matched |
-| Evidence | Static CLI metadata, IL, selected asset records and mod-source checks plus selected example binary metadata and IL. No gameplay verification |
+| Evidence | Static CLI metadata, IL, selected asset records and mod-source checks plus separately scoped project-owned Order Queue binary observations. No gameplay verification |
 
 ## Completed scope
 

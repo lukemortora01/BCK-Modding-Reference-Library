@@ -20,7 +20,7 @@ Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md) and 
 
 ## Application notes
 
-Use one authoritative heat owner per occupied slot. Compare native per-state thresholds with the cumulative mod examples.
+Use one authoritative heat owner per occupied slot. Compare [native per-state thresholds](../docs/ING-0003.md) with the cumulative timers in [Fridge Expansion 0.5.7 and Bananas4Burgies 0.5.1](../docs/ING-0008.md).
 
 1. Decide pan, grill or both. List each admissible input and withdrawal ID, stage boundaries, whether partial heat persists, turbo and extractor policy and what extinguishes fire.
 2. Reserve an empty powered or unpowered receiver only after validation. Prevent native and custom systems from advancing the same item. Keep a reversible mapping between slot, item and stage.

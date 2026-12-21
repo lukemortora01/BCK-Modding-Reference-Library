@@ -14,7 +14,7 @@ Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md). App
 
 **Technical acceptance**
 
-- [ ] Trace one unit from supply to service and a second to disposal. Check count, freshness and next customer.
+- [ ] Trace one unit from supply to service and a second to disposal. Check count, freshness and next customer. For orderable states compare a matching and nonmatching preparation against the same request. Record which states share capacity and which satisfy the order.
 
 **Dependencies** · [ING-0001](../docs/ING-0001.md) · [STOCK-0002](../docs/STOCK-0002.md) · [ING-0004](../docs/ING-0004.md) · [ING-0005](../docs/ING-0005.md) · [ING-0007](../docs/ING-0007.md) · [PHYS-0003](../docs/PHYS-0003.md) · [DESIGN-0004](../design/DESIGN-0004.md) · [DESIGN-0006](../design/DESIGN-0006.md) · [LESSON-0015](../design/LESSON-0015.md)
 

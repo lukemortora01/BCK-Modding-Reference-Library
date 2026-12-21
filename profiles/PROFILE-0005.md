@@ -8,19 +8,19 @@ Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md). App
 | Recommended default | Use dish content for burger layers. |
 | Optional | Extra rotation variation |
 | Choose one | retained body / reconstructed layer |
-| Lifecycle | Release owned meshes and restore suppressed collisions. |
+| Lifecycle | Release owned visuals on clear. Recompute supported height and hitbox after each accepted change. |
 | Compatibility | Preserve foreign layers and count modifiers. |
 | Clarify only if unresolved | Do layers remain individually removable? |
 
 **Technical acceptance**
 
-- [ ] Insert two equal units, remove one and compare count, hitbox and appearance.
+- [ ] Compare one cheese, a second admitted cheese and a refused third on a valid native burger. Verify the displayed count and hitbox after each attempt and after clearing. Test individual removal only where supported.
 
 **Dependencies** · [OBJ-0005](../docs/OBJ-0005.md) · [ING-0004](../docs/ING-0004.md) · [ANIM-0005](../docs/ANIM-0005.md)
 
 ## Application notes
 
-Choose retained bodies or reconstructed contents. Define receiver eligibility, repeated ID rotation, height, contamination propagation, collider growth and visual cleanup.
+Follow [native dish reconstruction](../docs/OBJ-0005.md) for burger contents. For a custom retained-body stack, specify a separate ownership model. Define receiver eligibility, repeated ID rotation, height, contamination propagation, collider growth and visual cleanup.
 
 ## Acceptance scenario to run
 
@@ -37,6 +37,6 @@ Suggested [reliability cases](../docs/reliability.md) for this profile include A
 
 ## Design acceptance
 
-- [ ] Add and remove layers at the edge. Support, count and the next target remain clear during and after feedback.
+- [ ] Add layers at the edge and clear the dish. Support, count and the next target remain clear during and after feedback.
 
 [DESIGN-0003](../design/DESIGN-0003.md) · [DESIGN-0004](../design/DESIGN-0004.md) · [DESIGN-0005](../design/DESIGN-0005.md) · [LESSON-0015](../design/LESSON-0015.md)

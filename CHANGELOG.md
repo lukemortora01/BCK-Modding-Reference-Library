@@ -26,7 +26,7 @@ Phase 6 draft. Added [customer routes](docs/customers.md), seven CUST, three LIV
 
 ## 0.5.0 — 2026-12-21
 
-Phase 5 draft. Added [seven ingredient routes](docs/ingredients.md), eight ING, two STOCK, one LIVE, one UI and three preliminary PROFILE entries. Added 403 symbols while retaining all 758 earlier entries. [Ingredient metadata](index/ingredients.json) covers 44 IDs, 40 prefab records and 31 topping records. Compared four mod source packages and four binary-only examples. No gameplay tests or mod changes.
+Phase 5 draft. Added [seven ingredient routes](docs/ingredients.md), eight ING, two STOCK, one LIVE, one UI and three preliminary PROFILE entries. Added 403 symbols while retaining all 758 earlier entries. [Ingredient metadata](index/ingredients.json) covers 44 IDs, 40 prefab records and 31 topping records. Retained comparisons cover four project-owned sources. No gameplay tests or mod changes.
 
 ## 0.4.0 — 2026-12-21
 

@@ -30,7 +30,7 @@ For each thread, seek only the missing decision or the outcome on an identified 
 | Customer Skin Tweaks 11 | Check restricted choices and rank visibility with other chat hooks. |
 | Order Queue 12 | Original source unavailable. Check edits, ties and live service order against the preview. |
 | Bun Top QOL 13 | Isolate rear lettuce and collision restoration after interrupted pickups. |
-| Four examples 15 | [Binary records](ingredient-examples.md) only. Original history and combined compatibility unknown. |
+| Native onion handling 15 (Phase 12 revision) | [Native transition and service checks](../design/LESSON-0015.md). Run matched, mismatched, missing and burnt trials on a known build. |
 
 ## Mod archive fingerprints
 

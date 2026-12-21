@@ -4,8 +4,8 @@
 | --- | --- | --- |
 | BCK-80c15acf | [Exact game and loader fingerprints](ARCH-0001.md) · Unity header 6000.3.26f1 | Static baseline only. Public release and Steam build ID unknown. |
 | Native symbols and assets | [Managed declarations](../index/symbols.json) · [selected resources](../investigation/resources.md) | Match the full assembly hash for each module. Match asset containers separately. Tokens and path IDs are local. |
-| Loader and hooks | BepInEx Windows x64 package 5.4.23.6 and [patch review](patches.md) | Installed loader and patch order unknown. Example packages include another BepInEx binary. |
-| Mod examples | [Package evidence and limits](../investigation/design-evidence.md) | Source inspection or binary observation as specified. No general interoperability claim. |
+| Loader and hooks | BepInEx Windows x64 package 5.4.23.6 and [patch review](patches.md) | Installed loader and patch order unknown. Compare installed modules with the standalone framework hashes. |
+| Project implementations | [Package evidence and limits](../investigation/design-evidence.md) | Source inspection or binary observation as specified. No general interoperability claim. |
 | Other builds | No second matched baseline | Unknown. Recheck affected claims before reuse. |
 
 ## After a game update

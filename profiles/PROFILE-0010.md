@@ -28,7 +28,7 @@ Decide which physical states satisfy each order before adding the icon.
 4. Define a matrix of absent, correct, wrong state, short, excess, forbidden, dirty, unfresh and burnt. Decide when failures combine, supply complaint text and verify actual star deductions. Test normal, Critic, Rider and Twitch warning behaviour.
 5. Test chat cancellation, random bot, no-stock start, repeated viewer, failed insertion, dropped burger, cleanup and theme switch. Run with other quantity, icon and queue consumers enabled. Confirm one item or layer and one intended feedback sequence per action.
 
-**Owner choices.** Raw explicitly requestable or hidden, random eligibility and odds, order quantity and family caps, exact substitutes, unavailable ingredient fallback, complaint wording and penalty weight. No default is implied by the example mods.
+**Owner choices.** Raw explicitly requestable or hidden, random eligibility and odds, order quantity and family caps, exact substitutes, unavailable ingredient fallback, complaint wording and penalty weight. Use [native family rules](../docs/ING-0005.md) only for a matching case. Check [LESSON-0015](../design/LESSON-0015.md) before treating admission as fulfilment.
 
 ## Scope and retrieval
 

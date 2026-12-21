@@ -11,7 +11,6 @@ Later sections supersede these initial access limits. For cross-phase results us
 | Game data | 172 DLLs under Managed, including [the fingerprinted assemblies](../compatibility/ARCH-0001.md) | Methods inspected from Phase 2 onward. No playable executable established by this data archive |
 | Unity data | level0, level1, globalgamemanagers, four .assets files including resources and sharedassets0/1, resource sidecars | No loose .prefab files found. Selected [embedded records](../index/visuals.json) later mapped. Full hierarchy unresolved |
 | BepInEx Windows x64 | Standalone package labelled 5.4.23.6, 0Harmony.dll, 0Harmony20.dll, BepInEx.Harmony.dll, HarmonyXInterop.dll and Mono.Cecil.dll | Loader variants differ. Exact active Harmony version unknown |
-| Example mods | FriedEgg contains BurgiesChickenMod.dll, Pickles contains BurgiesPickleMod.dll, Icecream contains BurgiesIceCreamMod.dll, BurgiesFryerModSrc contains BurgiesFryerMod.dll | No .cs entries in these four ZIPs. Some include assets or configs |
 | Ordering instructions | Text file points to [the command page](https://heynaugames.com/burgie-commands) | No local rule text. Page contents and build applicability unchecked |
 | Screenshots | Five WebP files labelled livestream settings, livestream panel with and without an order, disabled panel and leaderboard panel | Labels inventoried. No gameplay conclusions from filenames |
 | Prior work | Selected conversation summaries, reported observations and saved package metadata | Incomplete history. Use as search leads only. No transcripts or private logs in this repository |
@@ -67,7 +66,7 @@ The ZIP and Assembly-CSharp.dll match [ARCH-0001](../compatibility/ARCH-0001.md)
 | MoreStock 0.3.5 | f8b6c9dba95c5772838fe521da6e306e2c8c9cb36338dd3f429fd43a977572c2 |
 | BiggerBurgies 0.4.5 | b4ca1ad4cb2828385dc2b72dd9aa9a12d831212153b52f9cc1627553f16fa673 |
 
-The [four additional examples](ingredient-examples.md) have separate DLL fingerprints and selected managed IL observations. No assemblies, mod source, proprietary assets or private discussions are included.
+The four project packages above are version-specific evidence for their own implementations. No source-to-binary equivalence is assumed.
 
 ## Phase 6 package evidence
 

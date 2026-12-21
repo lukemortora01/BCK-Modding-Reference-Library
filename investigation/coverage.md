@@ -24,7 +24,7 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | ING physical lifecycle | Complete | [Seven representative routes](../docs/ingredients.md), [44 asset mappings](../index/ingredients.json), [board](../docs/ING-0002.md), [heat](../docs/ING-0003.md), [assembly](../docs/ING-0004.md) and prior disposal paths | 5 |
 | STOCK | Complete | [Seven sampled boxes](../docs/STOCK-0001.md), refill direction, customer and [fridge freshness](../docs/STOCK-0002.md) | 5 |
 | ING scoring | Complete | [Required and avoided checks](../docs/ING-0005.md), [complaints and star deductions](../docs/ING-0006.md), [random requests](../docs/ING-0007.md) | 5 |
-| Mod comparisons | Partial | [Four source packages](../docs/ING-0008.md), [four binary-only examples](ingredient-examples.md). Runtime interactions unknown | 5 |
+| Mod comparisons | Partial | [Four approved project sources](../docs/ING-0008.md). Runtime interactions unknown | 5 |
 | CUST visit and feedback | Complete | [Mode gates, service, reactions and bell](../docs/customers.md) on selected paths | 6 |
 | CUST appearance and exceptions | Complete | [Breed and outfit records](../index/customers.json), [skin commands](../docs/CUST-0005.md), [special behaviour](../docs/CUST-0007.md) | 6 |
 | LIVE | Partial | [Commands](../docs/LIVE-0002.md), [parser](../docs/LIVE-0001.md), [eligibility, priority and history](../docs/LIVE-0003.md). Live delivery and reconnect untested | 5–6 |
@@ -38,7 +38,7 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | ARCH lifetime | Complete | [Replacement boundaries](../docs/ARCH-0009.md) and [tween ownership](../docs/ARCH-0010.md) for inspected paths | 8 |
 | FIX | Partial | [Eight records](issues.md). H1 correlated to module IDs. Suspected causes and mitigations await controlled trials | 8 |
 | Development standards | Complete | [Proposed review and acceptance matrix](../docs/reliability.md), [compatibility review](../compatibility/patches.md) and [issue template](../templates/issue.md) | 8 |
-| LESSON | Partial | [15 lessons](../design/Lessons-Learned.md) cover 11 project mods and four examples. [Missing history and runtime checks](design-evidence.md) | 9 |
+| LESSON | Partial | [15 lessons](../design/Lessons-Learned.md) cover 11 project mods and a native onion comparison. [Missing history and runtime checks](design-evidence.md) | 9, 12 |
 | PROFILE | Complete | [22 profiles](../profiles/README.md), [common checks](../profiles/common.md) and [inheritance](../index/profiles.json) cover all requested roles. Runtime acceptance pending | 3, 5–10 |
 | Vocabulary and workflow | Complete | [Glossary](../index/glossary.md), [quick choices](../index/quick.md), [instructions](../AGENTS.md) and [seven worked requests](../examples/requests.md) | 10 |
 | HELPER | Partial | [Eight source templates](../helpers/README.md) documented. Build and lifecycle tests pending | 4, 8, 10 |

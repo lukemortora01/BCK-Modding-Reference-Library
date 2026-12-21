@@ -60,7 +60,7 @@
 | ING-0005 | [Required, avoided and incorrectly cooked food](../docs/ING-0005.md) | OrderEvaluator, double cheese, missing topping, raw vs burnt, extra ingredient, extra portions, wrong doneness | native, proposed |
 | ING-0006 | [Complaints and star deductions](../docs/ING-0006.md) | rating, delivery fail, fire warning, critic, rider, penalty | native, proposed |
 | ING-0007 | [Random ingredient requests and filtering](../docs/ING-0007.md) | random burger, probabilities, unlocks, avoid list, salad | native, proposed |
-| ING-0008 | [Ingredient mod implementation comparisons](../docs/ING-0008.md) | Fridge Expansion, Bananas4Burgies, More Stock, Bigger Burgies, pickle jar, egg, bacon | mod-source, proposed |
+| ING-0008 | [Ingredient mod implementation comparisons](../docs/ING-0008.md) | Fridge Expansion, Bananas4Burgies, More Stock, Bigger Burgies, pickle jar, egg, bacon, Fridge Expansion fried eggs | mod-source, proposed |
 | LIVE-0001 | [Viewer text to ingredient lists](../docs/LIVE-0001.md) | livestream, Twitch, ChatCommandKeys, viewer order, negation, raw request | native, proposed |
 | PROFILE-0008 | [Stocked and choppable ingredient](../profiles/PROFILE-0008.md) | new ingredient checklist, whole food, cut portions, held transform, choppable ingredient | proposed |
 | PROFILE-0009 | [Cookable and multi-stage ingredient](../profiles/PROFILE-0009.md) | custom grill, burn, heat carryover, cooking states, cookable ingredient, new cookable ingredient | proposed |
@@ -126,7 +126,7 @@
 | LESSON-0012 | [Preserve edits and distinguish priority from arrival order](../design/LESSON-0012.md) | Order Queue, FIFO ties, queue preview, repeat history | observed, proposed |
 | LESSON-0013 | [Test pickup after granting placement permission](../design/LESSON-0013.md) | Bun Top QOL, chopping board, rear lettuce, collision grace | mod-source, observed, proposed |
 | LESSON-0014 | [Preserve identity across packaging and serving](../design/LESSON-0014.md) | Fridge Expansion, bacon film, pickle seeds, draped rashers | mod-source, observed, inferred, proposed |
-| LESSON-0015 | [Follow the object through the next action](../design/LESSON-0015.md) | Example mod comparison, fryer basket, cup attachment, ingredient marker | inferred, proposed |
+| LESSON-0015 | [Follow the object through the next action](../design/LESSON-0015.md) | onion state, preparation mismatch, next action, admission versus fulfilment | native, mod-source, proposed |
 | PROFILE-0019 | [Standard ingredient](../profiles/PROFILE-0019.md) | new ingredient, standard ingredient | proposed |
 | PROFILE-0020 | [Stock container](../profiles/PROFILE-0020.md) | stock container, shelf capacity | proposed |
 | PROFILE-0021 | [Customer skin](../profiles/PROFILE-0021.md) | customer skin, breed, avatar | proposed |
@@ -149,7 +149,7 @@ $refs | Where-Object { (@($_.id, $_.name) + $_.aliases) -contains $term } |
 ```
 
 
-For [design reviews](../design/Design-Principles.md), search LESSON aliases by project, then follow related DESIGN and technical IDs. [Lesson status](../design/Lessons-Learned.md) distinguishes reported outcomes, proposals and binary-only comparisons. Build keys identify the native comparison target.
+For [design reviews](../design/Design-Principles.md), search LESSON aliases by project, then follow related DESIGN and technical IDs. [Lesson status](../design/Lessons-Learned.md) distinguishes reported outcomes, project decisions and native comparisons. Build keys identify the native comparison target.
 
 For reliability start with [the checklist](../docs/reliability.md) or [known issues](../investigation/issues.md). Filter references.json by FIX- or HELPER- and search aliases using the callback frame. Filter symbols by assembly as well as token. A metadata token is local to a module. For DOTween generic methods T0 denotes the first method type parameter.
 

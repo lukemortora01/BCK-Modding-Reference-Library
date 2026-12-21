@@ -1513,7 +1513,8 @@
         "Bigger Burgies",
         "pickle jar",
         "egg",
-        "bacon"
+        "bacon",
+        "Fridge Expansion fried eggs"
       ],
       "related": [
         "ING-0001",
@@ -1521,7 +1522,8 @@
         "ING-0005",
         "STOCK-0002",
         "LIVE-0001",
-        "UI-0001"
+        "UI-0001",
+        "ING-0004"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -1650,7 +1652,8 @@
         "DESIGN-0005",
         "DESIGN-0006",
         "LESSON-0009",
-        "PROFILE-0019"
+        "PROFILE-0019",
+        "LESSON-0015"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -3398,26 +3401,30 @@
       "id": "LESSON-0015",
       "name": "Follow the object through the next action",
       "aliases": [
-        "Example mod comparison",
-        "fryer basket",
-        "cup attachment",
-        "ingredient marker"
+        "onion state",
+        "preparation mismatch",
+        "next action",
+        "admission versus fulfilment"
       ],
       "related": [
-        "DESIGN-0003",
+        "ING-0002",
+        "ING-0003",
+        "ING-0004",
+        "ING-0005",
+        "ING-0008",
         "DESIGN-0006",
         "OBJ-0005",
-        "ING-0005",
-        "ARCH-0009",
         "PROFILE-0005",
-        "PROFILE-0010"
+        "PROFILE-0010",
+        "PROFILE-0019"
       ],
       "builds": [
         "BCK-80c15acf"
       ],
       "path": "../design/LESSON-0015.md",
       "evidence": [
-        "inferred",
+        "native",
+        "mod-source",
         "proposed"
       ]
     },
