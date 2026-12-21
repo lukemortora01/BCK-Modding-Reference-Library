@@ -1229,6 +1229,399 @@
       "evidence": [
         "proposed"
       ]
+    },
+    {
+      "id": "ING-0001",
+      "name": "Ingredient identity and topping registration",
+      "aliases": [
+        "ItemId",
+        "prefab registration",
+        "height",
+        "ItemCategories"
+      ],
+      "related": [
+        "ARCH-0007",
+        "OBJ-0005",
+        "ING-0002",
+        "ING-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0002",
+      "name": "Cutting board admission and outputs",
+      "aliases": [
+        "chopping",
+        "bun top blocker",
+        "sliced vegetables",
+        "prepared cheese"
+      ],
+      "related": [
+        "STOCK-0001",
+        "STOCK-0002",
+        "ANIM-0005",
+        "SFX-0002",
+        "PHYS-0003",
+        "ING-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0003",
+      "name": "Grill and pan cooking thresholds",
+      "aliases": [
+        "patty doneness",
+        "caramelized onion",
+        "smash",
+        "smoke",
+        "fire",
+        "extractor",
+        "turbo"
+      ],
+      "related": [
+        "OBJ-0005",
+        "ANIM-0004",
+        "SFX-0003",
+        "STOCK-0002",
+        "ING-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0004",
+      "name": "Burger admission, quantities and dispensed sauces",
+      "aliases": [
+        "burger assembly",
+        "duplicate cap",
+        "double cheese",
+        "sauce blend",
+        "ready to serve"
+      ],
+      "related": [
+        "ING-0001",
+        "OBJ-0005",
+        "OBJ-0006",
+        "ANIM-0005",
+        "ANIM-0007",
+        "ING-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0004.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0005",
+      "name": "Required, avoided and incorrectly cooked food",
+      "aliases": [
+        "OrderEvaluator",
+        "double cheese",
+        "missing topping",
+        "raw vs burnt",
+        "extra ingredient"
+      ],
+      "related": [
+        "ING-0004",
+        "ING-0006",
+        "ING-0007",
+        "STOCK-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0005.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0006",
+      "name": "Complaints and star deductions",
+      "aliases": [
+        "rating",
+        "delivery fail",
+        "fire warning",
+        "critic",
+        "rider",
+        "penalty"
+      ],
+      "related": [
+        "ING-0005",
+        "STOCK-0002",
+        "ANIM-0011",
+        "SFX-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0006.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0007",
+      "name": "Random ingredient requests and filtering",
+      "aliases": [
+        "random burger",
+        "probabilities",
+        "unlocks",
+        "avoid list",
+        "salad"
+      ],
+      "related": [
+        "ING-0005",
+        "LIVE-0001",
+        "UI-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0007.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0008",
+      "name": "Ingredient mod implementation comparisons",
+      "aliases": [
+        "Fridge Expansion",
+        "Bananas4Burgies",
+        "More Stock",
+        "Bigger Burgies",
+        "pickle jar",
+        "egg",
+        "bacon"
+      ],
+      "related": [
+        "ING-0001",
+        "ING-0003",
+        "ING-0005",
+        "STOCK-0002",
+        "LIVE-0001",
+        "UI-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0008.md",
+      "evidence": [
+        "mod-source",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LIVE-0001",
+      "name": "Viewer text to ingredient lists",
+      "aliases": [
+        "livestream",
+        "Twitch",
+        "ChatCommandKeys",
+        "viewer order",
+        "negation",
+        "raw request"
+      ],
+      "related": [
+        "ING-0007",
+        "ING-0005",
+        "UI-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/LIVE-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0008",
+      "name": "Stocked and choppable ingredient",
+      "aliases": [
+        "new ingredient checklist",
+        "whole food",
+        "cut portions",
+        "held transform"
+      ],
+      "related": [
+        "ING-0001",
+        "STOCK-0001",
+        "STOCK-0002",
+        "ING-0002",
+        "OBJ-0002",
+        "PHYS-0001",
+        "ANIM-0003",
+        "SFX-0002",
+        "PROFILE-0009",
+        "PROFILE-0010"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0008.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0009",
+      "name": "Cookable and multi-stage ingredient",
+      "aliases": [
+        "custom grill",
+        "burn",
+        "heat carryover",
+        "cooking states"
+      ],
+      "related": [
+        "PROFILE-0008",
+        "ING-0003",
+        "ING-0004",
+        "ING-0008",
+        "OBJ-0005",
+        "ANIM-0004",
+        "SFX-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0009.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0010",
+      "name": "Orderable burger topping or dispenser",
+      "aliases": [
+        "order integration",
+        "random customer",
+        "raw variants",
+        "complaint text",
+        "review recap"
+      ],
+      "related": [
+        "ING-0004",
+        "ING-0005",
+        "ING-0006",
+        "ING-0007",
+        "LIVE-0001",
+        "UI-0001",
+        "ANIM-0009",
+        "PROFILE-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0010.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "STOCK-0001",
+      "name": "Capacity, depletion and refill order",
+      "aliases": [
+        "stock capacity",
+        "finite slots",
+        "unlimited cheese",
+        "reverse refill"
+      ],
+      "related": [
+        "OBJ-0004",
+        "ARCH-0006",
+        "ANIM-0003",
+        "ANIM-0006",
+        "SFX-0002",
+        "STOCK-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/STOCK-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "STOCK-0002",
+      "name": "Customer freshness and fridge staleness",
+      "aliases": [
+        "old food",
+        "unfresh",
+        "dirty",
+        "cheese wilt",
+        "fridge timer"
+      ],
+      "related": [
+        "STOCK-0001",
+        "OBJ-0004",
+        "ING-0002",
+        "ING-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/STOCK-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0001",
+      "name": "Order icons, quantities and remembered rows",
+      "aliases": [
+        "ingredient sprite",
+        "fire icon",
+        "doubleIcon",
+        "display slots",
+        "lastOrder"
+      ],
+      "related": [
+        "ANIM-0009",
+        "ING-0007",
+        "LIVE-0001",
+        "ING-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
     }
   ]
 }

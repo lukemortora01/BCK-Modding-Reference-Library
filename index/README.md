@@ -51,8 +51,25 @@
 | SFX-0009 | [Collectibles, dungeon and crossbow](../docs/SFX-0009.md) | CardOnAlbum, AlbumOpen, AlbumClose, AlbumPage, BoosterOpen, PopClick, WiltCheese, SplashDungeonRiver, DarkKnightVoice, DarkKnightMove, SeasonSwitcherNormal, SeasonSwitcherHalloween, SeasonSwitcherDungeonOn, SeasonSwitcherDungeonOff, ArrowBounce, ArrowStick, CrossbowShoot | native, proposed |
 | HELPER-0001 | [Cancellable visual punch](../helpers/HELPER-0001.md) | owned tween, scale reset, repeat landing | proposed |
 | HELPER-0002 | [Guarded storage sound](../helpers/HELPER-0002.md) | safe audio, pickup sound, active source | proposed |
+| ING-0001 | [Ingredient identity and topping registration](../docs/ING-0001.md) | ItemId, prefab registration, height, ItemCategories | native, proposed |
+| ING-0002 | [Cutting board admission and outputs](../docs/ING-0002.md) | chopping, bun top blocker, sliced vegetables, prepared cheese | native, proposed |
+| ING-0003 | [Grill and pan cooking thresholds](../docs/ING-0003.md) | patty doneness, caramelized onion, smash, smoke, fire, extractor, turbo | native, proposed |
+| ING-0004 | [Burger admission, quantities and dispensed sauces](../docs/ING-0004.md) | burger assembly, duplicate cap, double cheese, sauce blend, ready to serve | native, proposed |
+| ING-0005 | [Required, avoided and incorrectly cooked food](../docs/ING-0005.md) | OrderEvaluator, double cheese, missing topping, raw vs burnt, extra ingredient | native, proposed |
+| ING-0006 | [Complaints and star deductions](../docs/ING-0006.md) | rating, delivery fail, fire warning, critic, rider, penalty | native, proposed |
+| ING-0007 | [Random ingredient requests and filtering](../docs/ING-0007.md) | random burger, probabilities, unlocks, avoid list, salad | native, proposed |
+| ING-0008 | [Ingredient mod implementation comparisons](../docs/ING-0008.md) | Fridge Expansion, Bananas4Burgies, More Stock, Bigger Burgies, pickle jar, egg, bacon | mod-source, proposed |
+| LIVE-0001 | [Viewer text to ingredient lists](../docs/LIVE-0001.md) | livestream, Twitch, ChatCommandKeys, viewer order, negation, raw request | native, proposed |
+| PROFILE-0008 | [Stocked and choppable ingredient](../profiles/PROFILE-0008.md) | new ingredient checklist, whole food, cut portions, held transform | proposed |
+| PROFILE-0009 | [Cookable and multi-stage ingredient](../profiles/PROFILE-0009.md) | custom grill, burn, heat carryover, cooking states | proposed |
+| PROFILE-0010 | [Orderable burger topping or dispenser](../profiles/PROFILE-0010.md) | order integration, random customer, raw variants, complaint text, review recap | proposed |
+| STOCK-0001 | [Capacity, depletion and refill order](../docs/STOCK-0001.md) | stock capacity, finite slots, unlimited cheese, reverse refill | native, proposed |
+| STOCK-0002 | [Customer freshness and fridge staleness](../docs/STOCK-0002.md) | old food, unfresh, dirty, cheese wilt, fridge timer | native, proposed |
+| UI-0001 | [Order icons, quantities and remembered rows](../docs/UI-0001.md) | ingredient sprite, fire icon, doubleIcon, display slots, lastOrder | native, proposed |
 
 ## Lookup contract
+
+For ingredients see the [ingredient routes](../docs/ingredients.md). Filter symbols by type ItemId, ChatCommandKeys, CookingFail, DeliveryFail or CriticalFail for numeric values in aliases.
 
 For animation and sound see the [task catalogue](../docs/catalogue.md) and [audio.json](audio.json). Filter cues by cueId, soundId, aliases, clip key or uses[].caller. Stable cue IDs pair a reference ID and name. Numeric values and path IDs are build-specific. Playback routes follow [SFX-0001](../docs/SFX-0001.md). PROFILE entries are preliminary. Search by type and identifier across phases. A reused member keeps its first reference ID.
 
@@ -60,7 +77,7 @@ Search [references.json](references.json) by exact ID, then case-insensitive nam
 
 Schema version 1 uses unique string IDs, name and path strings, and string arrays for aliases, builds, evidence and related IDs. Empty builds mean no build assigned. Never interpret an empty list as universal compatibility.
 
-[symbols.json](symbols.json) contains 758 native members across 135 declaring types for BCK-80c15acf. Each row has string fields build, assembly, namespace, type, kind, identifier, signature, alias and referenceId. Use an empty namespace only for verified global scope. Match exact case and signature including obfuscated names. One row per build, overload and linked reference. An empty search result means undocumented.
+[symbols.json](symbols.json) contains 1154 native members across 155 declaring types for BCK-80c15acf. Each row has string fields build, assembly, namespace, type, kind, identifier, signature, alias and referenceId. Use an empty namespace only for verified global scope. Match exact case and signature including obfuscated names. One row per build, overload and linked reference. An empty search result means undocumented.
 
 The alias summarises responsibility. Use referenceId to resolve behaviour and related systems in references.json. The token is the exact assembly metadata locator (06 MethodDef or 04 Field). The build key limits compatibility. Access records visibility. Method dispatch records the declaration flags, not the opcode at every call site. A plus separates nested types. Parameter types are ordered, with C# primitive aliases.
 
