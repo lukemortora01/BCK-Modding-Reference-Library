@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.0 — 2026-12-21
+
+Phase 10 draft. Consolidated 18 prior profiles and added standard ingredient, stock container, customer skin and livestream extension. Added [inheritance](index/profiles.json), [common checks](profiles/common.md), [glossary](index/glossary.md), [quick choices](index/quick.md), [agent workflow](AGENTS.md) and [seven worked requests](examples/requests.md). Moved five illustrative snippets into source files and added three [helper templates](helpers/README.md). All remain uncompiled and untested. 130 references, 1,706 unchanged native members. No mod changes or new runtime dependencies.
+
 ## 0.9.0 — 2026-12-21
 
 Phase 9 draft. Added four [design references and review guides](design/Design-Principles.md), [15 lessons](design/Lessons-Learned.md) and [six pending decisions](design/Design-Decisions.md). Integrated design checks into 18 profiles. The indexes contain 123 references with 1,706 native members unchanged. [Evidence gaps](investigation/design-evidence.md) distinguish reported experience, source changes and unrun tests. No mods changed.

@@ -15,7 +15,7 @@ Phase 2 maps the native architecture of one [game snapshot](compatibility/ARCH-0
 
 ## Object interactions and physics
 
-Phase 3 covers [aim and input](docs/OBJ-0001.md), [pickup](docs/OBJ-0002.md), [docks](docs/OBJ-0003.md), [stock](docs/OBJ-0004.md), [stacking](docs/OBJ-0005.md) and [object exceptions](docs/OBJ-0006.md). For physical behaviour see [held bodies](docs/PHYS-0001.md), [layers and materials](docs/PHYS-0002.md), [messes](docs/PHYS-0003.md) and [projectiles](docs/PHYS-0004.md). [Preliminary profiles](profiles/README.md) and [design observations](design/DESIGN-0001.md) remain open for validation.
+Phase 3 covers [aim and input](docs/OBJ-0001.md), [pickup](docs/OBJ-0002.md), [docks](docs/OBJ-0003.md), [stock](docs/OBJ-0004.md), [stacking](docs/OBJ-0005.md) and [object exceptions](docs/OBJ-0006.md). For physical behaviour see [held bodies](docs/PHYS-0001.md), [layers and materials](docs/PHYS-0002.md), [messes](docs/PHYS-0003.md) and [projectiles](docs/PHYS-0004.md). [Implementation profiles](profiles/README.md) and [design observations](design/DESIGN-0001.md) remain open for validation.
 
 ## Animations and sounds
 
@@ -23,7 +23,7 @@ Find an effect by [ordinary action name](docs/catalogue.md), [receiver and branc
 
 ## Ingredients, stock and preparation
 
-Start with [seven ingredient routes](docs/ingredients.md) and the [asset index](index/ingredients.json). Check [capacity](docs/STOCK-0001.md), [freshness](docs/STOCK-0002.md), [cooking](docs/ING-0003.md), [viewer requests](docs/LIVE-0001.md) and [evaluation](docs/ING-0005.md). Compare [ingredient mod source](docs/ING-0008.md) and [preliminary profiles](profiles/README.md) before implementing a variant.
+Start with [seven ingredient routes](docs/ingredients.md) and the [asset index](index/ingredients.json). Check [capacity](docs/STOCK-0001.md), [freshness](docs/STOCK-0002.md), [cooking](docs/ING-0003.md), [viewer requests](docs/LIVE-0001.md) and [evaluation](docs/ING-0005.md). Compare [ingredient mod source](docs/ING-0008.md) and [implementation profiles](profiles/README.md) before implementing a variant.
 
 ## Customers, orders and livestream
 

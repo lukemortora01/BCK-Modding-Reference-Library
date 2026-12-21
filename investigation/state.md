@@ -4,12 +4,12 @@ Read this first at each phase boundary. Use the active investigation branch whil
 
 | Field | Value |
 | --- | --- |
-| Library | 0.9.0 draft, index schema 1 |
-| Current phase | 9 complete for static design synthesis and available history, defaults pending approval |
-| Completed phases | 1 foundation and inventory · 2 architecture · 3 object interactions and physics · 4 native animations and sounds · 5 ingredients, stock and preparation · 6 customers, orders and livestream · 7 UI, configuration and visual standards · 8 reliability and compatibility · 9 design and lessons |
-| Last successful checkpoint | 2026-12-21 · P9-01 · commit subject “P9-01 Record design standards and lessons learned checkpoint” |
-| Prior checkpoints | P8-01 at ca23a42b4b7c656557b516d1710f155557991977 · P7-01 at 2b7479a3b6cfc0f6d798512fb9ef102cedddbba3 · P6-01 at 46c2132f7cc22f7d68374b343e93f67efe79923b · P5-01 at 15394860f6dc4240406c1d94ca1568514dc72932 · P4-01 at f959c04596f2cf9a6d52400224fb66497023a934 · P3-02 at 28baa3b419a72aa58a0a9872997af65f0fa49a08 · P3-01 at 240a6668a4ab4cf5741754de1535bcba1eb5dc71 · P2-01 at 0b7161e739a1f7560c204a5e693f4f738ae999d0 · P1-01 at e8a3a2ab496ea21e5985156cb18cc8bb446b6481 |
-| Branch | investigation/phase-1-foundation · draft PR #2 for Phases 3–9 · PR #1 merged through Phase 2 |
+| Library | 0.10.0 draft, index schema 1 |
+| Current phase | 10 complete for consolidation, validation of templates and project approvals pending |
+| Completed phases | 1 foundation and inventory · 2 architecture · 3 object interactions and physics · 4 native animations and sounds · 5 ingredients, stock and preparation · 6 customers, orders and livestream · 7 UI, configuration and visual standards · 8 reliability and compatibility · 9 design and lessons · 10 profiles, vocabulary and agent workflow |
+| Last successful checkpoint | 2026-12-21 · P10-01 · commit subject “P10-01 Record implementation profiles, shared vocabulary and agent workflow checkpoint” |
+| Prior checkpoints | P9-01 at 22ac66b674dbdea36d0eda4bb6c82964a50e12ff · P8-01 at ca23a42b4b7c656557b516d1710f155557991977 · P7-01 at 2b7479a3b6cfc0f6d798512fb9ef102cedddbba3 · P6-01 at 46c2132f7cc22f7d68374b343e93f67efe79923b · P5-01 at 15394860f6dc4240406c1d94ca1568514dc72932 · P4-01 at f959c04596f2cf9a6d52400224fb66497023a934 · P3-02 at 28baa3b419a72aa58a0a9872997af65f0fa49a08 · P3-01 at 240a6668a4ab4cf5741754de1535bcba1eb5dc71 · P2-01 at 0b7161e739a1f7560c204a5e693f4f738ae999d0 · P1-01 at e8a3a2ab496ea21e5985156cb18cc8bb446b6481 |
+| Branch | investigation/phase-1-foundation · draft PR #2 for Phases 3–10 · PR #1 merged through Phase 2 |
 | Release and Steam build | Unknown. Unity header 6000.3.26f1 |
 | Snapshot | BCK-80c15acf · [full hashes](../compatibility/ARCH-0001.md) · game ZIP, Assembly-CSharp.dll and DOTween.dll matched |
 | Evidence | Static CLI metadata, IL, selected asset records and mod-source checks plus selected example binary metadata and IL. No gameplay verification |
@@ -28,9 +28,11 @@ Phase 8 adds ARCH-0009–0010, FIX-0001–0008 and HELPER-0003–0005. The Phase
 
 Phase 9 adds [DESIGN-0003–0006](../design/Design-Principles.md) and [LESSON-0001–0015](../design/Lessons-Learned.md) for 123 references. All 18 preliminary profiles include design acceptance. Native symbols remain unchanged. [Source, image and history coverage](design-evidence.md) is partial. Reported outcomes are separate from controlled trials.
 
+Phase 10 consolidates [22 profiles](../profiles/README.md), including new PROFILE-0019–0022, with [inheritance](../index/profiles.json), [shared vocabulary](../index/glossary.md), [agent workflow](../AGENTS.md), [seven requests](../examples/requests.md) and [eight C# templates](../helpers/README.md) including HELPER-0006–0008. The index now has 130 references and 1,706 unchanged native members. No native reinvestigation, mod changes, compilation or gameplay checks. The six Phase 9 proposals remain pending.
+
 ## Resume
 
-1. Locate P9-01 in history and check for newer work. Read [coverage](coverage.md), [questions](outstanding.md) and [resources](resources.md). Check relevant hashes before reusing tokens or asset IDs.
+1. Locate P10-01 in history and check for newer work. Read [coverage](coverage.md), [questions](outstanding.md) and [resources](resources.md). Check relevant hashes before reusing tokens or asset IDs.
 2. Check [six pending decisions](../design/Design-Decisions.md) for explicit owner approval. Await the next authorised scope. For feedback validation use the [test queue](feedback.md). Generic pickup growth, bell timing, impact bindings, effective audio mix and helper execution remain open.
 3. Effective friction, rolling, native slip behaviour, callback timing, exact release identity and cross-build support remain open. Record future design checks against [specific gaps](design-evidence.md). See the [roadmap](roadmap.md) for remaining areas.
 4. Finish each phase by updating indexes, coverage, questions, changelog and this state. Use a unique checkpoint commit subject.

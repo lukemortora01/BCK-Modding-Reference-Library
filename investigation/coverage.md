@@ -39,7 +39,8 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | FIX | Partial | [Eight records](issues.md). H1 correlated to module IDs. Suspected causes and mitigations await controlled trials | 8 |
 | Development standards | Complete | [Proposed review and acceptance matrix](../docs/reliability.md), [compatibility review](../compatibility/patches.md) and [issue template](../templates/issue.md) | 8 |
 | LESSON | Partial | [15 lessons](../design/Lessons-Learned.md) cover 11 project mods and four examples. [Missing history and runtime checks](design-evidence.md) | 9 |
-| PROFILE | Partial | [Eighteen drafts](../profiles/README.md) include design checks and await validation | 3, 5, 6, 7, 8, 9 and follow-up |
-| HELPER | Partial | [Five proposed patterns](../helpers/README.md) await compilation and lifecycle tests | 4, 8 and follow-up |
+| PROFILE | Complete | [22 profiles](../profiles/README.md), [common checks](../profiles/common.md) and [inheritance](../index/profiles.json) cover all requested roles. Runtime acceptance pending | 3, 5–10 |
+| Vocabulary and workflow | Complete | [Glossary](../index/glossary.md), [quick choices](../index/quick.md), [instructions](../AGENTS.md) and [seven worked requests](../examples/requests.md) | 10 |
+| HELPER | Partial | [Eight source templates](../helpers/README.md) documented. Build and lifecycle tests pending | 4, 8, 10 |
 
 Split rows as findings accumulate. Link each result by ID and keep unresolved checks in [outstanding work](outstanding.md).

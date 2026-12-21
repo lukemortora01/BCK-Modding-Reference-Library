@@ -144,7 +144,7 @@ From the repository root in PowerShell, change the phrase as needed.
 ```powershell
 $term = 'ingredient placement bounce'
 $refs = (Get-Content -Raw index/references.json | ConvertFrom-Json).references
-$refs | Where-Object { @($_.id, $_.name) + $_.aliases -contains $term } |
+$refs | Where-Object { (@($_.id, $_.name) + $_.aliases) -contains $term } |
     Select-Object id, name, path
 ```
 
@@ -159,7 +159,7 @@ See [customer routes](../docs/customers.md) and [customers.json](customers.json)
 
 For ingredients see the [ingredient routes](../docs/ingredients.md) and [ingredients.json](ingredients.json). Filter entries by itemId or value. Each optional prefab or topping includes the registry key and resources.assets pathId. The optional contents field is the carton’s numeric ingredient ID. Omitted fields indicate no match in this selection. Filter symbols by type ItemId, ChatCommandKeys, CookingFail, DeliveryFail or CriticalFail for numeric values in aliases.
 
-For animation and sound see the [task catalogue](../docs/catalogue.md) and [audio.json](audio.json). Filter cues by cueId, soundId, aliases, clip key or uses[].caller. Stable cue IDs pair a reference ID and name. Numeric values and path IDs are build-specific. Playback routes follow [SFX-0001](../docs/SFX-0001.md). PROFILE entries are preliminary. Search by type and identifier across phases. A reused member keeps its first reference ID.
+For animation and sound see the [task catalogue](../docs/catalogue.md) and [audio.json](audio.json). Filter cues by cueId, soundId, aliases, clip key or uses[].caller. Stable cue IDs pair a reference ID and name. Numeric values and path IDs are build-specific. Playback routes follow [SFX-0001](../docs/SFX-0001.md). PROFILE entries are proposed checklists with explicit inheritance. Search by type and identifier across phases. A reused member keeps its first reference ID.
 
 Search [references.json](references.json) by exact ID, then case-insensitive name or alias. Paths resolve from this directory. Filter builds before following related IDs. Evidence lists the [labels](../docs/standards.md) present on the page. Read individual claims for scope.
 

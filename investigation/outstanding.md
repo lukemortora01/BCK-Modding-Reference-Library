@@ -18,7 +18,7 @@
 - Measure released body friction, bounce and rolling on actual floors. No native player-slip response was established in the inspected paths.
 - Verify compound trigger exits, interrupted pours, release into a converting receiver during a throw and the exact-zero splatter boundary. Compare held collision behaviour across themes.
 - Check local collider sizes against live transforms. Verify counts, callback ordering and cleanup under repeated pickup, restock and replacement.
-- Keep [profiles](../profiles/README.md) preliminary and [design intent](../design/DESIGN-0001.md) inferred pending validation.
+- Keep [profiles](../profiles/README.md) as proposed checklists and [design intent](../design/DESIGN-0001.md) inferred pending validation.
 
 Owner decisions pending are review of the draft before any merge and [licensing scope](../docs/licensing.md). No dependency change is proposed in Phase 1.
 
@@ -65,3 +65,9 @@ Owner decisions pending are review of the draft before any merge and [licensing 
 - Record approval, amendment or rejection separately for [each proposal](../design/Design-Decisions.md). No blanket approval inferred.
 - Use the [project capture list](design-evidence.md) for missing iterations and outcomes. Prioritise jar and hook boundaries, peel support during absorption, bunch return sound, bat clearance, crowded icons and menu rollback.
 - Run [profile checks](../profiles/README.md) with a native comparator. Capture build, mods, device, camera, mode, theme, frame rate, action, expected and actual result, repetitions and exceptions. Mark missing tests explicitly.
+
+## Phase 10 review
+
+- [Six project defaults](../design/Design-Decisions.md) remain open. No further global approval is required to use the profiles as guidance. Approve each default only for the intended scope.
+- Leave capacity, freshness onset, recipe yield, heat stages, substitutions and penalties with the ingredient. Resolve receiver exclusivity, throw catches, hazard severity, skin access, command privileges and edit persistence per feature only when no counterpart or settled decision applies.
+- Compile selected [templates](../helpers/README.md) against the mod's actual target and references. No C# compiler available for this checkpoint. Exercise ownership, collisions, repeated callbacks, partial failure and teardown in game. Confirm the [worked plans](../examples/requests.md) against the latest relevant source before implementation.
