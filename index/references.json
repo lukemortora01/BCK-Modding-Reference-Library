@@ -194,6 +194,427 @@
         "ARCH-0006",
         "ARCH-0007"
       ]
+    },
+    {
+      "id": "DESIGN-0001",
+      "name": "Interaction observations for Phase 9",
+      "aliases": [
+        "forgiving input",
+        "selection priority",
+        "snapping",
+        "physical realism"
+      ],
+      "related": [
+        "OBJ-0001",
+        "OBJ-0003",
+        "OBJ-0004",
+        "OBJ-0005",
+        "PHYS-0001",
+        "PHYS-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/DESIGN-0001.md",
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "OBJ-0001",
+      "name": "Aim, hover and input priority",
+      "aliases": [
+        "raycast",
+        "left click",
+        "right click",
+        "outline",
+        "reticle",
+        "aim assist"
+      ],
+      "related": [
+        "ARCH-0003",
+        "ARCH-0005",
+        "OBJ-0002",
+        "PHYS-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/OBJ-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "OBJ-0002",
+      "name": "Pickup, hold pose and release",
+      "aliases": [
+        "click to grab",
+        "hand offset",
+        "rotation",
+        "held scale",
+        "release frame"
+      ],
+      "related": [
+        "OBJ-0001",
+        "PHYS-0001",
+        "OBJ-0003",
+        "ARCH-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/OBJ-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "OBJ-0003",
+      "name": "Area priority, counter docking and tablet use",
+      "aliases": [
+        "placement",
+        "snap",
+        "undock",
+        "return area",
+        "tablet",
+        "shop"
+      ],
+      "related": [
+        "OBJ-0001",
+        "OBJ-0002",
+        "OBJ-0004",
+        "OBJ-0005",
+        "PHYS-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/OBJ-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "OBJ-0004",
+      "name": "Stock pickup, return and bulk transfer",
+      "aliases": [
+        "stock container",
+        "cardbox",
+        "refill",
+        "fridge",
+        "ingredient return"
+      ],
+      "related": [
+        "OBJ-0003",
+        "OBJ-0005",
+        "ARCH-0007",
+        "ARCH-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/OBJ-0004.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "OBJ-0005",
+      "name": "Grill conversion and dish stacking",
+      "aliases": [
+        "stack height",
+        "ingredient pickup",
+        "grill",
+        "dish collider",
+        "topping"
+      ],
+      "related": [
+        "OBJ-0003",
+        "OBJ-0004",
+        "OBJ-0006",
+        "ARCH-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/OBJ-0005.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "OBJ-0006",
+      "name": "Held actions and pickup exceptions",
+      "aliases": [
+        "sauce bottle",
+        "bell",
+        "cutting board",
+        "headphones",
+        "secondary behaviour"
+      ],
+      "related": [
+        "OBJ-0001",
+        "OBJ-0002",
+        "OBJ-0004",
+        "OBJ-0005",
+        "PHYS-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/OBJ-0006.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PHYS-0001",
+      "name": "Held physics, collision grace and throwing",
+      "aliases": [
+        "spring joint",
+        "mass",
+        "linear damping",
+        "throw impulse",
+        "snap before throw"
+      ],
+      "related": [
+        "OBJ-0002",
+        "OBJ-0003",
+        "PHYS-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/PHYS-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PHYS-0002",
+      "name": "Layer filtering, collider shapes and surface materials",
+      "aliases": [
+        "collision matrix",
+        "mesh collider",
+        "trigger",
+        "friction",
+        "bounce",
+        "rolling"
+      ],
+      "related": [
+        "OBJ-0001",
+        "PHYS-0001",
+        "OBJ-0003",
+        "PHYS-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/PHYS-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PHYS-0003",
+      "name": "Impact mess, cleaning and disposal",
+      "aliases": [
+        "splatter",
+        "slipping",
+        "paper sheet",
+        "floor hazard",
+        "trash",
+        "tomato"
+      ],
+      "related": [
+        "PHYS-0002",
+        "OBJ-0003",
+        "OBJ-0006",
+        "ARCH-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/PHYS-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PHYS-0004",
+      "name": "Projectile bounce and sticking",
+      "aliases": [
+        "crossbow bolt",
+        "collision exception",
+        "rolling",
+        "projectile"
+      ],
+      "related": [
+        "PHYS-0001",
+        "PHYS-0002",
+        "OBJ-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/PHYS-0004.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0001",
+      "name": "Holdable object",
+      "aliases": [
+        "pickup",
+        "hand pose"
+      ],
+      "related": [
+        "OBJ-0002",
+        "PHYS-0001",
+        "OBJ-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0001.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0002",
+      "name": "Interactive object",
+      "aliases": [
+        "hover",
+        "right click"
+      ],
+      "related": [
+        "OBJ-0001",
+        "OBJ-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0002.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0003",
+      "name": "Dockable object",
+      "aliases": [
+        "dock",
+        "snap",
+        "undock"
+      ],
+      "related": [
+        "OBJ-0003",
+        "PHYS-0001",
+        "ARCH-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0003.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0004",
+      "name": "Throwable object",
+      "aliases": [
+        "impulse",
+        "bounce"
+      ],
+      "related": [
+        "PHYS-0001",
+        "PHYS-0004",
+        "OBJ-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0004.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0005",
+      "name": "Stackable object",
+      "aliases": [
+        "content",
+        "height"
+      ],
+      "related": [
+        "OBJ-0005",
+        "OBJ-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0005.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0006",
+      "name": "Ingredient container",
+      "aliases": [
+        "stock",
+        "refill",
+        "sauce"
+      ],
+      "related": [
+        "OBJ-0004",
+        "OBJ-0006",
+        "ARCH-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0006.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0007",
+      "name": "Floor hazard",
+      "aliases": [
+        "spill",
+        "slip",
+        "cleanup"
+      ],
+      "related": [
+        "PHYS-0003",
+        "PHYS-0002",
+        "ARCH-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0007.md",
+      "evidence": [
+        "proposed"
+      ]
     }
   ]
 }
