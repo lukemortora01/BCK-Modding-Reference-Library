@@ -66,3 +66,16 @@ The ZIP and Assembly-CSharp.dll match [ARCH-0001](../compatibility/ARCH-0001.md)
 | BiggerBurgies 0.4.5 | b4ca1ad4cb2828385dc2b72dd9aa9a12d831212153b52f9cc1627553f16fa673 |
 
 The [four additional examples](ingredient-examples.md) have separate DLL fingerprints and selected managed IL observations. No assemblies, mod source, proprietary assets or private discussions are included.
+
+## Phase 6 package evidence
+
+Reused the Phase 5 BiggerBurgies, FridgeExpansion and Bananas4Burgies packages above. Additional ZIP SHA-256 values for [customer comparisons](../docs/LIVE-0004.md) follow.
+
+| Package | Evidence | SHA-256 |
+| --- | --- | --- |
+| CustomerSkinTweaks 0.1.1 | Source | 513b34a361962a5c3fd60c5894d6b2b5b8cdcc4bac98563398d6797760da0912 |
+| CustomerCatalogue 0.2.3 | Source | 6044bfa23915a0aec15a944f84a2aee17dc3fa3879ce47d42ed29061e22eaa6d |
+| BellTweaks 0.1.3 | Source | 6887537de837edfd1172594adfbdffbefd9dd3a477d34516cc517444e3032c28 |
+| BurgiesOrderQueue 0.4.2 | [Managed IL](queue-binary.md) | b94c937810b12a77cf4d464f9c7de1a0f8e7817de81bf0078a15fbcb255f4b97 |
+
+BurgiesOrderQueue.dll SHA-256 dd42c8bd6cc3bbab2afbb40b73fc3e840a482e35205f15cafa3c3c1105163816. No source-to-binary equivalence check.

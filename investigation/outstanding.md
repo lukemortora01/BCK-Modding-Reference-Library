@@ -36,3 +36,11 @@ Owner decisions pending are review of the draft before any merge and [licensing 
 - Check alias collisions across languages, unsupported quantities, visible and remembered orders, Twitch queue changes, review text and actual rewards. An ingredient score is not proof of a currency award.
 - Compare the four source packages against installed binaries and each other. Check custom loose food ageing in Fridge Expansion and locate any later banana order code. Obtain original source for the four [compiled examples](ingredient-examples.md) if deeper attribution is needed.
 - Before implementing a new ingredient, settle capacity, allowed returns, state carryover, raw order eligibility, odds, substitutes, count limits and penalties using the [profiles](../profiles/README.md). No new project convention is assumed.
+
+## Phase 6 checks
+
+- On the matching build test [visit transitions](../docs/CUST-0002.md) with and without a grab, closing the fence on approach, while waiting and during pickup. Log only state names and elapsed time.
+- Compare explicit versus random skins with different DLC choices, day changes and a cached identity. Verify the lock stub and dedicated breed restrictions end to end. Check special outfit selection after resets.
+- Exercise [commands](../docs/LIVE-0002.md) using synthetic inputs by role and language. Check badge precedence, repeat toggles, expiry, tied priority, interrupted service, bot fallback and reconnect history. Do not store messages or account identifiers.
+- Test [patch overlaps](../docs/LIVE-0004.md) individually and together. Compare two penalties, native warnings, quantity icons, preview and served dish. Obtain matching Order Queue source if available. Check load order and interrupted bell sequences.
+- Compare local and displayed stars, elapsed score, delayed errors and rank boundaries. Server sorting and live availability remain outside the inspected client evidence.

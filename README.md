@@ -21,6 +21,10 @@ Find an effect by [ordinary action name](docs/catalogue.md), [receiver and branc
 
 Start with [seven ingredient routes](docs/ingredients.md) and the [asset index](index/ingredients.json). Check [capacity](docs/STOCK-0001.md), [freshness](docs/STOCK-0002.md), [cooking](docs/ING-0003.md), [viewer requests](docs/LIVE-0001.md) and [evaluation](docs/ING-0005.md). Compare [ingredient mod source](docs/ING-0008.md) and [preliminary profiles](profiles/README.md) before implementing a variant.
 
+## Customers, orders and livestream
+
+Start with the [customer guide](docs/customers.md) and [breed and outfit index](index/customers.json). For mod development check [Harmony overlaps](docs/LIVE-0004.md), [customer penalties](profiles/PROFILE-0011.md) and [order extensions](profiles/PROFILE-0012.md).
+
 ## Library map
 
 | Need | Start here |

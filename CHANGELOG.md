@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0 — 2026-12-21
+
+Phase 6 draft. Added [customer routes](docs/customers.md), seven CUST, three LIVE, one UI and two preliminary PROFILE entries. Indexed 42 breed and nine outfit records. Added 368 native members while retaining all 1,161 earlier records. Compared six mod source packages and one compiled queue plugin. Static evidence only.
+
 ## 0.5.0 — 2026-12-21
 
 Phase 5 draft. Added [seven ingredient routes](docs/ingredients.md), eight ING, two STOCK, one LIVE, one UI and three preliminary PROFILE entries. Added 403 symbols while retaining all 758 earlier entries. [Ingredient metadata](index/ingredients.json) covers 44 IDs, 40 prefab records and 31 topping records. Compared four mod source packages and four binary-only examples. No gameplay tests or mod changes.

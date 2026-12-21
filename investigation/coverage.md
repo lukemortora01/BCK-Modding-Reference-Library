@@ -25,11 +25,15 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | STOCK | Complete | [Seven sampled boxes](../docs/STOCK-0001.md), refill direction, customer and [fridge freshness](../docs/STOCK-0002.md) | 5 |
 | ING scoring | Complete | [Required and avoided checks](../docs/ING-0005.md), [complaints and star deductions](../docs/ING-0006.md), [random requests](../docs/ING-0007.md) | 5 |
 | Mod comparisons | Partial | [Four source packages](../docs/ING-0008.md), [four binary-only examples](ingredient-examples.md). Runtime interactions unknown | 5 |
-| UI, CUST and LIVE | Partial | [Ingredient rows](../docs/UI-0001.md), customer evaluation and [viewer parsing](../docs/LIVE-0001.md) only. Platform and broader systems remain open | 5 and follow-up |
+| CUST visit and feedback | Complete | [Mode gates, service, reactions and bell](../docs/customers.md) on selected paths | 6 |
+| CUST appearance and exceptions | Complete | [Breed and outfit records](../index/customers.json), [skin commands](../docs/CUST-0005.md), [special behaviour](../docs/CUST-0007.md) | 6 |
+| LIVE | Partial | [Commands](../docs/LIVE-0002.md), [parser](../docs/LIVE-0001.md), [eligibility, priority and history](../docs/LIVE-0003.md). Live delivery and reconnect untested | 5–6 |
+| UI | Partial | [Ingredient rows](../docs/UI-0001.md), [score and leaderboard](../docs/UI-0002.md). Remote ranking unknown | 5–6 |
+| Customer mod compatibility | Partial | [Six source comparisons](../docs/LIVE-0004.md) and [Order Queue binary](queue-binary.md). No combined tests | 6 |
 | MECH | Planned | Systems outside the representative routes | TBD |
 | DESIGN | Partial | [Observed implementation and hypotheses](../design/DESIGN-0001.md) | 3 and 9 |
 | LESSON and FIX | Planned | Corroborate lessons and reproduce issues | TBD |
-| PROFILE | Partial | [Ten drafts](../profiles/README.md) await validation | 3, 5 and follow-up |
+| PROFILE | Partial | [Twelve drafts](../profiles/README.md) await validation | 3, 5, 6 and follow-up |
 | HELPER | Partial | [Two proposed patterns](../helpers/README.md) await compilation and lifecycle tests | 4 and follow-up |
 
 Split rows as findings accumulate. Link each result by ID and keep unresolved checks in [outstanding work](outstanding.md).
