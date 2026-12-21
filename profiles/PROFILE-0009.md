@@ -14,3 +14,5 @@
 [BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
 
 Search terms include custom grill, burn, heat carryover, cooking states. See [PROFILE-0008](../profiles/PROFILE-0008.md), [ING-0003](../docs/ING-0003.md), [ING-0004](../docs/ING-0004.md), [ING-0008](../docs/ING-0008.md), [OBJ-0005](../docs/OBJ-0005.md), [ANIM-0004](../docs/ANIM-0004.md), [SFX-0003](../docs/SFX-0003.md).
+
+Suggested [reliability cases](../docs/reliability.md) for this profile include A–G. Record results and justify exclusions.

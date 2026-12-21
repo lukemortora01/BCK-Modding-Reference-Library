@@ -33,3 +33,7 @@ Check creation, interaction, feedback, state transitions, cancellation, disposal
 - [PROFILE-0016 — Ingredient icon integration](PROFILE-0016.md)
 - [PROFILE-0017 — Physical object opening a UI](PROFILE-0017.md)
 - [PROFILE-0018 — Native-style physical presentation](PROFILE-0018.md)
+
+## Common acceptance checks
+
+Use the [reliability checklist](../docs/reliability.md) with every draft. Record the applicable matrix cases, supporting evidence and any untested transitions. The same owner can need multiple cases. Consult the [issue register](../investigation/issues.md) for known regression scenarios.

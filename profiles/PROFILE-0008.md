@@ -16,3 +16,5 @@
 [BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
 
 Search terms include new ingredient checklist, whole food, cut portions, held transform. See [ING-0001](../docs/ING-0001.md), [STOCK-0001](../docs/STOCK-0001.md), [STOCK-0002](../docs/STOCK-0002.md), [ING-0002](../docs/ING-0002.md), [OBJ-0002](../docs/OBJ-0002.md), [PHYS-0001](../docs/PHYS-0001.md), [ANIM-0003](../docs/ANIM-0003.md), [SFX-0002](../docs/SFX-0002.md), [PROFILE-0009](../profiles/PROFILE-0009.md), [PROFILE-0010](../profiles/PROFILE-0010.md).
+
+Suggested [reliability cases](../docs/reliability.md) for this profile include A–G. Record results and justify exclusions.

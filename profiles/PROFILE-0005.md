@@ -13,3 +13,5 @@ Keep feedback choices open pending the [Phase 4 investigation](../investigation/
 [BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
 
 Search terms include content, height. See [OBJ-0005](../docs/OBJ-0005.md), [OBJ-0003](../docs/OBJ-0003.md).
+
+Suggested [reliability cases](../docs/reliability.md) for this profile include A–D, F. Record results and justify exclusions.

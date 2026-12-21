@@ -16,3 +16,5 @@ Proposed for extending requests while retaining the native order flow.
 [BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
 
 Search terms include additional ingredients, custom command, queue preview, quantity, Harmony compatibility. See [LIVE-0001](../docs/LIVE-0001.md), [LIVE-0002](../docs/LIVE-0002.md), [LIVE-0003](../docs/LIVE-0003.md), [LIVE-0004](../docs/LIVE-0004.md), [ING-0007](../docs/ING-0007.md), [ING-0005](../docs/ING-0005.md), [UI-0001](../docs/UI-0001.md), [PROFILE-0010](../profiles/PROFILE-0010.md).
+
+Suggested [reliability cases](../docs/reliability.md) for this profile include B–G. Record results and justify exclusions.

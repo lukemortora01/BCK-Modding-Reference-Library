@@ -13,3 +13,5 @@ Keep feedback choices open pending the [Phase 4 investigation](../investigation/
 [BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
 
 Search terms include pickup, hand pose. See [OBJ-0002](../docs/OBJ-0002.md), [PHYS-0001](../docs/PHYS-0001.md), [OBJ-0003](../docs/OBJ-0003.md).
+
+Suggested [reliability cases](../docs/reliability.md) for this profile include A–E. Record results and justify exclusions.

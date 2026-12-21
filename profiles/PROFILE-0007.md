@@ -13,3 +13,5 @@ Keep feedback choices open pending the [Phase 4 investigation](../investigation/
 [BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
 
 Search terms include spill, slip, cleanup. See [PHYS-0003](../docs/PHYS-0003.md), [PHYS-0002](../docs/PHYS-0002.md), [ARCH-0006](../docs/ARCH-0006.md).
+
+Suggested [reliability cases](../docs/reliability.md) for this profile include A–E, G. Record results and justify exclusions.

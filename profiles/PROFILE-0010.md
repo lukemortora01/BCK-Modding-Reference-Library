@@ -15,3 +15,5 @@
 [BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
 
 Search terms include order integration, random customer, raw variants, complaint text, review recap. See [ING-0004](../docs/ING-0004.md), [ING-0005](../docs/ING-0005.md), [ING-0006](../docs/ING-0006.md), [ING-0007](../docs/ING-0007.md), [LIVE-0001](../docs/LIVE-0001.md), [UI-0001](../docs/UI-0001.md), [ANIM-0009](../docs/ANIM-0009.md), [PROFILE-0006](../profiles/PROFILE-0006.md).
+
+Suggested [reliability cases](../docs/reliability.md) for this profile include B–G. Record results and justify exclusions.

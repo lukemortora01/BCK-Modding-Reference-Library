@@ -2315,6 +2315,352 @@
       "evidence": [
         "proposed"
       ]
+    },
+    {
+      "id": "FIX-0001",
+      "name": "Late ingredient hide callback",
+      "aliases": [
+        "Hide(false)",
+        "FEGAGKGPNJL",
+        "destroyed order icon",
+        "popSeq"
+      ],
+      "related": [
+        "ANIM-0009",
+        "UI-0001",
+        "LIVE-0004",
+        "PROFILE-0016",
+        "HELPER-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0001.md",
+      "evidence": [
+        "observed",
+        "native",
+        "mod-source",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0002",
+      "name": "Star punch indexes beyond the array",
+      "aliases": [
+        "AALMDJKBLGO",
+        "MenuFailureDisplayer",
+        "IndexOutOfRangeException",
+        "review star"
+      ],
+      "related": [
+        "CUST-0003",
+        "ING-0006",
+        "UI-0009",
+        "PROFILE-0011",
+        "HELPER-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0002.md",
+      "evidence": [
+        "observed",
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0003",
+      "name": "Soda stream completion loses its target",
+      "aliases": [
+        "SodaMachine",
+        "MCDACLJIBIF",
+        "stream shutdown",
+        "DOScaleY"
+      ],
+      "related": [
+        "ARCH-0004",
+        "ARCH-0006",
+        "PROFILE-0002",
+        "HELPER-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0003.md",
+      "evidence": [
+        "observed",
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0004",
+      "name": "Tween targets missing during startup or update",
+      "aliases": [
+        "DOTween Safe Mode",
+        "DOLocalRotate",
+        "DOFade",
+        "DOScale",
+        "missing target"
+      ],
+      "related": [
+        "ANIM-0001",
+        "ANIM-0009",
+        "PROFILE-0001",
+        "PROFILE-0016",
+        "HELPER-0001",
+        "HELPER-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0004.md",
+      "evidence": [
+        "observed",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0005",
+      "name": "Disabled source playback",
+      "aliases": [
+        "AudioSource",
+        "disabled audio",
+        "PlayOneShot",
+        "inactive parent"
+      ],
+      "related": [
+        "SFX-0001",
+        "HELPER-0002",
+        "PROFILE-0001",
+        "PROFILE-0014"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0005.md",
+      "evidence": [
+        "observed",
+        "native",
+        "mod-source",
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0006",
+      "name": "Repeated stock expansion messages",
+      "aliases": [
+        "More Stock",
+        "duplicate initialisation",
+        "collider count",
+        "shelf expansion"
+      ],
+      "related": [
+        "STOCK-0001",
+        "ARCH-0006",
+        "PROFILE-0006",
+        "HELPER-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0006.md",
+      "evidence": [
+        "observed",
+        "mod-source",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0007",
+      "name": "Interaction diagnostics flood normal logs",
+      "aliases": [
+        "Fridge Expansion",
+        "LogInfo",
+        "release dock",
+        "bacon return",
+        "logging"
+      ],
+      "related": [
+        "PROFILE-0003",
+        "PROFILE-0006",
+        "HELPER-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0007.md",
+      "evidence": [
+        "observed",
+        "mod-source",
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0008",
+      "name": "Replacement kitchen leaves stale attachments or caches",
+      "aliases": [
+        "theme switching",
+        "fridge door",
+        "missing egg rack",
+        "scene replacement",
+        "duplicate models"
+      ],
+      "related": [
+        "ARCH-0004",
+        "ARCH-0006",
+        "PROFILE-0006",
+        "PROFILE-0017",
+        "HELPER-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0008.md",
+      "evidence": [
+        "native",
+        "mod-source",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "HELPER-0003",
+      "name": "Rebind one owned object after kitchen replacement",
+      "aliases": [
+        "idempotent setup",
+        "sceneLoaded",
+        "sceneUnloaded",
+        "coroutine cancellation",
+        "unsubscribe"
+      ],
+      "related": [
+        "ARCH-0004",
+        "ARCH-0006",
+        "FIX-0006",
+        "FIX-0008",
+        "PROFILE-0017"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../helpers/HELPER-0003.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "HELPER-0004",
+      "name": "Cancellable delay with a binding check",
+      "aliases": [
+        "DOTween",
+        "safe callback",
+        "owned sequence",
+        "stale target",
+        "generation"
+      ],
+      "related": [
+        "ANIM-0009",
+        "FIX-0001",
+        "FIX-0002",
+        "FIX-0003",
+        "HELPER-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../helpers/HELPER-0004.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "HELPER-0005",
+      "name": "Observe an exact Harmony overload and limit diagnostic noise",
+      "aliases": [
+        "BepInEx logging",
+        "patch owner",
+        "LogDebug",
+        "UnpatchSelf",
+        "rate limit"
+      ],
+      "related": [
+        "ARCH-0008",
+        "UI-0004",
+        "LIVE-0004",
+        "FIX-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../helpers/HELPER-0005.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "ARCH-0009",
+      "name": "Object lifetime and replacement boundaries",
+      "aliases": [
+        "Unity destroyed object",
+        "game restart",
+        "main menu",
+        "scene unload",
+        "duplicate setup",
+        "cache"
+      ],
+      "related": [
+        "ARCH-0002",
+        "ARCH-0003",
+        "ARCH-0004",
+        "ARCH-0006",
+        "FIX-0006",
+        "FIX-0008",
+        "HELPER-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ARCH-0009.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ARCH-0010",
+      "name": "Tween cancellation, completion and ownership",
+      "aliases": [
+        "DOTween Kill",
+        "SetLink",
+        "nested sequence",
+        "OnKill",
+        "OnComplete",
+        "recycling"
+      ],
+      "related": [
+        "ANIM-0001",
+        "ANIM-0009",
+        "ARCH-0006",
+        "FIX-0001",
+        "FIX-0002",
+        "FIX-0003",
+        "FIX-0004",
+        "HELPER-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ARCH-0010.md",
+      "evidence": [
+        "native",
+        "mod-source",
+        "proposed"
+      ]
     }
   ]
 }

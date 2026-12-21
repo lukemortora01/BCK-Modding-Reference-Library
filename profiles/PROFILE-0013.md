@@ -12,3 +12,5 @@ Preliminary proposal for BCK-80c15acf. Use the linked references for native valu
 [BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
 
 Search terms include drawer, modal, panel animation. See [UI-0003](../docs/UI-0003.md), [UI-0008](../docs/UI-0008.md), [ANIM-0008](../docs/ANIM-0008.md), [SFX-0007](../docs/SFX-0007.md).
+
+Suggested [reliability cases](../docs/reliability.md) for this profile include B–F. Record results and justify exclusions.

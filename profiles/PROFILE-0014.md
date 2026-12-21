@@ -12,3 +12,5 @@ Preliminary proposal for BCK-80c15acf. Use the linked references for native valu
 [BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
 
 Search terms include keyboard, gamepad, hover, tooltip. See [UI-0004](../docs/UI-0004.md), [UI-0005](../docs/UI-0005.md), [ANIM-0010](../docs/ANIM-0010.md), [SFX-0006](../docs/SFX-0006.md).
+
+Suggested [reliability cases](../docs/reliability.md) for this profile include A–F. Record results and justify exclusions.

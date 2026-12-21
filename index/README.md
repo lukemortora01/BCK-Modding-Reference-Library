@@ -93,8 +93,23 @@
 | PROFILE-0016 | [Ingredient icon integration](../profiles/PROFILE-0016.md) | order tile, badge, quantity, remembered order | proposed |
 | PROFILE-0017 | [Physical object opening a UI](../profiles/PROFILE-0017.md) | shop tablet, book, right-click, dock | proposed |
 | PROFILE-0018 | [Native-style physical presentation](../profiles/PROFILE-0018.md) | prop design, scale, packaging, translucency | proposed |
+| FIX-0001 | [Late ingredient hide callback](../docs/FIX-0001.md) | Hide(false), FEGAGKGPNJL, destroyed order icon, popSeq | observed, native, mod-source, inferred, proposed |
+| FIX-0002 | [Star punch indexes beyond the array](../docs/FIX-0002.md) | AALMDJKBLGO, MenuFailureDisplayer, IndexOutOfRangeException, review star | observed, native, proposed |
+| FIX-0003 | [Soda stream completion loses its target](../docs/FIX-0003.md) | SodaMachine, MCDACLJIBIF, stream shutdown, DOScaleY | observed, native, proposed |
+| FIX-0004 | [Tween targets missing during startup or update](../docs/FIX-0004.md) | DOTween Safe Mode, DOLocalRotate, DOFade, DOScale, missing target | observed, inferred, proposed |
+| FIX-0005 | [Disabled source playback](../docs/FIX-0005.md) | AudioSource, disabled audio, PlayOneShot, inactive parent | observed, native, mod-source, proposed |
+| FIX-0006 | [Repeated stock expansion messages](../docs/FIX-0006.md) | More Stock, duplicate initialisation, collider count, shelf expansion | observed, mod-source, inferred, proposed |
+| FIX-0007 | [Interaction diagnostics flood normal logs](../docs/FIX-0007.md) | Fridge Expansion, LogInfo, release dock, bacon return, logging | observed, mod-source, proposed |
+| FIX-0008 | [Replacement kitchen leaves stale attachments or caches](../docs/FIX-0008.md) | theme switching, fridge door, missing egg rack, scene replacement, duplicate models | native, mod-source, inferred, proposed |
+| HELPER-0003 | [Rebind one owned object after kitchen replacement](../helpers/HELPER-0003.md) | idempotent setup, sceneLoaded, sceneUnloaded, coroutine cancellation, unsubscribe | proposed |
+| HELPER-0004 | [Cancellable delay with a binding check](../helpers/HELPER-0004.md) | DOTween, safe callback, owned sequence, stale target, generation | proposed |
+| HELPER-0005 | [Observe an exact Harmony overload and limit diagnostic noise](../helpers/HELPER-0005.md) | BepInEx logging, patch owner, LogDebug, UnpatchSelf, rate limit | proposed |
+| ARCH-0009 | [Object lifetime and replacement boundaries](../docs/ARCH-0009.md) | Unity destroyed object, game restart, main menu, scene unload, duplicate setup, cache | native, proposed |
+| ARCH-0010 | [Tween cancellation, completion and ownership](../docs/ARCH-0010.md) | DOTween Kill, SetLink, nested sequence, OnKill, OnComplete, recycling | native, mod-source, proposed |
 
 ## Lookup contract
+
+For reliability start with [the checklist](../docs/reliability.md) or [known issues](../investigation/issues.md). Filter references.json by FIX- or HELPER- and search aliases using the callback frame. Filter symbols by assembly as well as token. A metadata token is local to a module. For DOTween generic methods T0 denotes the first method type parameter.
 
 See [UI and visual routes](../docs/ui.md) and [visuals.json](visuals.json). Match objects[].mesh and material to pathId in meshes and materials. Scene component IDs refer to level1. Mesh, material, shader, texture and font IDs refer to resources.assets. Rotations are local quaternions in XYZW order. Image colours are floats and label color32 is RGBA bytes.
 
@@ -108,7 +123,7 @@ Search [references.json](references.json) by exact ID, then case-insensitive nam
 
 Schema version 1 uses unique string IDs, name and path strings, and string arrays for aliases, builds, evidence and related IDs. Empty builds mean no build assigned. Never interpret an empty list as universal compatibility.
 
-[symbols.json](symbols.json) contains 1678 native members across 203 declaring types for BCK-80c15acf. Each row has string fields build, assembly, namespace, type, kind, identifier, signature, alias and referenceId. Use an empty namespace only for verified global scope. Match exact case and signature including obfuscated names. One row per build, overload and linked reference. An empty search result means undocumented.
+[symbols.json](symbols.json) contains 1706 indexed members across 210 declaring types for BCK-80c15acf. Each row has string fields build, assembly, namespace, type, kind, identifier, signature, alias and referenceId. Use an empty namespace only for verified global scope. Match exact case and signature including obfuscated names. One row per build, overload and linked reference. An empty search result means undocumented.
 
 The alias summarises responsibility. Use referenceId to resolve behaviour and related systems in references.json. The token is the exact assembly metadata locator (06 MethodDef or 04 Field). The build key limits compatibility. Access records visibility. Method dispatch records the declaration flags, not the opcode at every call site. A plus separates nested types. Parameter types are ordered, with C# primitive aliases.
 

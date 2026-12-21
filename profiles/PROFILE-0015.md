@@ -12,3 +12,5 @@ Preliminary proposal for BCK-80c15acf. Use the linked references for native valu
 [BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
 
 Search terms include plugin settings, conditional controls, draft save. See [UI-0006](../docs/UI-0006.md), [UI-0007](../docs/UI-0007.md), [UI-0003](../docs/UI-0003.md).
+
+Suggested [reliability cases](../docs/reliability.md) for this profile include A–D, F–G. Record results and justify exclusions.

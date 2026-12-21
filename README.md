@@ -29,6 +29,10 @@ Start with the [customer guide](docs/customers.md) and [breed and outfit index](
 
 Start with the [UI guide](docs/ui.md). Compare [native settings](docs/UI-0006.md) with [Shared Mod Menu registration](docs/UI-0007.md). Find [layout values](docs/UI-0008.md), [object and lighting samples](design/DESIGN-0002.md) and [visual metadata](index/visuals.json).
 
+## Reliability and compatibility
+
+Start with the [development and acceptance checklist](docs/reliability.md). Find a warning in the [issue register](investigation/issues.md), compare [patch overlaps](compatibility/patches.md) and adapt [independent C# examples](helpers/README.md). Historical symptoms, confirmed native defects and suggested mitigations are labelled separately.
+
 ## Library map
 
 | Need | Start here |

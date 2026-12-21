@@ -23,6 +23,8 @@ Separate recommendations from findings. Give original C# where useful and label 
 
 ## Acceptance tests
 
+For implementation work select [reliability cases](../docs/reliability.md). Record cleanup ownership, counts, version combinations, interruptions and reasons for exclusions. For FIX entries use [the issue template](issue.md).
+
 | Setup and action | Expected | Actual or unrun | Build and evidence |
 | --- | --- | --- | --- |
 
