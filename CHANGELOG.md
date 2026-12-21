@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 — 2026-12-21
+
+Phase 8 draft. Added [eight issue records](investigation/issues.md), two architecture references and three independent C# examples. Linked [acceptance cases](docs/reliability.md) from all 18 preliminary profiles. Added 16 game members and 12 DOTween declarations, retaining the prior 1,678 entries. Correlated historical log frames with matching module IDs and compared earlier and later mod sources. No repairs, compilation, gameplay tests or performance measurements.
+
 ## 0.7.0 — 2026-12-21
 
 Phase 7 draft. Added the [UI guide](docs/ui.md), seven UI entries, [Phase 9 visual observations](design/DESIGN-0002.md), six preliminary profiles and [sampled visual metadata](index/visuals.json). Compared native preferences and BurgiesModMenu 0.4.6 drafts. Added 149 unique native members, preserving all 1,529 earlier entries. Static code, assets, mod source and two screenshot observations. No gameplay verification.

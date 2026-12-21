@@ -51,3 +51,11 @@ Owner decisions pending are review of the draft before any merge and [licensing 
 - On the matching build verify [Shared Mod Menu](../docs/UI-0007.md) source against the installed plugin. Exercise invalid drafts, concurrent edits, reset and cancel, save failures and actual consumer restart handling. Compile the proposed example before adoption.
 - Check alternate language fonts, glyph fallback, accessibility, non-16:9 layouts, tooltip clipping and order icon teardown with multiple mods.
 - For Phase 9 compare [visual samples](../design/DESIGN-0002.md) in held, stocked and placed states across lighting changes. Check actual shader rendering, transparency sorting, outline overlap and silhouette at gameplay distance. Do not infer a universal corner radius, polygon budget or palette from this sample.
+
+## Phase 8 checks
+
+- Reproduce [the star callback](../docs/FIX-0002.md) on a matching baseline. Verify the intended star, count progression and unchanged review score before considering a separate repair.
+- Identify which owner or event invalidates the icon and soda targets. Correlate the first failing property setter with an opt-in creation trace. Capture the disabled audio caller separately. Do not assume adjacent lines belong to the same operation.
+- Compare More Stock 0.3.4 and 0.3.5 with per-instance and root counts. Check Fridge Expansion 0.5.6 and 0.5.7 interaction log volume and pending work at theme replacement. Test newer versions separately from H1.
+- Confirm actual player-facing restart and menu routes, if available. Trace same-scene rebuild, same-name reload, quit and re-entry independently.
+- Compile the [five examples](../helpers/README.md) against the matching references. Run [cases A–G](../docs/reliability.md) as applicable. Check retained memory and frame times with diagnostics off and on. Test patch combinations and exception restoration. All controlled runtime outcomes remain open.

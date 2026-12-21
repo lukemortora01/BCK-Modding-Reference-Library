@@ -85,3 +85,14 @@ BurgiesOrderQueue.dll SHA-256 dd42c8bd6cc3bbab2afbb40b73fc3e840a482e35205f15cafa
 - BurgiesModMenu 0.4.6 ZIP SHA-256 f1fb25380efded5eca39ca8c8c0829811094a8c4de04ac52fae4a63ba7001f1b. Inspected Source/Menu.cs and compared Source/Integration.md (heading 0.4.0). No plugin execution or source-to-binary equivalence test.
 - Rechecked Assembly-CSharp.dll against [the snapshot](../compatibility/ARCH-0001.md). Read level1 and resources.assets records, resolving level1 external file 2 to resources.assets. [Visual metadata](../index/visuals.json) includes local transform, material, bounds and UI samples. Only numeric summaries and identifiers are published.
 - Livestream Settings.webp and Panel-in-livestream-mode-with-order.webp support [layout](../docs/UI-0008.md) and [display](../docs/UI-0009.md) observations. Their game version is unknown. No screenshot or account content included.
+
+## Phase 8 evidence
+
+[H1](issues.md) is a private diagnostic log. Compared diagnostic frames against module GUIDs and rechecked the game and DOTween hashes in [ARCH-0001](../compatibility/ARCH-0001.md). The following earlier ZIPs contain source corresponding by version to the log. No binary equivalence is claimed.
+
+| Package | ZIP SHA-256 |
+| --- | --- |
+| MoreStock 0.3.4 | 67e033a9b21d9509271108acca7a75564bb9fa68c69f828b63ec53b32c49e594 |
+| FridgeExpansion 0.5.6 | 605394c4c2eb8cb876b331a4ec4153c45caa1f584883f93e1c75e4f4ebcff6e9 |
+
+Reused Phase 5 source snapshots for MoreStock 0.3.5, FridgeExpansion 0.5.7, BiggerBurgies 0.4.5 and Bananas4Burgies 0.5.1. Checked selected declarations in UnityEngine.CoreModule, BepInEx, 0Harmony and DOTween, including scene events, coroutine overloads, logger methods, patch registration and sequence methods. Static metadata checks do not substitute for a compiler or a Unity run. No new dependency, raw diagnostic output or third-party source is included.

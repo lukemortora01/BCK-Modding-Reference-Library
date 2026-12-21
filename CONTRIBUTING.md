@@ -11,3 +11,5 @@
 Write original explanations and examples. Cite precise identifiers and measured values where relevant. Keep game assemblies, extracted assets (including audio, textures and models), complete decompiled classes, third-party source without permission and private transcripts out of Git history. Exclude credentials, personal data, raw logs and identifying paths. Inspect screenshots for rights and privacy before proposing publication. Prefer a written observation.
 
 Document provenance and permission for contributions. Never assume a mod archive grants redistribution rights. See the [licensing proposal](docs/licensing.md).
+
+For reliability findings use the [issue template](templates/issue.md) and [acceptance matrix](docs/reliability.md). Publish only sanitised observations and technical locators. Keep attribution separate from installed plugin lists.

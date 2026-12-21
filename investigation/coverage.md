@@ -35,8 +35,11 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | Customer mod compatibility | Partial | [Six source comparisons](../docs/LIVE-0004.md) and [Order Queue binary](queue-binary.md). No combined tests | 6 |
 | MECH | Planned | Systems outside the representative routes | TBD |
 | DESIGN | Partial | [Observed implementation and hypotheses](../design/DESIGN-0001.md) and [visual comparisons](../design/DESIGN-0002.md) | 3, 7 and 9 |
-| LESSON and FIX | Planned | Corroborate lessons and reproduce issues | TBD |
-| PROFILE | Partial | [Eighteen drafts](../profiles/README.md) await validation | 3, 5, 6, 7 and follow-up |
-| HELPER | Partial | [Two proposed patterns](../helpers/README.md) await compilation and lifecycle tests | 4 and follow-up |
+| ARCH lifetime | Complete | [Replacement boundaries](../docs/ARCH-0009.md) and [tween ownership](../docs/ARCH-0010.md) for inspected paths | 8 |
+| FIX | Partial | [Eight records](issues.md). H1 correlated to module IDs. Suspected causes and mitigations await controlled trials | 8 |
+| Development standards | Complete | [Proposed review and acceptance matrix](../docs/reliability.md), [compatibility review](../compatibility/patches.md) and [issue template](../templates/issue.md) | 8 |
+| LESSON | Planned | Corroborate broader lessons separately | TBD |
+| PROFILE | Partial | [Eighteen drafts](../profiles/README.md) await validation | 3, 5, 6, 7, 8 and follow-up |
+| HELPER | Partial | [Five proposed patterns](../helpers/README.md) await compilation and lifecycle tests | 4, 8 and follow-up |
 
 Split rows as findings accumulate. Link each result by ID and keep unresolved checks in [outstanding work](outstanding.md).
