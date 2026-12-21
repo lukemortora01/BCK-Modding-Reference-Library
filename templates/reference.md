@@ -1,0 +1,32 @@
+# <ID> — <Name>
+
+<One-sentence answer and scope>
+
+- Aliases and search terms
+- Build or revision and verification labels
+- Dependencies and related IDs with relative links
+
+## Behaviour
+
+Describe native examples, trigger, preconditions, event order, result, variants, exceptions and failure paths.
+
+## Technical locators
+
+- Assembly and hash, namespace, class and exact method signature including return type and modifiers
+- Original obfuscated identifiers, descriptive aliases, relevant fields and types
+- Asset container, object ID, lookup path and hierarchy
+- Parameters, constants, units, defaults and conditions
+
+## Implementation
+
+Separate recommendations from findings. Give original C# where useful and label compilation and testing status. Cover ownership, repeated setup, cancellation, delayed callbacks, teardown, scene changes and compatibility with other patches.
+
+## Acceptance tests
+
+| Setup and action | Expected | Actual or unrun | Build and evidence |
+| --- | --- | --- | --- |
+
+## Evidence
+
+| Claim | Label | Precise source and reproduction steps | Gaps or conflicts |
+| --- | --- | --- | --- |
