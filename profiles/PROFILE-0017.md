@@ -14,3 +14,9 @@ Preliminary proposal for BCK-80c15acf. Use the linked references for native valu
 Search terms include shop tablet, book, right-click, dock. See [OBJ-0001](../docs/OBJ-0001.md), [OBJ-0003](../docs/OBJ-0003.md), [ANIM-0002](../docs/ANIM-0002.md), [UI-0003](../docs/UI-0003.md), [UI-0004](../docs/UI-0004.md).
 
 Suggested [reliability cases](../docs/reliability.md) for this profile include A–F. Record results and justify exclusions.
+
+## Design acceptance
+
+- [ ] Pick up, open, minimise and redock. Verify the panel relinquishes control and the correct receiver alone acknowledges the return.
+
+[DESIGN-0003](../design/DESIGN-0003.md) · [DESIGN-0005](../design/DESIGN-0005.md) · [DESIGN-0006](../design/DESIGN-0006.md) · [LESSON-0003](../design/LESSON-0003.md)

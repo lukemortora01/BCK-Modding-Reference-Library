@@ -14,3 +14,9 @@ Preliminary proposal for BCK-80c15acf. Use the linked references for native valu
 Search terms include keyboard, gamepad, hover, tooltip. See [UI-0004](../docs/UI-0004.md), [UI-0005](../docs/UI-0005.md), [ANIM-0010](../docs/ANIM-0010.md), [SFX-0006](../docs/SFX-0006.md).
 
 Suggested [reliability cases](../docs/reliability.md) for this profile include A–F. Record results and justify exclusions.
+
+## Design acceptance
+
+- [ ] Move from hover to controller focus and activate once. Check disabled controls and screen-edge help without blocking the neighbouring target.
+
+[DESIGN-0003](../design/DESIGN-0003.md) · [DESIGN-0005](../design/DESIGN-0005.md) · [DESIGN-0006](../design/DESIGN-0006.md) · [LESSON-0008](../design/LESSON-0008.md)

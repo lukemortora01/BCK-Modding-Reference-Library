@@ -14,3 +14,9 @@ Preliminary proposal for BCK-80c15acf. Use the linked references for native valu
 Search terms include order tile, badge, quantity, remembered order. See [UI-0001](../docs/UI-0001.md), [UI-0009](../docs/UI-0009.md), [ANIM-0009](../docs/ANIM-0009.md), [PROFILE-0010](../profiles/PROFILE-0010.md).
 
 Suggested [reliability cases](../docs/reliability.md) for this profile include A–G. Record results and justify exclusions.
+
+## Design acceptance
+
+- [ ] Combine preparation, avoidance and multi-digit counts at gameplay size. Each mark stays legible and leaves input unaffected.
+
+[DESIGN-0002](../design/DESIGN-0002.md) · [DESIGN-0004](../design/DESIGN-0004.md) · [DESIGN-0006](../design/DESIGN-0006.md) · [LESSON-0009](../design/LESSON-0009.md)

@@ -485,7 +485,11 @@
       "related": [
         "OBJ-0002",
         "PHYS-0001",
-        "OBJ-0003"
+        "OBJ-0003",
+        "DESIGN-0001",
+        "DESIGN-0003",
+        "DESIGN-0005",
+        "LESSON-0007"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -504,7 +508,11 @@
       ],
       "related": [
         "OBJ-0001",
-        "OBJ-0006"
+        "OBJ-0006",
+        "DESIGN-0001",
+        "DESIGN-0003",
+        "DESIGN-0006",
+        "LESSON-0005"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -525,7 +533,11 @@
       "related": [
         "OBJ-0003",
         "PHYS-0001",
-        "ARCH-0004"
+        "ARCH-0004",
+        "DESIGN-0001",
+        "DESIGN-0003",
+        "DESIGN-0005",
+        "LESSON-0003"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -545,7 +557,10 @@
       "related": [
         "PHYS-0001",
         "PHYS-0004",
-        "OBJ-0003"
+        "OBJ-0003",
+        "DESIGN-0003",
+        "DESIGN-0005",
+        "LESSON-0001"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -564,7 +579,11 @@
       ],
       "related": [
         "OBJ-0005",
-        "OBJ-0003"
+        "OBJ-0003",
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "LESSON-0015"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -585,7 +604,12 @@
       "related": [
         "OBJ-0004",
         "OBJ-0006",
-        "ARCH-0006"
+        "ARCH-0006",
+        "DESIGN-0002",
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "LESSON-0002"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -606,7 +630,10 @@
       "related": [
         "PHYS-0003",
         "PHYS-0002",
-        "ARCH-0006"
+        "ARCH-0006",
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "LESSON-0006"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -1483,7 +1510,11 @@
         "ANIM-0003",
         "SFX-0002",
         "PROFILE-0009",
-        "PROFILE-0010"
+        "PROFILE-0010",
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "LESSON-0013"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -1509,7 +1540,11 @@
         "ING-0008",
         "OBJ-0005",
         "ANIM-0004",
-        "SFX-0003"
+        "SFX-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "LESSON-0014"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -1537,7 +1572,11 @@
         "LIVE-0001",
         "UI-0001",
         "ANIM-0009",
-        "PROFILE-0006"
+        "PROFILE-0006",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "LESSON-0009"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -1931,7 +1970,11 @@
         "CUST-0006",
         "CUST-0007",
         "LIVE-0004",
-        "UI-0002"
+        "UI-0002",
+        "DESIGN-0003",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "LESSON-0010"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -1959,7 +2002,9 @@
         "ING-0007",
         "ING-0005",
         "UI-0001",
-        "PROFILE-0010"
+        "PROFILE-0010",
+        "DESIGN-0006",
+        "LESSON-0012"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -2193,7 +2238,11 @@
         "UI-0003",
         "UI-0008",
         "ANIM-0008",
-        "SFX-0007"
+        "SFX-0007",
+        "DESIGN-0002",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "LESSON-0004"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -2216,7 +2265,11 @@
         "UI-0004",
         "UI-0005",
         "ANIM-0010",
-        "SFX-0006"
+        "SFX-0006",
+        "DESIGN-0003",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "LESSON-0008"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -2237,7 +2290,10 @@
       "related": [
         "UI-0006",
         "UI-0007",
-        "UI-0003"
+        "UI-0003",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "LESSON-0010"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -2260,7 +2316,11 @@
         "UI-0001",
         "UI-0009",
         "ANIM-0009",
-        "PROFILE-0010"
+        "PROFILE-0010",
+        "DESIGN-0002",
+        "DESIGN-0004",
+        "DESIGN-0006",
+        "LESSON-0009"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -2284,7 +2344,11 @@
         "OBJ-0003",
         "ANIM-0002",
         "UI-0003",
-        "UI-0004"
+        "UI-0004",
+        "DESIGN-0003",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "LESSON-0003"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -2306,7 +2370,10 @@
       "related": [
         "DESIGN-0002",
         "OBJ-0001",
-        "STOCK-0001"
+        "STOCK-0001",
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "LESSON-0014"
       ],
       "builds": [
         "BCK-80c15acf"
@@ -2659,6 +2726,566 @@
       "evidence": [
         "native",
         "mod-source",
+        "proposed"
+      ]
+    },
+    {
+      "id": "DESIGN-0003",
+      "name": "Make actions forgiving and destinations specific",
+      "aliases": [
+        "aim tolerance",
+        "snap",
+        "receiver priority",
+        "collision grace",
+        "player convenience"
+      ],
+      "related": [
+        "DESIGN-0001",
+        "OBJ-0001",
+        "OBJ-0003",
+        "OBJ-0004",
+        "OBJ-0005",
+        "PHYS-0001",
+        "PHYS-0002",
+        "LESSON-0001",
+        "LESSON-0003",
+        "LESSON-0007",
+        "LESSON-0013"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/DESIGN-0003.md",
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "DESIGN-0004",
+      "name": "Use silhouette, support and variation to communicate state",
+      "aliases": [
+        "natural stock",
+        "controlled randomness",
+        "rounded geometry",
+        "palette",
+        "packaging"
+      ],
+      "related": [
+        "DESIGN-0002",
+        "STOCK-0001",
+        "PHYS-0002",
+        "PHYS-0003",
+        "ANIM-0012",
+        "UI-0008",
+        "LESSON-0002",
+        "LESSON-0004",
+        "LESSON-0006",
+        "LESSON-0014"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/DESIGN-0004.md",
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "DESIGN-0005",
+      "name": "Match motion and sound to the action",
+      "aliases": [
+        "scale bounce",
+        "positional punch",
+        "animation speed",
+        "sound timing",
+        "snappy return"
+      ],
+      "related": [
+        "ANIM-0001",
+        "ANIM-0002",
+        "ANIM-0003",
+        "ANIM-0004",
+        "ANIM-0005",
+        "ANIM-0006",
+        "ANIM-0010",
+        "SFX-0002",
+        "ARCH-0010",
+        "LESSON-0001",
+        "LESSON-0005",
+        "LESSON-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/DESIGN-0005.md",
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "DESIGN-0006",
+      "name": "Keep controls and displays consistent with effective state",
+      "aliases": [
+        "readable icons",
+        "customer feedback",
+        "conditional settings",
+        "order preview",
+        "UX"
+      ],
+      "related": [
+        "UI-0001",
+        "UI-0003",
+        "UI-0005",
+        "UI-0006",
+        "UI-0007",
+        "UI-0008",
+        "UI-0009",
+        "LIVE-0003",
+        "LESSON-0008",
+        "LESSON-0009",
+        "LESSON-0010",
+        "LESSON-0011",
+        "LESSON-0012"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/DESIGN-0006.md",
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0001",
+      "name": "Take the pickle jar through the retaining bar",
+      "aliases": [
+        "Fridge Expansion",
+        "rail",
+        "jar pickup",
+        "throw return"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "OBJ-0001",
+        "OBJ-0003",
+        "PHYS-0001",
+        "ANIM-0002",
+        "ING-0008",
+        "PROFILE-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0001.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0002",
+      "name": "Keep stock poses independent of withdrawal order",
+      "aliases": [
+        "More Stock",
+        "natural variation",
+        "shelf pile",
+        "pickup grow"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "OBJ-0004",
+        "STOCK-0001",
+        "ANIM-0003",
+        "ANIM-0006",
+        "PROFILE-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0002.md",
+      "evidence": [
+        "mod-source",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0003",
+      "name": "Give the book one valid dock",
+      "aliases": [
+        "Customer Catalogue",
+        "wildcard surface",
+        "hook area",
+        "book return"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0006",
+        "OBJ-0003",
+        "ANIM-0002",
+        "ARCH-0008",
+        "PROFILE-0003",
+        "PROFILE-0017"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0003.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0004",
+      "name": "Make the spine and reader agree with the book",
+      "aliases": [
+        "Customer Catalogue",
+        "semicircular spine",
+        "binding",
+        "reader transition"
+      ],
+      "related": [
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "OBJ-0003",
+        "ANIM-0008",
+        "UI-0003",
+        "UI-0004",
+        "PROFILE-0017",
+        "PROFILE-0018"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0004.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0005",
+      "name": "Separate picking a fruit from moving the bunch",
+      "aliases": [
+        "Bananas4Burgies",
+        "stockroom hook",
+        "banana basket",
+        "supply sound"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "OBJ-0004",
+        "STOCK-0001",
+        "ANIM-0002",
+        "SFX-0002",
+        "PROFILE-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0005.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0006",
+      "name": "Keep peels supported while spills shrink",
+      "aliases": [
+        "Bananas4Burgies",
+        "peel clipping",
+        "bounded scatter",
+        "surface height"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "PHYS-0003",
+        "ANIM-0012",
+        "PROFILE-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0006.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0007",
+      "name": "Accept aim above the head without losing contact",
+      "aliases": [
+        "Wiffle Bat",
+        "bat hitbox",
+        "overhead aim",
+        "scale bounce"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0005",
+        "OBJ-0001",
+        "PHYS-0001",
+        "ANIM-0002",
+        "CUST-0004",
+        "PROFILE-0001",
+        "PROFILE-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0007.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0008",
+      "name": "Keep configuration changes easy to reverse",
+      "aliases": [
+        "Shared Mod Menu",
+        "conditional settings",
+        "tooltip",
+        "draft confirmation"
+      ],
+      "related": [
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "UI-0005",
+        "UI-0006",
+        "UI-0007",
+        "UI-0008",
+        "PROFILE-0015"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0008.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0009",
+      "name": "Keep preparation and quantity legible together",
+      "aliases": [
+        "Bigger Burgies",
+        "badge overlap",
+        "double cheese",
+        "flame icon"
+      ],
+      "related": [
+        "DESIGN-0004",
+        "DESIGN-0006",
+        "UI-0001",
+        "ANIM-0009",
+        "ING-0005",
+        "FIX-0001",
+        "PROFILE-0016"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0009.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0010",
+      "name": "Show consequences only when they can occur",
+      "aliases": [
+        "Bell Tweaks",
+        "jammed bell",
+        "complaint penalty",
+        "nested conditions"
+      ],
+      "related": [
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "CUST-0003",
+        "CUST-0004",
+        "LIVE-0004",
+        "UI-0007",
+        "PROFILE-0011",
+        "PROFILE-0015"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0010.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0011",
+      "name": "Keep a cosmetic permission narrowly scoped",
+      "aliases": [
+        "Customer Skin Tweaks",
+        "skin grouping",
+        "subscriber",
+        "rank leakage"
+      ],
+      "related": [
+        "DESIGN-0006",
+        "CUST-0005",
+        "CUST-0006",
+        "LIVE-0002",
+        "LIVE-0004",
+        "PROFILE-0011",
+        "PROFILE-0015"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0011.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0012",
+      "name": "Preserve edits and distinguish priority from arrival order",
+      "aliases": [
+        "Order Queue",
+        "FIFO ties",
+        "queue preview",
+        "repeat history"
+      ],
+      "related": [
+        "DESIGN-0006",
+        "LIVE-0001",
+        "LIVE-0003",
+        "LIVE-0004",
+        "UI-0009",
+        "PROFILE-0012"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0012.md",
+      "evidence": [
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0013",
+      "name": "Test pickup after granting placement permission",
+      "aliases": [
+        "Bun Top QOL",
+        "chopping board",
+        "rear lettuce",
+        "collision grace"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "OBJ-0004",
+        "PHYS-0001",
+        "ING-0002",
+        "ANIM-0005",
+        "PROFILE-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0013.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0014",
+      "name": "Preserve identity across packaging and serving",
+      "aliases": [
+        "Fridge Expansion",
+        "bacon film",
+        "pickle seeds",
+        "draped rashers"
+      ],
+      "related": [
+        "DESIGN-0004",
+        "DESIGN-0006",
+        "ING-0003",
+        "ING-0008",
+        "UI-0001",
+        "PROFILE-0009",
+        "PROFILE-0018"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0014.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0015",
+      "name": "Follow the object through the next action",
+      "aliases": [
+        "Example mod comparison",
+        "fryer basket",
+        "cup attachment",
+        "ingredient marker"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0006",
+        "OBJ-0005",
+        "ING-0005",
+        "ARCH-0009",
+        "PROFILE-0005",
+        "PROFILE-0010"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0015.md",
+      "evidence": [
+        "inferred",
         "proposed"
       ]
     }

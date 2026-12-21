@@ -37,3 +37,7 @@ Use multiple labels on a page only with a clear claim-to-source mapping. Label s
 Preserve case, namespace (including confirmed global scope), obfuscated spelling, overload, types and parameter order alongside friendly aliases. Record units and distinguish literals, defaults and measured ranges. Mark missing details unknown. Omit inapplicable sections or explain why.
 
 On a changed build retain the earlier evidence, flag affected claims for recheck and record divergent results by build. Do not promote a finding beyond its tested modes or resolve conflicting evidence by guesswork.
+
+## Historical design evidence
+
+For [lessons](../design/Lessons-Learned.md), identify the mod, version or decision date, rejected approach if documented, outcome and remaining test. An observed report records feedback about an iteration. A requested change alone is a preference. Keep binary inspection separate from mod-source evidence. Cite [scope and gaps](../investigation/design-evidence.md) without publishing correspondence. Require explicit approval before marking a proposal as a convention.

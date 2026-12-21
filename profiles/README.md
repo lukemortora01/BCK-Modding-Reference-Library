@@ -37,3 +37,5 @@ Check creation, interaction, feedback, state transitions, cancellation, disposal
 ## Common acceptance checks
 
 Use the [reliability checklist](../docs/reliability.md) with every draft. Record the applicable matrix cases, supporting evidence and any untested transitions. The same owner can need multiple cases. Consult the [issue register](../investigation/issues.md) for known regression scenarios.
+
+Include [design acceptance](../design/Design-Principles.md) for each applicable profile. Compare the native example, expected user action, near miss and interruption. Record evidence and explain exceptions. [Pending conventions](../design/Design-Decisions.md) remain proposals.

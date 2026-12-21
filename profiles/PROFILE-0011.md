@@ -17,3 +17,9 @@ Proposed for a customer who reacts once to an action, with an optional rating ef
 Search terms include custom complaint, witness, rating penalty, customer skin. See [CUST-0002](../docs/CUST-0002.md), [CUST-0003](../docs/CUST-0003.md), [CUST-0005](../docs/CUST-0005.md), [CUST-0006](../docs/CUST-0006.md), [CUST-0007](../docs/CUST-0007.md), [LIVE-0004](../docs/LIVE-0004.md), [UI-0002](../docs/UI-0002.md).
 
 Suggested [reliability cases](../docs/reliability.md) for this profile include B–F. Record results and justify exclusions.
+
+## Design acceptance
+
+- [ ] Trigger and suppress the same complaint. Check the reaction and penalty against eligibility with no repeated cue or hidden second charge.
+
+[DESIGN-0003](../design/DESIGN-0003.md) · [DESIGN-0005](../design/DESIGN-0005.md) · [DESIGN-0006](../design/DESIGN-0006.md) · [LESSON-0010](../design/LESSON-0010.md)

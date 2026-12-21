@@ -15,3 +15,9 @@ Keep feedback choices open pending the [Phase 4 investigation](../investigation/
 Search terms include impulse, bounce. See [PHYS-0001](../docs/PHYS-0001.md), [PHYS-0004](../docs/PHYS-0004.md), [OBJ-0003](../docs/OBJ-0003.md).
 
 Suggested [reliability cases](../docs/reliability.md) for this profile include B–E. Record results and justify exclusions.
+
+## Design acceptance
+
+- [ ] Throw across, beside and away from the receiver. Only an eligible crossing may trigger return. Recover the miss normally.
+
+[DESIGN-0003](../design/DESIGN-0003.md) · [DESIGN-0005](../design/DESIGN-0005.md) · [LESSON-0001](../design/LESSON-0001.md)

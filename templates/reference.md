@@ -32,3 +32,5 @@ For implementation work select [reliability cases](../docs/reliability.md). Reco
 
 | Claim | Label | Precise source and reproduction steps | Gaps or conflicts |
 | --- | --- | --- | --- |
+
+Include [design acceptance](../design/Design-Principles.md) for each applicable profile. Compare the native example, expected user action, near miss and interruption. Record evidence and explain exceptions. [Pending conventions](../design/Design-Decisions.md) remain proposals.

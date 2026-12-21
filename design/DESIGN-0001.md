@@ -18,3 +18,5 @@ For Phase 9, record device, frame rate, theme, camera, item, exact action and ex
 [BCK-80c15acf](../compatibility/ARCH-0001.md) · Native evidence from Assembly-CSharp.dll (global namespace) or named asset records. [Member tokens](../index/symbols.json) identify the inspected declarations. No gameplay tests run.
 
 Search terms include forgiving input, selection priority, snapping, physical realism. See [OBJ-0001](../docs/OBJ-0001.md), [OBJ-0003](../docs/OBJ-0003.md), [OBJ-0004](../docs/OBJ-0004.md), [OBJ-0005](../docs/OBJ-0005.md), [PHYS-0001](../docs/PHYS-0001.md), [PHYS-0002](../docs/PHYS-0002.md).
+
+See [DESIGN-0003](DESIGN-0003.md) for Phase 9 applications, mod comparisons, exceptions and acceptance criteria.

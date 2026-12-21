@@ -33,6 +33,10 @@ Start with the [UI guide](docs/ui.md). Compare [native settings](docs/UI-0006.md
 
 Start with the [development and acceptance checklist](docs/reliability.md). Find a warning in the [issue register](investigation/issues.md), compare [patch overlaps](compatibility/patches.md) and adapt [independent C# examples](helpers/README.md). Historical symptoms, confirmed native defects and suggested mitigations are labelled separately.
 
+## Design and lessons learned
+
+Start a [design review](design/Design-Principles.md), look up [lessons by mod](design/Lessons-Learned.md) or compare [proposed conventions](design/Design-Decisions.md). The profiles include checks for how an interaction feels as well as what it does.
+
 ## Library map
 
 | Need | Start here |

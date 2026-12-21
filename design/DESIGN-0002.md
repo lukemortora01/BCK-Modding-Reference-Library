@@ -45,3 +45,5 @@ Serialized Light 6371 GlobalLightAndAmbience is directional, RGB approximately (
 [BCK-80c15acf](../compatibility/ARCH-0001.md) · Native evidence from Assembly-CSharp.dll (global namespace) or named asset records. [Member tokens](../index/symbols.json) identify the inspected declarations. No gameplay tests run.
 
 Search terms include Standard shader, rounded corners, transparency, stock arrangement, packaging, outline, lighting. See [OBJ-0001](../docs/OBJ-0001.md), [STOCK-0001](../docs/STOCK-0001.md), [UI-0008](../docs/UI-0008.md).
+
+See [DESIGN-0004](DESIGN-0004.md) for Phase 9 applications, mod comparisons, exceptions and acceptance criteria.

@@ -15,3 +15,9 @@ Match [stock ownership](../docs/STOCK-0001.md), [slot feedback](../docs/ANIM-000
 Search terms include stock, refill, sauce. See [OBJ-0004](../docs/OBJ-0004.md), [OBJ-0006](../docs/OBJ-0006.md), [ARCH-0006](../docs/ARCH-0006.md).
 
 Suggested [reliability cases](../docs/reliability.md) for this profile include A–G. Record results and justify exclusions.
+
+## Design acceptance
+
+- [ ] Take the front, last and first refilled units. Check group targeting, stable neighbours and distinct take and return cues where appropriate.
+
+[DESIGN-0002](../design/DESIGN-0002.md) · [DESIGN-0003](../design/DESIGN-0003.md) · [DESIGN-0004](../design/DESIGN-0004.md) · [DESIGN-0005](../design/DESIGN-0005.md) · [LESSON-0002](../design/LESSON-0002.md)

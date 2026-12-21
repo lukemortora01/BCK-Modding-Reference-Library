@@ -15,3 +15,9 @@ Keep feedback choices open pending the [Phase 4 investigation](../investigation/
 Search terms include hover, right click. See [OBJ-0001](../docs/OBJ-0001.md), [OBJ-0006](../docs/OBJ-0006.md).
 
 Suggested [reliability cases](../docs/reliability.md) for this profile include A–E. Record results and justify exclusions.
+
+## Design acceptance
+
+- [ ] Sweep between touching targets, then use each button with both hand states. The highlight predicts which action wins.
+
+[DESIGN-0001](../design/DESIGN-0001.md) · [DESIGN-0003](../design/DESIGN-0003.md) · [DESIGN-0006](../design/DESIGN-0006.md) · [LESSON-0005](../design/LESSON-0005.md)

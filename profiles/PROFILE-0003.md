@@ -15,3 +15,9 @@ Keep feedback choices open pending the [Phase 4 investigation](../investigation/
 Search terms include dock, snap, undock. See [OBJ-0003](../docs/OBJ-0003.md), [PHYS-0001](../docs/PHYS-0001.md), [ARCH-0004](../docs/ARCH-0004.md).
 
 Suggested [reliability cases](../docs/reliability.md) for this profile include A–E. Record results and justify exclusions.
+
+## Design acceptance
+
+- [ ] Try the centre, each edge, an occupied receiver and an unrelated surface. Only the intended free dock aligns and acknowledges once.
+
+[DESIGN-0001](../design/DESIGN-0001.md) · [DESIGN-0003](../design/DESIGN-0003.md) · [DESIGN-0005](../design/DESIGN-0005.md) · [LESSON-0003](../design/LESSON-0003.md)

@@ -106,8 +106,29 @@
 | HELPER-0005 | [Observe an exact Harmony overload and limit diagnostic noise](../helpers/HELPER-0005.md) | BepInEx logging, patch owner, LogDebug, UnpatchSelf, rate limit | proposed |
 | ARCH-0009 | [Object lifetime and replacement boundaries](../docs/ARCH-0009.md) | Unity destroyed object, game restart, main menu, scene unload, duplicate setup, cache | native, proposed |
 | ARCH-0010 | [Tween cancellation, completion and ownership](../docs/ARCH-0010.md) | DOTween Kill, SetLink, nested sequence, OnKill, OnComplete, recycling | native, mod-source, proposed |
+| DESIGN-0003 | [Make actions forgiving and destinations specific](../design/DESIGN-0003.md) | aim tolerance, snap, receiver priority, collision grace, player convenience | native, inferred, proposed |
+| DESIGN-0004 | [Use silhouette, support and variation to communicate state](../design/DESIGN-0004.md) | natural stock, controlled randomness, rounded geometry, palette, packaging | native, inferred, proposed |
+| DESIGN-0005 | [Match motion and sound to the action](../design/DESIGN-0005.md) | scale bounce, positional punch, animation speed, sound timing, snappy return | native, inferred, proposed |
+| DESIGN-0006 | [Keep controls and displays consistent with effective state](../design/DESIGN-0006.md) | readable icons, customer feedback, conditional settings, order preview, UX | native, inferred, proposed |
+| LESSON-0001 | [Take the pickle jar through the retaining bar](../design/LESSON-0001.md) | Fridge Expansion, rail, jar pickup, throw return | mod-source, observed, proposed |
+| LESSON-0002 | [Keep stock poses independent of withdrawal order](../design/LESSON-0002.md) | More Stock, natural variation, shelf pile, pickup grow | mod-source, inferred, proposed |
+| LESSON-0003 | [Give the book one valid dock](../design/LESSON-0003.md) | Customer Catalogue, wildcard surface, hook area, book return | mod-source, observed, proposed |
+| LESSON-0004 | [Make the spine and reader agree with the book](../design/LESSON-0004.md) | Customer Catalogue, semicircular spine, binding, reader transition | mod-source, observed, proposed |
+| LESSON-0005 | [Separate picking a fruit from moving the bunch](../design/LESSON-0005.md) | Bananas4Burgies, stockroom hook, banana basket, supply sound | mod-source, observed, proposed |
+| LESSON-0006 | [Keep peels supported while spills shrink](../design/LESSON-0006.md) | Bananas4Burgies, peel clipping, bounded scatter, surface height | mod-source, observed, proposed |
+| LESSON-0007 | [Accept aim above the head without losing contact](../design/LESSON-0007.md) | Wiffle Bat, bat hitbox, overhead aim, scale bounce | mod-source, observed, proposed |
+| LESSON-0008 | [Keep configuration changes easy to reverse](../design/LESSON-0008.md) | Shared Mod Menu, conditional settings, tooltip, draft confirmation | mod-source, observed, proposed |
+| LESSON-0009 | [Keep preparation and quantity legible together](../design/LESSON-0009.md) | Bigger Burgies, badge overlap, double cheese, flame icon | mod-source, observed, proposed |
+| LESSON-0010 | [Show consequences only when they can occur](../design/LESSON-0010.md) | Bell Tweaks, jammed bell, complaint penalty, nested conditions | mod-source, observed, proposed |
+| LESSON-0011 | [Keep a cosmetic permission narrowly scoped](../design/LESSON-0011.md) | Customer Skin Tweaks, skin grouping, subscriber, rank leakage | mod-source, observed, inferred, proposed |
+| LESSON-0012 | [Preserve edits and distinguish priority from arrival order](../design/LESSON-0012.md) | Order Queue, FIFO ties, queue preview, repeat history | observed, proposed |
+| LESSON-0013 | [Test pickup after granting placement permission](../design/LESSON-0013.md) | Bun Top QOL, chopping board, rear lettuce, collision grace | mod-source, observed, proposed |
+| LESSON-0014 | [Preserve identity across packaging and serving](../design/LESSON-0014.md) | Fridge Expansion, bacon film, pickle seeds, draped rashers | mod-source, observed, inferred, proposed |
+| LESSON-0015 | [Follow the object through the next action](../design/LESSON-0015.md) | Example mod comparison, fryer basket, cup attachment, ingredient marker | inferred, proposed |
 
 ## Lookup contract
+
+For [design reviews](../design/Design-Principles.md), search LESSON aliases by project, then follow related DESIGN and technical IDs. [Lesson status](../design/Lessons-Learned.md) distinguishes reported outcomes, proposals and binary-only comparisons. Build keys identify the native comparison target.
 
 For reliability start with [the checklist](../docs/reliability.md) or [known issues](../investigation/issues.md). Filter references.json by FIX- or HELPER- and search aliases using the callback frame. Filter symbols by assembly as well as token. A metadata token is local to a module. For DOTween generic methods T0 denotes the first method type parameter.
 

@@ -17,3 +17,9 @@
 Search terms include order integration, random customer, raw variants, complaint text, review recap. See [ING-0004](../docs/ING-0004.md), [ING-0005](../docs/ING-0005.md), [ING-0006](../docs/ING-0006.md), [ING-0007](../docs/ING-0007.md), [LIVE-0001](../docs/LIVE-0001.md), [UI-0001](../docs/UI-0001.md), [ANIM-0009](../docs/ANIM-0009.md), [PROFILE-0006](../profiles/PROFILE-0006.md).
 
 Suggested [reliability cases](../docs/reliability.md) for this profile include B–G. Record results and justify exclusions.
+
+## Design acceptance
+
+- [ ] Dispense repeatedly and compare visible portions, requested quantity and evaluation. Verify one acknowledgement per accepted action.
+
+[DESIGN-0004](../design/DESIGN-0004.md) · [DESIGN-0005](../design/DESIGN-0005.md) · [DESIGN-0006](../design/DESIGN-0006.md) · [LESSON-0009](../design/LESSON-0009.md)
