@@ -1,0 +1,14 @@
+# PROFILE-0014 — Interactive interface
+
+Preliminary proposal for BCK-80c15acf. Use the linked references for native values and exceptions.
+
+1. Connect pointer and submit to one action. Give focus to a valid control and maintain a distinct selected, owned and disabled state.
+2. Measure translated help before positioning it. Clear tips on exit, deselect, page replacement and disable. Preserve the base scale when replacing hover tweens.
+
+**Acceptance.** Navigate without a mouse, switch devices on a disabled tile, rapidly re-enter and test long labels at all edges. Expect one activation per input.
+
+## Scope and retrieval
+
+[BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
+
+Search terms include keyboard, gamepad, hover, tooltip. See [UI-0004](../docs/UI-0004.md), [UI-0005](../docs/UI-0005.md), [ANIM-0010](../docs/ANIM-0010.md), [SFX-0006](../docs/SFX-0006.md).

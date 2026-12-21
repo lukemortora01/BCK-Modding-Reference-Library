@@ -24,3 +24,12 @@ Check creation, interaction, feedback, state transitions, cancellation, disposal
 
 - [PROFILE-0011 — Customer interaction and penalties](PROFILE-0011.md)
 - [PROFILE-0012 — Viewer orders and ingredient extensions](PROFILE-0012.md)
+
+## Preliminary Phase 7 requirements
+
+- [PROFILE-0013 — Native-style menu](PROFILE-0013.md)
+- [PROFILE-0014 — Interactive interface](PROFILE-0014.md)
+- [PROFILE-0015 — Configuration panel](PROFILE-0015.md)
+- [PROFILE-0016 — Ingredient icon integration](PROFILE-0016.md)
+- [PROFILE-0017 — Physical object opening a UI](PROFILE-0017.md)
+- [PROFILE-0018 — Native-style physical presentation](PROFILE-0018.md)
