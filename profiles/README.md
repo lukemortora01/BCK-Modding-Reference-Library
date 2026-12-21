@@ -13,3 +13,9 @@ Check creation, interaction, feedback, state transitions, cancellation, disposal
 - [PROFILE-0005 — Stackable object](PROFILE-0005.md)
 - [PROFILE-0006 — Ingredient container](PROFILE-0006.md)
 - [PROFILE-0007 — Floor hazard](PROFILE-0007.md)
+
+## Preliminary Phase 5 requirements
+
+- [PROFILE-0008 — Stocked or choppable](PROFILE-0008.md)
+- [PROFILE-0009 — Cookable](PROFILE-0009.md)
+- [PROFILE-0010 — Orderable or dispensed](PROFILE-0010.md)

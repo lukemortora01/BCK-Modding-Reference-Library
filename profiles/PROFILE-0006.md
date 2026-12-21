@@ -6,7 +6,7 @@
 
 Test empty, full, disabled and interrupted states. Confirm exactly one item or application per valid action.
 
-Keep feedback choices open pending the [Phase 4 investigation](../investigation/feedback.md).
+Match [stock ownership](../docs/STOCK-0001.md), [slot feedback](../docs/ANIM-0003.md) and [receiver sounds](../docs/SFX-0002.md). For reusable applicators see [PROFILE-0010](PROFILE-0010.md).
 
 ## Scope and retrieval
 

@@ -1,0 +1,16 @@
+# PROFILE-0009 — Cookable and multi-stage ingredient
+
+**Preliminary proposal.** Use one authoritative heat owner per occupied slot. Compare native per-state thresholds with the cumulative mod examples.
+
+1. Decide pan, grill or both. List each admissible input and withdrawal ID, stage boundaries, whether partial heat persists, turbo and extractor policy and what extinguishes fire.
+2. Reserve an empty powered or unpowered receiver only after validation. Prevent native and custom systems from advancing the same item. Keep a reversible mapping between slot, item and stage.
+3. Match the placement pose, landing feedback and sound. Update model, material, collider, dirt, freshness and interaction eligibility at each transition. Fire a change burst once. Separate smoke, fry loop and ignition. Avoid triggering customer warnings for a visual-only effect.
+4. On withdrawal, destruction or reload, clear the exact occupied slot, guard delayed callbacks, stop owned loops and return the current state. Define cleanup for transfer into a burger, scattering and bin disposal.
+
+**Acceptance.** Check just before, at and after each boundary, including low frame rate, interrupted cooking, replacement during landing, different heat settings and repeated pickup. Burn once, extinguish, take, replace, then verify no ghost occupancy, sound or duplicate penalty.
+
+## Scope and retrieval
+
+[BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
+
+Search terms include custom grill, burn, heat carryover, cooking states. See [PROFILE-0008](../profiles/PROFILE-0008.md), [ING-0003](../docs/ING-0003.md), [ING-0004](../docs/ING-0004.md), [ING-0008](../docs/ING-0008.md), [OBJ-0005](../docs/OBJ-0005.md), [ANIM-0004](../docs/ANIM-0004.md), [SFX-0003](../docs/SFX-0003.md).

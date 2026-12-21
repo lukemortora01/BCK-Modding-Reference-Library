@@ -1,0 +1,17 @@
+# PROFILE-0010 — Orderable burger topping or dispenser
+
+**Preliminary proposal.** Decide which physical states satisfy each order before adding the icon.
+
+1. For a held dispenser revalidate the dish immediately before application. Keep the source and spend one portion only on success. For a loose item confirm consumption separately from the receiver result. Choose independent layers or a combined ID, duplicate limit, stack height and collider changes.
+2. Define availability by mode, unlocks and stock. Separate random chance from explicit viewer requests. Specify raw, prepared, default and negative forms, conflicting styles, capped quantities and fallback behaviour. Recheck after filtering.
+3. Keep the same final request in required and avoided logic, previews, active rows, last order, review and evaluation. Reserve space for badges and optional drinks. Avoid hidden requirements when the panel is full. Cancel owned badge tweens before reuse.
+4. Define a matrix of absent, correct, wrong state, short, excess, forbidden, dirty, unfresh and burnt. Decide when failures combine, supply complaint text and verify actual star deductions. Test normal, Critic, Rider and Twitch warning behaviour.
+5. Test chat cancellation, random bot, no-stock start, repeated viewer, failed insertion, dropped burger, cleanup and theme switch. Run with other quantity, icon and queue consumers enabled. Confirm one item or layer and one intended feedback sequence per action.
+
+**Owner choices.** Raw explicitly requestable or hidden, random eligibility and odds, order quantity and family caps, exact substitutes, unavailable ingredient fallback, complaint wording and penalty weight. No default is implied by the example mods.
+
+## Scope and retrieval
+
+[BCK-80c15acf](../compatibility/ARCH-0001.md) · Proposed requirements based on the linked findings. No gameplay tests run.
+
+Search terms include order integration, random customer, raw variants, complaint text, review recap. See [ING-0004](../docs/ING-0004.md), [ING-0005](../docs/ING-0005.md), [ING-0006](../docs/ING-0006.md), [ING-0007](../docs/ING-0007.md), [LIVE-0001](../docs/LIVE-0001.md), [UI-0001](../docs/UI-0001.md), [ANIM-0009](../docs/ANIM-0009.md), [PROFILE-0006](../profiles/PROFILE-0006.md).
