@@ -24,7 +24,7 @@ Use a short descriptive filename prefixed by ID. Put technical entries in docs, 
 | native | Direct code or asset inspection. Give build hash and exact member or container and object locator. State which source was inspected. |
 | mod-source | Inspected mod source with version or revision, file and member. Establishes that implementation only. |
 | tested | Actual runtime test with build, environment, mode, mod set, steps, expected and actual outcome, date and repeat count. |
-| observed | Identify the screenshot or gameplay observation, context and visible result. Leave hidden causes open. |
+| observed | Identify the screenshot, gameplay observation or historical diagnostic log, context and visible result. For logs give an anonymised evidence ID, version, lines and counts. A prior log alone is not a controlled test. Leave hidden causes open. |
 | inferred | Link supporting facts and specify a check that could disprove the interpretation. |
 | convention | Cite explicit project approval and scope. |
 | proposed | Give rationale, trade-offs and a validation plan for community advice. |
