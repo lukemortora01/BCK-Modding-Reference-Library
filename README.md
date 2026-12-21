@@ -9,6 +9,10 @@ A reference library for Burgie's Cozy Kitchen to aid and assist in mod developme
 
 Phase 2 maps the native architecture of one [game snapshot](compatibility/ARCH-0001.md). Start with [startup and services](docs/ARCH-0002.md), [game state](docs/ARCH-0003.md), [theme replacement](docs/ARCH-0004.md), [item ownership](docs/ARCH-0005.md), [restocking](docs/ARCH-0006.md), [resource lookup](docs/ARCH-0007.md) or [patch selection](docs/ARCH-0008.md). Findings come from static inspection. Runtime checks remain open.
 
+## Object interactions and physics
+
+Phase 3 covers [aim and input](docs/OBJ-0001.md), [pickup](docs/OBJ-0002.md), [docks](docs/OBJ-0003.md), [stock](docs/OBJ-0004.md), [stacking](docs/OBJ-0005.md) and [object exceptions](docs/OBJ-0006.md). For physical behaviour see [held bodies](docs/PHYS-0001.md), [layers and materials](docs/PHYS-0002.md), [messes](docs/PHYS-0003.md) and [projectiles](docs/PHYS-0004.md). [Preliminary profiles](profiles/README.md) and [design observations](design/DESIGN-0001.md) remain open for validation.
+
 ## Library map
 
 | Need | Start here |

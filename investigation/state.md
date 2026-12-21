@@ -4,23 +4,23 @@ Read this first at each phase boundary. Use the active investigation branch whil
 
 | Field | Value |
 | --- | --- |
-| Library | 0.2.0 draft, index schema 1 |
-| Current phase | 2 complete for selected static architecture paths, pending review |
-| Completed phases | 1 foundation and inventory · 2 native architecture |
-| Last successful checkpoint | 2026-12-21 · P2-01 · commit subject “P2-01 Record architecture coverage and remaining evidence gaps” |
-| Prior checkpoint | P1-01 at e8a3a2ab496ea21e5985156cb18cc8bb446b6481 |
+| Library | 0.3.0 draft, index schema 1 |
+| Current phase | 3 complete for representative static paths, pending review |
+| Completed phases | 1 foundation and inventory · 2 architecture · 3 object interactions and physics |
+| Last successful checkpoint | 2026-12-21 · P3-01 · commit subject “P3-01 Record object coverage and feedback handoff” |
+| Prior checkpoints | P2-01 at 0b7161e739a1f7560c204a5e693f4f738ae999d0 · P1-01 at e8a3a2ab496ea21e5985156cb18cc8bb446b6481 |
 | Branch | investigation/phase-1-foundation · draft PR #1 |
-| Game release and Steam build | Unknown. Unity header 6000.3.26f1 |
-| Snapshot | BCK-80c15acf · [assembly hashes and loader variants](../compatibility/ARCH-0001.md) · four Managed hashes matched |
-| Evidence | Static CLI metadata and IL, plus selected mod-source declarations. No gameplay, patch execution or runtime verification |
+| Release and Steam build | Unknown. Unity header 6000.3.26f1 |
+| Snapshot | BCK-80c15acf · [full hashes](../compatibility/ARCH-0001.md) · game ZIP and Assembly-CSharp.dll matched |
+| Evidence | Static CLI metadata, IL, selected asset records and earlier mod-source checks. No gameplay verification |
 
 ## Completed scope
 
-[ARCH-0002 through ARCH-0008](../index/README.md) cover startup, persistence, state, service callbacks, theme replacement, shared interaction bases, both reset routes, resource caches and patch selection. [Native symbol index](../index/symbols.json) revision 606282a721eb8d1467d03d6f7de5fb7881b2e005 contains 138 methods and 72 fields on 39 declaring types. All 210 tokens, owners and signatures were checked against the matching module. Coverage is selective.
+[Master index](../index/README.md) covers ARCH-0001–0008, OBJ-0001–0006, PHYS-0001–0004, DESIGN-0001 and preliminary PROFILE-0001–0007. [Symbol index](../index/symbols.json) at 1a18ce7ddc55caf349505fd565b658b91f1c49f2 contains 305 methods and 122 fields on 75 declaring types. Earlier symbols retain their original reference IDs.
 
 ## Resume
 
-1. Locate P2-01 and check for newer state or concurrent work. Read [coverage](coverage.md), [open questions](outstanding.md) and [tools and resources](resources.md). Scene wiring, runtime order, full release identity and cross-build support remain open.
-2. Compare relevant hashes before reusing evidence. Filter by type and signature as well as alias. Reuse [item ownership](../docs/ARCH-0005.md) and [reset paths](../docs/ARCH-0006.md) instead of repeating their discovery.
-3. Phase 3 has not started. When authorised, trace one concrete pickup, release and interruption against the shared contracts. Later areas include physics and feedback, food and mechanics, customers and UI, design lessons and reusable patterns. See the [roadmap](roadmap.md).
-4. Finish each phase by updating the indexes, coverage, questions, changelog and this state. Use a unique checkpoint commit subject.
+1. Locate P3-01 in history and check for newer work. Read [coverage](coverage.md), [questions](outstanding.md) and [resources](resources.md). Check relevant hashes before reusing tokens or asset IDs.
+2. Phase 4 has not started. When authorised, begin with the [animation and sound call sites](feedback.md). Trace a counter landing from acceptance through completion and interruption. Reuse existing placement and lifecycle findings.
+3. Effective friction, rolling, native slip behaviour, callback timing, exact release identity and cross-build support remain open. Reserve [design hypotheses](../design/DESIGN-0001.md) for Phase 9. See the [roadmap](roadmap.md) for remaining areas.
+4. Finish each phase by updating indexes, coverage, questions, changelog and this state. Use a unique checkpoint commit subject.

@@ -14,20 +14,16 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | ARCH resources | Complete | [ARCH-0007](../docs/ARCH-0007.md) cache keys, consumers and helpers | 2 |
 | ARCH patch selection | Complete | [ARCH-0008](../docs/ARCH-0008.md) candidate targets and three source examples | 2 |
 | ARCH runtime validation | Planned | Scene ordering, hierarchy, interruption and compatibility checks remain unrun | Follow-up |
-| OBJ | Planned | Trace creation, interaction and disposal | 3 |
-| PHYS | Planned | Compare held, released and resting objects | 3 |
-| ANIM | Planned | Identify ownership, cancellation and completion | 3 |
-| SFX | Planned | Locate cues, playback conditions and teardown | 3 |
-| ING | Planned | Compare preparation and serving transitions | 4 |
-| STOCK | Planned | Trace depletion, refill and recreation | 4 |
-| MECH | Planned | Identify evaluation and failure conditions | 4 |
-| UI | Planned | Map display refresh, feedback and cleanup | 5 |
-| CUST | Planned | Trace customer state and exceptions | 5 |
-| LIVE | Planned | Compare documented commands and observed outcomes | 5 |
-| DESIGN | Planned | Compare visual and interaction examples | 6 |
-| LESSON | Planned | Corroborate prior implementation lessons | 6 |
-| FIX | Planned | Reproduce reported problems and bound workarounds | 6 |
-| PROFILE | Planned | Compose and validate task checklists | 7 |
-| HELPER | Planned | Test original patterns and examples | 7 |
+| OBJ selection and holding | Complete | [Aim](../docs/OBJ-0001.md), [pickup](../docs/OBJ-0002.md), [docking](../docs/OBJ-0003.md) | 3 |
+| OBJ variants | Complete | [Stock](../docs/OBJ-0004.md), [grill and dish](../docs/OBJ-0005.md), [overrides](../docs/OBJ-0006.md) | 3 |
+| PHYS static contracts | Complete | [Held bodies](../docs/PHYS-0001.md), [collisions](../docs/PHYS-0002.md), [impact mess](../docs/PHYS-0003.md), [bolt](../docs/PHYS-0004.md) | 3 |
+| PHYS floor response | Partial | Material and cleaning evidence only. Slip behaviour and rolling outcomes unverified | Follow-up |
+| ANIM and SFX | Planned | [Feedback handoff](feedback.md) for ownership, cancellation, sound and cleanup | 4 |
+| ING, STOCK and MECH | Planned | Preparation, replenishment and evaluation beyond the selected object paths | TBD |
+| UI, CUST and LIVE | Planned | Displays, customers and chat-driven orders | TBD |
+| DESIGN | Partial | [Observed implementation and hypotheses](../design/DESIGN-0001.md) | 3 and 9 |
+| LESSON and FIX | Planned | Corroborate lessons and reproduce issues | TBD |
+| PROFILE | Partial | [Seven drafts](../profiles/README.md) await validation | 3 and follow-up |
+| HELPER | Planned | Test original patterns and examples | TBD |
 
 Split rows as findings accumulate. Link each result by ID and keep unresolved checks in [outstanding work](outstanding.md).

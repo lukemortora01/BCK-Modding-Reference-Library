@@ -1,15 +1,15 @@
 # Investigation roadmap
 
-Phases 1 and 2 have static checkpoints. Phases 3 onward are proposed. Each phase begins with [state](state.md) and ends with updated state, [coverage](coverage.md), indexes, gaps and a checkpoint commit. Scope each investigation to a small reproducible example before expanding.
+Phases 1–3 have static checkpoints. Phase 4 covers animation and sound. Phase 9 covers design. Later topics without confirmed numbering remain unassigned. Each phase begins with [state](state.md) and ends with updated state, [coverage](coverage.md), indexes, gaps and a checkpoint commit. Scope each investigation to a small reproducible example before expanding.
 
 | Phase | Deliverable | Completion check |
 | --- | --- | --- |
 | 1. Foundation | Repository structure, standards, resource inventory and retrieval | Index resolves to fingerprint evidence and the next step is recorded |
 | 2. Architecture | Snapshot identification, tool feasibility, scene and object ownership map | Each mapped symbol resolves to a build and exact source locator |
-| 3. Interaction | Object, physics, animation and audio lifecycles | Account for interruption, replacement and teardown in the selected examples |
-| 4. Food and mechanics | Ingredient transitions, stock and evaluation | Compare a normal path and an exception for each selected operation |
-| 5. Customers and UI | Customer lifecycle, order displays and livestream commands | Separate documented rules, implementation and observed outcomes by mode |
-| 6. Design and lessons | Visual comparisons, mod case studies and known issues | Distinguish native evidence, local choices and reproducibility of fixes |
-| 7. Reuse | Profiles, helpers, original examples and compatibility checks | Trial a task using only indexed evidence and record remaining gaps |
+| 3. Interaction and physics | Representative objects, shared contracts, exceptions and preliminary profiles | Trace selection through release or conversion, record asset settings and evidence gaps |
+| 4. Animation and sound | [Feedback handoff](feedback.md) | Trace native cues, ownership, interruption, cancellation and teardown |
+| 9. Design | [Interaction observations](../design/DESIGN-0001.md) and visual comparisons | Validate inferred intent separately from native mechanics |
 
-Runtime checks may accompany any later phase when available. Keep unrun tests visible. Publication tooling and a website are outside this roadmap.
+Unassigned topics from the original proposal include food preparation, stock management, evaluation, customers, UI, livestream behaviour, lessons, fixes and validation of profiles and helpers. Retain these topics until their phase numbers are confirmed.
+
+Runtime checks may accompany later phases when available. Publication tooling and a website remain outside this roadmap.
