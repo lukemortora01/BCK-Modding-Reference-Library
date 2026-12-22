@@ -3159,7 +3159,10 @@
         "Bananas4Burgies",
         "peel clipping",
         "bounded scatter",
-        "surface height"
+        "surface height",
+        "shrinking splatter",
+        "overlapping spills",
+        "dynamic surface support"
       ],
       "related": [
         "DESIGN-0003",

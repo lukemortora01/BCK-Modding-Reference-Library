@@ -4,14 +4,28 @@
 
 **Requirement.** Distribute debris without piling it into a corner. Let settled peels follow the surface as cleaning removes a spill.
 
-**Earlier approach and problem.** In Spills.cs 0.5.0 the floor path uses the floor bounds for height. Feedback and sample B1 show a peel visually intersecting a splatter. The still cannot establish the complete motion.
+## What worked
 
-**Alternative and outcome.** 0.5.1 Land varies yaw, radial order and radius within a bounded pattern. PeelSurface.Height and BananaPeel.LateUpdate update the resting height for eligible landed peels. Counter placement uses separate state. The peel is independent of the shrinking spill mesh. The height correction awaits retest.
+The project owner confirmed the 0.5.2 peel placement and cleaning fix on 22 December 2026. The peel follows the visible spill down, stays full size and remains on the floor after cleaning. This is a mod-specific observation for Bananas4Burgies. Native Splat provides cleaning and animation. Physical support and slip behaviour require separate decisions.
 
-**Why it matters.** Randomise appearance within clearance constraints. Keep support, hazard eligibility and pickup state separate. No native slip mechanic is established by this mod.
+In 0.5.0 the floor alone determined height. In 0.5.1 Land varied yaw and spacing within a bounded pattern. The support calculation tested only the centre against an ellipse and subtracted 0.002 from the top. It could miss a strip over an edge. Sample B1 and feedback document the symptom without isolating a single cause.
 
-**Acceptance check.** Drop one fruit and a bunch by a wall. Check separation and count. Clean one overlapping spill at a time, pick up mid-clean and place on a counter. Expect no floating, shrinking with the puddle or correction while held.
+## Reuse for objects resting on a shrinking surface
 
-**Evidence and limits.** Mod-specific decision. 21 Dec feedback accepted earlier drop behaviour and identified clipping. Compare Spills.cs 0.5.0 and 0.5.1. No confirmation of the later correction. See [source and feedback scope](../investigation/design-evidence.md). No controlled gameplay test in Phase 9.
+1. Keep the floor point and upright pose independent of the spill. Parenting would transfer scale and destruction. Keep the cleaning trigger accessible.
+2. Track active visual meshes in the same scene near the same floor height. Register once, remove on disable or destruction and restore on enable. Share read-only geometry between matching instances. Never change the source mesh.
+3. At landing and in LateUpdate, transform the current spill triangles into the upright object's floor-relative coordinates. Compare their horizontal bounds with the low contact areas of the object. Ignore collapsed or hidden surfaces.
+4. Start from bare floor on every pass. Take the highest overlapping triangle bound across all eligible spills. Add a small clearance only while supported. Recompute when cleaning changes the visible scale. Native removal can occur before the scale reaches zero.
+5. Only adjust a free-standing, landed kinematic object. Stop on pickup, attachment, counter placement or disposal. Re-establish the floor point on landing. Keep selection, collision and hazard state independent.
+
+## Limits and checks
+
+Spills.cs in 0.5.2 uses BananaImpact.Land, PeelSurface.Bind, Overlaps, Top and Height, and BananaPeel.Stand and LateUpdate. It tracks banana spills only. Three rectangles cover the lower 0.09 units of Fruit.bin mesh 11. Clearance is 0.002 world units. Refit these values for each model and account for any pivot offset. The calculation assumes yaw-only uniform spill scale and a unit-scale upright object. Bounds can lift slightly early at irregular edges. Unreadable meshes use a broader approximation.
+
+Offline checks for BCK-80c15acf covered 1,473 low vertices, 72 angles at 11 scales, edge contact, separation and overlapping heights in both orders. The owner confirmed the overall result. Individual runtime cases were not reported separately.
+
+**Repeat in game.** Drop one fruit and a bunch near a wall. Pause halfway through cleaning. Remove the higher of two overlapping marks and check the remaining support, then clear both. Pick up mid-clean, place on a counter, drop back and bin. Verify paper access, outline, unchanged scale, no residual lift and no stale support after restart or theme change. Profile crowded scenes before broader reuse.
+
+[Project evidence](../investigation/design-evidence.md) · [Cleaning](../docs/PHYS-0003.md) · [Animation](../docs/ANIM-0012.md)
 
 **Related** · [DESIGN-0003](DESIGN-0003.md) · [DESIGN-0004](DESIGN-0004.md) · [DESIGN-0005](DESIGN-0005.md) · [PHYS-0003](../docs/PHYS-0003.md) · [ANIM-0012](../docs/ANIM-0012.md) · [PROFILE-0007](../profiles/PROFILE-0007.md)

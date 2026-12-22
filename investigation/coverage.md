@@ -38,7 +38,7 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | ARCH lifetime | Complete | [Replacement boundaries](../docs/ARCH-0009.md) and [tween ownership](../docs/ARCH-0010.md) for inspected paths | 8 |
 | FIX | Partial | [Eight records](issues.md). H1 correlated to module IDs. Suspected causes and mitigations await controlled trials | 8 |
 | Development standards | Complete | [Proposed review and acceptance matrix](../docs/reliability.md), [compatibility review](../compatibility/patches.md) and [issue template](../templates/issue.md) | 8 |
-| LESSON | Partial | [15 lessons](../design/Lessons-Learned.md) cover 11 project mods and a native onion comparison. [Missing history and runtime checks](design-evidence.md) | 9, 12 |
+| LESSON | Partial | [15 lessons](../design/Lessons-Learned.md) cover 11 project mods and a native onion comparison. [Peel support](../design/LESSON-0006.md) confirmed for 0.5.2. [Missing history and runtime checks](design-evidence.md) | 9, 12 |
 | PROFILE | Complete | [22 profiles](../profiles/README.md), [common checks](../profiles/common.md) and [inheritance](../index/profiles.json) cover all requested roles. Runtime acceptance pending | 3, 5–10 |
 | Vocabulary and workflow | Complete | [Glossary](../index/glossary.md), [quick choices](../index/quick.md), [instructions](../AGENTS.md) and [seven worked requests](../examples/requests.md) | 10 |
 | HELPER | Partial | [Eight source templates](../helpers/README.md) documented. Build and lifecycle tests pending | 4, 8, 10 |

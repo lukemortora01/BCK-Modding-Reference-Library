@@ -62,7 +62,7 @@
 ## Phase 9 decisions and evidence
 
 - Apply the [six approved project defaults](../design/Design-Decisions.md) within scope. Document any exception.
-- Use the [project capture list](design-evidence.md) for missing iterations and outcomes. Prioritise jar and hook boundaries, peel support during absorption, bunch return sound, bat clearance, crowded icons and menu rollback.
+- Use the [project capture list](design-evidence.md) for missing iterations and outcomes. Prioritise jar and hook boundaries, peel support across overlapping spills and theme replacement, bunch return sound, bat clearance, crowded icons and menu rollback.
 - Run [profile checks](../profiles/README.md) with a native comparator. Capture build, mods, device, camera, mode, theme, frame rate, action, expected and actual result, repetitions and exceptions. Mark missing tests explicitly.
 
 ## Phase 10 review

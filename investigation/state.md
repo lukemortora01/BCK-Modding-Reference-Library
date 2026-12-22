@@ -14,6 +14,10 @@ Read this first at each phase boundary. Use main for current work or pin a relea
 | Snapshot | BCK-80c15acf · [full hashes](../compatibility/ARCH-0001.md) · game ZIP, Assembly-CSharp.dll and DOTween.dll matched |
 | Evidence | Static CLI metadata, IL, selected asset records and mod-source checks plus separately scoped project-owned Order Queue binary observations. No gameplay verification |
 
+## Post-release evidence
+
+2026-12-22 · [LESSON-0006](../design/LESSON-0006.md) records owner confirmation for Bananas4Burgies 0.5.2. Check overlap and lifecycle cases separately. The release and native evidence scope are unchanged.
+
 ## Completed scope
 
 [Master index](../index/README.md) covers ARCH-0001–0008, OBJ-0001–0006, PHYS-0001–0004, DESIGN-0001 and preliminary PROFILE-0001–0007. Phase 4 adds ANIM-0001–0012, SFX-0001–0009 and HELPER-0001–0002. [Symbol index](../index/symbols.json) at c1d47444c7306438c59707da30e749e6df2d2092 contains 1,706 members on 210 types. Earlier symbols retain their original reference IDs. See the [finder](../docs/catalogue.md) and [audio index](../index/audio.json).

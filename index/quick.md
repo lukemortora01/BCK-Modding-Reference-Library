@@ -12,6 +12,7 @@
 | Add settings | [Configuration](../profiles/PROFILE-0015.md) · [panel](../profiles/PROFILE-0013.md) | Hosting a panel adds focus, pause and close responsibilities. |
 | Prevent stale work | [Rebinding](../helpers/HELPER-0003.md) · [owned delay](../helpers/HELPER-0004.md) | Rebuild once per replacement and cancel effects against the previous owner. |
 | Lifecycle requirements | [Lifetime boundaries](../docs/ARCH-0009.md) · [reliability checklist](../docs/reliability.md) | Kitchen replacement can happen within one scene. Recheck delayed callbacks as well as scene handlers. |
+| Rest on a shrinking splatter | [Spill support](../design/LESSON-0006.md) | Follow the visible mesh and release support on pickup or removal. |
 | Previously rejected design approach | [Pickle jar detour](../design/LESSON-0001.md) · [lesson register](../design/Lessons-Learned.md) | Rejection applies to that interaction. Look up the originating mod before generalising. |
 
 [Glossary](glossary.md) · [Motion and sound catalogue](../docs/catalogue.md) · [Profiles](../profiles/README.md) · [All IDs](README.md)

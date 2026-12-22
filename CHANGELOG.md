@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+Documented [support during spill cleanup](design/LESSON-0006.md) from Bananas4Burgies 0.5.2, including owner confirmation, reuse limits and regression checks.
+
 ## 1.0.0 — 2026-12-22
 
 First public documentation release. Includes 130 references, 22 implementation profiles, 1,706 indexed managed members, 15 lessons and eight optional C# templates. Applies the [six owner-approved project conventions](design/Design-Decisions.md) and [CC BY 4.0 documentation and MIT code licences](LICENSE.md). The [source eligibility policy](docs/source-eligibility.md) remains in force.

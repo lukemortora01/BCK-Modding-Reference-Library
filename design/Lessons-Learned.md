@@ -9,7 +9,7 @@ Open a record for the requirement, earlier approach, alternative, reason, accept
 | [LESSON-0003](LESSON-0003.md) | Customer Catalogue | Give the book one valid dock | Rejected unrelated attachment |
 | [LESSON-0004](LESSON-0004.md) | Customer Catalogue | Make the spine and reader agree with the book | Rejected angular spine, preview only |
 | [LESSON-0005](LESSON-0005.md) | Bananas4Burgies | Separate picking a fruit from moving the bunch | Rejected targeting interference, sound check open |
-| [LESSON-0006](LESSON-0006.md) | Bananas4Burgies | Keep peels supported while spills shrink | Reported clipping, retest pending |
+| [LESSON-0006](LESSON-0006.md) | Bananas4Burgies | Keep peels supported while spills shrink | 0.5.2 confirmed by owner, edge cases open |
 | [LESSON-0007](LESSON-0007.md) | Wiffle Bat | Accept aim above the head without losing contact | Rejected positional bob, impact untested |
 | [LESSON-0008](LESSON-0008.md) | Shared Mod Menu | Keep configuration changes easy to reverse | Navigation feedback, final integration open |
 | [LESSON-0009](LESSON-0009.md) | Bigger Burgies | Keep preparation and quantity legible together | Rejected competing marks |

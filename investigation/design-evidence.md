@@ -2,6 +2,10 @@
 
 Use the [register](../design/Lessons-Learned.md) for record numbers and each linked lesson for filenames, method names and dates. The evidence consists of selected project feedback and decisions from 17–21 December 2026, selected images, version comparisons and prior static investigations. Conversation access was partial. Reported outcomes are attributed to their iteration. No complete transcript, runtime trace of these interactions, author intent or source-to-DLL equivalence is assumed.
 
+## Follow-up on 22 December 2026
+
+Project-owned Bananas4Burgies 0.5.2, Spills.cs and Peel-Support.md. The owner confirmed the [peel support fix](../design/LESSON-0006.md) during play. The specific overlap and lifecycle cases remain separate checks.
+
 ## Visual observations
 
 | Key | Sample | Visible evidence | Limit |
@@ -22,7 +26,7 @@ For each thread, seek only the missing decision or the outcome on an identified 
 | Fridge Expansion 01, 14 | Test full door, adjacent slots and closed door throws. Confirm final packaging and grab clearance together. |
 | More Stock 02 | Recover which poses were accepted per ingredient and check continuity at every count. |
 | Customer Catalogue 03–04 | Verify final hooks and spine in each kitchen, including nearby decoration and minimise during reading. |
-| Bananas4Burgies 05–06 | Compare return cue with sack, capture post-correction spill shrink and counter behaviour. |
+| Bananas4Burgies 05–06 | Compare return cue with sack, capture overlapping spill removal and counter transitions in 0.5.2. |
 | Wiffle Bat 07 | Locate any earlier positional variant and verify impact and clearance at different heights. |
 | Shared Mod Menu 08 | Verify the final plugin combination, keyboard navigation and persisted cancel/reset outcomes. |
 | Bigger Burgies 09 | Recover the first rejected badge build and compare the full icon set under load. |
@@ -40,6 +44,7 @@ SHA-256 identifies the inspected package, not the installed plugin. For game and
 | --- | --- |
 | Bananas4Burgies-0.1.0.zip | 6a405782d237bfa7a7d9d2da9dae8f5d15036891d35b4c6b43ca0731a727e3dd |
 | Bananas4Burgies-0.5.0.zip | df2d4b1f85a8139264b6dbbe5e832628198e6199fbce44056da40b44ae75e1d0 |
+| Bananas4Burgies-0.5.2.zip | 9f622d7b4eb9867f3bd43b21c2d62c8ec97dd48d9f3ae0a7e70737c42774201a |
 | Bananas4Burgies-0.5.1.zip | b9af5900db7f72d7054965d70483b9c6846e59aea2bdd8fbfc7315db6f24395f |
 | BellTweaks-0.1.3.zip | 6887537de837edfd1172594adfbdffbefd9dd3a477d34516cc517444e3032c28 |
 | BiggerBurgies-0.4.5.zip | b4ca1ad4cb2828385dc2b72dd9aa9a12d831212153b52f9cc1627553f16fa673 |
