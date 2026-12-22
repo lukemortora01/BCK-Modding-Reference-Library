@@ -21,3 +21,5 @@ Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md). App
 ## Design acceptance
 
 - [ ] Compare recognition and state at shelf, in hand and on the dish wherever visible. Check each transition has legible feedback.
+
+For visible model work inherit [PROFILE-0023](PROFILE-0023.md). Compare [food layers](../modelling/MODEL-0006.md) from stock to preparation, cooking, stacking and disposal.

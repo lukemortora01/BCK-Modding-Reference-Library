@@ -17,3 +17,5 @@ Start with the closest native action. Record what the player can see, which acti
 - **General recommendation** offers a testable default. **Approved project convention** needs explicit scope and owner approval in the [decision record](Design-Decisions.md). Six defaults are approved for the originating project. They remain community recommendations.
 
 Apply the checks in each matching [profile](../profiles/README.md). Log pass, fail, untested or inapplicable with evidence and a reason for exceptions. Keep the review even where another design works better. Consult the [lessons](Lessons-Learned.md) before repeating an earlier experiment. [Evidence boundaries](../investigation/design-evidence.md) apply throughout.
+
+For a silhouette or material change compare [native geometry](../modelling/README.md) using the [matched-view review](../modelling/workflow.md). This extends the review procedure. Apply [defaults 7 and 8](Design-Decisions.md) within scope. Visual changes must preserve selection, readable state, feedback and physical support.

@@ -1,5 +1,11 @@
 # Library validation
 
+## Phase 13 model checks
+
+Run `python3 tools/validate.py`. The [current inventory](../index/counts.json) includes six modelling entries and two model reviews. The validator joins 420 unique mesh keys to 42 ten-slot customer records, checks 23 other bindings, validates profile inheritance and adds eight ordinary-language retrieval cases. See [measurement method](../modelling/README.md). These joins are metadata checks only.
+
+Separately, the private static pass checked each row against the supplied Unity vertex count and summed submesh index counts, triangle indices against vertex bounds, normal and UV lengths, and selected filter pointers. The archive matched [ARCH-0001](../compatibility/ARCH-0001.md). The comparison sheets used actual native triangles. They omit runtime effects and do not establish gameplay equivalence. No extracted assets, renders, game dependencies or private candidate models are required by the validator.
+
 ## Phase 12 source integrity
 
 Run `python3 tools/validate.py` from a clean checkout with Python 3.9 or later. The script reads the [exclusion register](source-exclusions.md) as identification data and checks its reviewed SHA-256 after newline normalisation. For an authorised register update review the change and its digest together. This drift check does not protect against someone changing both files.

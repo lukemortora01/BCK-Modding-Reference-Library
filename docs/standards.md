@@ -6,6 +6,7 @@ Use CATEGORY-NNNN, starting at 0001 within each category. Check the latest index
 
 | Prefix | Subject | Prefix | Subject |
 | --- | --- | --- | --- |
+| MODEL | Native modelling studies in modelling/ | | |
 | ARCH | Architecture | OBJ | Object behaviour |
 | ANIM | Animation | SFX | Sound effects |
 | ING | Ingredients | STOCK | Stock management |

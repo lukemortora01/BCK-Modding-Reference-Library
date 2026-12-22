@@ -21,3 +21,5 @@ Proposed checklist for BCK-80c15acf. Inherit the [common checks](common.md). App
 ## Design acceptance
 
 - [ ] Check the same appearance at the window and in the avatar. Inspect clipping and outfit visibility in two themes.
+
+For visible model work inherit [PROFILE-0024](PROFILE-0024.md). Match the [native slots](../modelling/MODEL-0002.md) before testing expression and outfit changes.

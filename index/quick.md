@@ -2,6 +2,12 @@
 
 | Request | Start here | Important distinction |
 | --- | --- | --- |
+| Make this look more vanilla | [PROFILE-0023](../profiles/PROFILE-0023.md) · [measurement lookup](../modelling/README.md) | Compare matched views before changing geometry. |
+| Create a new customer | [PROFILE-0021](../profiles/PROFILE-0021.md) · [face slots](../modelling/MODEL-0002.md) | Inherit customer fit. Preserve eligibility. |
+| Make the horns rounder | [Horn and tusk](../modelling/MODEL-0001.md) | Shorten the terminal projection. Branches use a different mesh. |
+| Add a mane or fangs | [Feature catalogue](../modelling/MODEL-0003.md) | Chest tuft and crest are proxies. |
+| Add a hoodie | [Garments](../modelling/MODEL-0004.md) | Head and torso move separately. |
+| Match a prop or ingredient | [Support and sections](../modelling/MODEL-0006.md) · [surface](../modelling/MODEL-0005.md) | Check state swaps, pivot and texture slot. |
 | Make it bounce | [Settled tablet or sack](../docs/ANIM-0002.md) · [burger layers](../docs/ANIM-0005.md) · [grill](../docs/ANIM-0004.md) | Item, stack and converted slot are different targets. [Fence rejection](../docs/ANIM-0010.md) moves position. |
 | Grow on pickup | [Stock restoration](../docs/ANIM-0003.md) · [spawner](../docs/ANIM-0007.md) | Spawner growth is verified. Stock pickup growth needs an explicit mod choice. |
 | Bun pickup sound | [Sound pairs](../docs/SFX-0002.md) | Bun and onion use GetFromStorage. Tablet uses SwitchOff. Check existing playback first. |

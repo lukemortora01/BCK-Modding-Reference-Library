@@ -29,3 +29,11 @@ Use [visit interaction](../profiles/PROFILE-0011.md) with [bell reactions](../do
 ## Add a settings page for the bell
 
 [Configuration](../profiles/PROFILE-0015.md) inherits controls. Reuse the existing [host draft model](../docs/UI-0007.md) where installed. Add [menu ownership](../profiles/PROFILE-0013.md) only for a standalone panel. Bind existing keys, group controls, derive child visibility from pending values and preserve disabled explanations. Keep known defaults. Verify toggle sound, controller navigation, reset then cancel, save then reopen and one response after rebuild.
+
+## Short modelling requests
+
+- “Make the horns rounder.” [PROFILE-0024](../profiles/PROFILE-0024.md) inherits [PROFILE-0023](../profiles/PROFILE-0023.md). Compare r466 and r440 in [MODEL-0001](../modelling/MODEL-0001.md). Keep the root and existing bend. Render a shorter terminal point against the baseline. Check hat clearance before touching other features.
+- “Add a hoodie.” Compare [r474 and r905](../modelling/MODEL-0004.md). Use the accepted hood position if known. Otherwise offer a lowered hood for ear clearance or a fitted raised hood with a separate head parent. Check the collar during a turn.
+- “Create a new customer.” Start with [PROFILE-0021](../profiles/PROFILE-0021.md), then fit [head and eyes](../modelling/MODEL-0002.md). Use all six expression slots. Test registration separately from appearance.
+
+[Seven prompt starters](../modelling/workflow.md) cover food, props, refinement and review too.

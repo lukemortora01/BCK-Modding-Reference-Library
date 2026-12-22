@@ -1,12 +1,12 @@
 # BCK-Modding-Reference-Library
 
-**v1.0.0 · 22 December 2026** · [Release notes](CHANGELOG.md) · [CC BY 4.0 documentation and MIT code](LICENSE.md)
+**v1.1.0 · 22 December 2026** · [Release notes](CHANGELOG.md) · [CC BY 4.0 documentation and MIT code](LICENSE.md)
 
 An **unofficial community modding reference** for Burgie's Cozy Kitchen. Independent of the game's developer and publisher. Native findings cover one [identified snapshot](compatibility/README.md). Examples and recommendations are labelled separately.
 
 [Source policy](docs/source-eligibility.md) · [Contribution guide](CONTRIBUTING.md) · [Coverage](investigation/coverage.md) · [Retrieval exercises](investigation/retrieval.md) · [Validation report](investigation/validation.md) · [Reuse guidance](docs/licensing.md)
 
-[Beginner quick start](docs/quick-start.md) · [ChatGPT project setup](project-integration/README.md) · [Other tools](project-integration/environments.md)
+[Native modelling catalogue](modelling/README.md) · [Model workflow and prompts](modelling/workflow.md) · [Beginner quick start](docs/quick-start.md) · [ChatGPT project setup](project-integration/README.md) · [Other tools](project-integration/environments.md)
 
 ## Build a feature
 

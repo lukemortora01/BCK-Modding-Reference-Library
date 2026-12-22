@@ -134,6 +134,14 @@
 | HELPER-0006 | [Route one accepted interaction to a dock or feedback](../helpers/HELPER-0006.md) | exclusive dock, snap back, interaction gate, native placement bounce, storage cue | proposed |
 | HELPER-0007 | [Map food variants to a bounded order count](../helpers/HELPER-0007.md) | ingredient integration, variant mapping, quantity cap, serving count | proposed |
 | HELPER-0008 | [Select a finite stock slot without spending twice](../helpers/HELPER-0008.md) | stock management, reverse refill, depletion, empty shelf | proposed |
+| MODEL-0001 | [Topology, curvature and shading boundaries](../modelling/MODEL-0001.md) | make the horns rounder, rounded horns, curved tips, tusks, bevels, radial segments, triangle density, smooth normals | native, inferred, proposed |
+| MODEL-0002 | [Customer proportions, faces and expression slots](../modelling/MODEL-0002.md) | create a new customer, dog head, eye placement, wolf muzzle, nose, nostrils, facial markings, expression meshes | native, inferred, proposed |
+| MODEL-0003 | [Ears, antlers, hair and decorative anatomy](../modelling/MODEL-0003.md) | create a mane, add a mane, hair tuft, rounded ears, reindeer antlers, fangs, belly markings, asymmetry | native, inferred, proposed |
+| MODEL-0004 | [Clothing, attachments and wearable layers](../modelling/MODEL-0004.md) | add a hoodie, hoodie, hood, shirt, wearable, accessory, backpack, clothing | native, inferred, proposed |
+| MODEL-0005 | [Atlas colours, surface response and light](../modelling/MODEL-0005.md) | match the palette, shader, colours, color, roughness, smoothness, specular, texture atlas, vertex colours, transparency | native, inferred, proposed |
+| MODEL-0006 | [Food, packaging, tools and kitchen furniture](../modelling/MODEL-0006.md) | new kitchen prop, new food model, patty bevel, bun geometry, stock packaging, kitchen furniture, bottle, utensil | native, inferred, proposed |
+| PROFILE-0023 | [Model creation and comparison](../profiles/PROFILE-0023.md) | make this look more vanilla, native style, visual consistency review, refine an existing model, mesh reuse, 3D modelling | proposed, convention |
+| PROFILE-0024 | [Customer feature and outfit fit](../profiles/PROFILE-0024.md) | modify a customer feature, add clothing, fit a customer accessory, character modelling, new character | proposed, convention |
 
 ## Lookup contract
 
