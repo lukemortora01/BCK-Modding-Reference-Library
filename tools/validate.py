@@ -28,7 +28,8 @@ def resolve(origin, target):
         return "<outside repository>"
 
 
-required = """docs/source-eligibility.md investigation/source-exclusions.md index/counts.json
+required = """LICENSE.md LICENSES/MIT.txt LICENSES/CC-BY-4.0.txt design/Design-Decisions.md
+docs/source-eligibility.md investigation/source-exclusions.md index/counts.json
 README.md AGENTS.md CONTRIBUTING.md CHANGELOG.md docs/standards.md
 docs/quick-start.md docs/licensing.md design/Design-Principles.md design/Lessons-Learned.md
 index/glossary.md index/quick.md profiles/common.md compatibility/README.md

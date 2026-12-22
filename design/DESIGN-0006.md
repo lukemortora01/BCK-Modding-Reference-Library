@@ -1,6 +1,6 @@
 # DESIGN-0006 — Keep controls and displays consistent with effective state
 
-**Proposed principle.** A player should be able to predict what an action changes and recognise the result, including after cancellation or a mode change.
+**Project convention** · [Approved scope 5 and 6](Design-Decisions.md). Community recommendation. A player should be able to predict what an action changes and recognise the result, including after cancellation or a mode change.
 
 ## Native evidence and limits
 

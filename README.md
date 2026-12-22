@@ -1,8 +1,10 @@
 # BCK-Modding-Reference-Library
 
+**v1.0.0 · 22 December 2026** · [Release notes](CHANGELOG.md) · [CC BY 4.0 documentation and MIT code](LICENSE.md)
+
 An **unofficial community modding reference** for Burgie's Cozy Kitchen. Independent of the game's developer and publisher. Native findings cover one [identified snapshot](compatibility/README.md). Examples and recommendations are labelled separately.
 
-[Source policy](docs/source-eligibility.md) · [Contribution guide](CONTRIBUTING.md) · [Coverage](investigation/coverage.md) · [Retrieval exercises](investigation/retrieval.md) · [Validation report](investigation/validation.md) · [Proposed licensing](docs/licensing.md)
+[Source policy](docs/source-eligibility.md) · [Contribution guide](CONTRIBUTING.md) · [Coverage](investigation/coverage.md) · [Retrieval exercises](investigation/retrieval.md) · [Validation report](investigation/validation.md) · [Reuse guidance](docs/licensing.md)
 
 [Beginner quick start](docs/quick-start.md) · [ChatGPT project setup](project-integration/README.md) · [Other tools](project-integration/environments.md)
 
@@ -44,7 +46,7 @@ Start with the [development and acceptance checklist](docs/reliability.md). Find
 
 ## Design and lessons learned
 
-Start a [design review](design/Design-Principles.md), look up [lessons by mod](design/Lessons-Learned.md) or compare [proposed conventions](design/Design-Decisions.md). The profiles include checks for how an interaction feels as well as what it does.
+Start a [design review](design/Design-Principles.md), look up [lessons by mod](design/Lessons-Learned.md) or compare [approved project defaults](design/Design-Decisions.md). The profiles include checks for how an interaction feels as well as what it does.
 
 ## Library map
 
@@ -54,4 +56,4 @@ Start a [design review](design/Design-Principles.md), look up [lessons by mod](d
 | Interpret a finding | [Standards](docs/standards.md) · [Design](design/README.md) · [Project integration](project-integration/README.md) |
 | Plan a mod | [Profiles](profiles/README.md) · [Examples](examples/README.md) · [Helpers](helpers/README.md) |
 | Add a finding | [Contributing](CONTRIBUTING.md) · [Template](templates/reference.md) · [Agent instructions](AGENTS.md) |
-| Review changes | [Changelog](CHANGELOG.md) · [Licensing proposal](docs/licensing.md) |
+| Review changes | [Changelog](CHANGELOG.md) · [Licensing](docs/licensing.md) |

@@ -4,12 +4,12 @@ This unofficial library describes a specific snapshot of Burgie's Cozy Kitchen. 
 
 ## 1. Open the right revision
 
-Open [the repository](https://github.com/lukemortora01/BCK-Modding-Reference-Library). In the branch selector choose `investigation/phase-1-foundation` while [PR #2](https://github.com/lukemortora01/BCK-Modding-Reference-Library/pull/2) is under review. After merge use main once [state](../investigation/state.md) shows P12-01 or later. Compare your [game fingerprint](../compatibility/ARCH-0001.md). If it differs, flag the affected feature for rechecking.
+Open [the repository](https://github.com/lukemortora01/BCK-Modding-Reference-Library). Use `main` for current work or `v1.0.0` to reproduce the initial release. Check [state](../investigation/state.md) before using the library. Compare your [game fingerprint](../compatibility/ARCH-0001.md). If it differs, flag the affected feature for rechecking.
 
 ## 2. Connect ChatGPT
 
 1. In ChatGPT open Settings, then Plugins. Select GitHub or the plugin containing it, connect your account and follow the GitHub authorisation prompts. If a repository selector appears, include BCK-Modding-Reference-Library. Reading the library needs no push access.
-2. In a chat ask “Read investigation/state.md on the investigation branch and report the checkpoint and game snapshot.” Expect P12-01 or a newer recorded checkpoint and check the branch. A reply based only on memory does not verify access.
+2. In a chat ask “Read investigation/state.md on main and report the checkpoint and game snapshot.” Expect v1.0.0 or a newer recorded checkpoint and check the branch. A reply based only on memory does not verify access.
 3. If the repository is missing, check the account, repository permissions and workspace restrictions. If the connector cannot select the branch, provide the relevant files from a checkout at a known commit. A link alone may not grant access.
 
 See [GitHub connection help](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) for account-specific availability.

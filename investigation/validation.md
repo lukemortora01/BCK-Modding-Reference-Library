@@ -33,7 +33,7 @@ Use a clean checkout of the checkpoint. Run `python3 tools/validate.py` or `py -
 - Clarified the Phase 1 inventory and later evidence, added [compatibility guidance](../compatibility/README.md) and distinguished the bun audio pool from the unverified stock growth effect.
 - [Patch selection](../docs/ARCH-0008.md) previously directed readers to filter by its own ID. All eight candidates resolve under their originating IDs. Reused declarations keep those mappings. Global namespaces and field dispatch can be empty. A broad alias does not prove method behaviour.
 - Shared profiles inherit obligations, while related links only identify relevant evidence. A cookable food can skip cutting. A docked item should not receive a duplicate landing effect.
-- [Six proposed conventions](../design/Design-Decisions.md) still need scoped approval. The [ChatGPT model preference](../project-integration/chatgpt.md) applies only to that project.
+- The [six project conventions](../design/Design-Decisions.md) received scoped approval for v1.0.0. The [ChatGPT model preference](../project-integration/chatgpt.md) applies only to that project.
 
 ## Limits
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0 — 2026-12-22
+
+First public documentation release. Includes 130 references, 22 implementation profiles, 1,706 indexed managed members, 15 lessons and eight optional C# templates. Applies the [six owner-approved project conventions](design/Design-Decisions.md) and [CC BY 4.0 documentation and MIT code licences](LICENSE.md). The [source eligibility policy](docs/source-eligibility.md) remains in force.
+
+Use [main setup instructions](docs/quick-start.md) for new work. The [validation report](investigation/validation.md) covers documentation integrity and retrieval. Gameplay, C# compilation and other game versions remain unverified. Earlier entries describe the status at each checkpoint.
+
 ## 0.12.0 — 2026-12-21
 
 Phase 12 draft. [Source review](investigation/source-integrity.md) removed an ineligible comparison report, loader comparisons and dependent guidance. Rebuilt [LESSON-0015](design/LESSON-0015.md) from native onion states and approved project evidence. Preserved Fridge Expansion and other project findings. Added [permanent eligibility rules](docs/source-eligibility.md), an identification register and [validation checks](investigation/validation.md). No IDs retired, 130 references and 1,706 native members retained. No mod changes.

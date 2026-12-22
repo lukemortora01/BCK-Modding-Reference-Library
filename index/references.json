@@ -2891,8 +2891,10 @@
       "evidence": [
         "native",
         "inferred",
-        "proposed"
-      ]
+        "proposed",
+        "convention"
+      ],
+      "approvalRecord": "../design/Design-Decisions.md"
     },
     {
       "id": "DESIGN-0004",
@@ -2923,8 +2925,10 @@
       "evidence": [
         "native",
         "inferred",
-        "proposed"
-      ]
+        "proposed",
+        "convention"
+      ],
+      "approvalRecord": "../design/Design-Decisions.md"
     },
     {
       "id": "DESIGN-0005",
@@ -2957,8 +2961,10 @@
       "evidence": [
         "native",
         "inferred",
-        "proposed"
-      ]
+        "proposed",
+        "convention"
+      ],
+      "approvalRecord": "../design/Design-Decisions.md"
     },
     {
       "id": "DESIGN-0006",
@@ -2992,8 +2998,10 @@
       "evidence": [
         "native",
         "inferred",
-        "proposed"
-      ]
+        "proposed",
+        "convention"
+      ],
+      "approvalRecord": "../design/Design-Decisions.md"
     },
     {
       "id": "LESSON-0001",

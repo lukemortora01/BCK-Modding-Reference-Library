@@ -1,20 +1,19 @@
-# Licensing proposal for owner review
+# Reusing the library
 
-No licence is applied by this proposal. Public visibility alone is insufficient permission to reuse contributions.
+The owner approved the [split licensing terms](../LICENSE.md) on 22 December 2026 for v1.0.0. Apply the terms to eligible original material only. Source eligibility for research and permission to redistribute material are separate questions.
 
-Proposed split for original work only
+## Reusing a page or index
 
-- CC BY 4.0 for documentation, diagrams and curated index content. Keep an attribution record and mark changes.
-- MIT for original C# snippets, examples and helpers, including code blocks explicitly marked as covered.
+Retain the supplied credits and notices. One example for an adapted guide is
 
-Before adoption, agree scope, attribution, treatment of embedded code and contributor permissions. Confirm rights to existing contributions and add approved notices and licence texts in a separate reviewed change. Game content, trademarks and third-party materials remain outside the proposal.
+> Adapted from [BCK Modding Reference Library](https://github.com/lukemortora01/BCK-Modding-Reference-Library) v1.0.0, © 2026 BCK Modding Reference Library Contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes include shortened instructions and revised examples.
 
-## Decisions before adoption
+Describe your actual changes. See the [full CC BY 4.0 terms](../LICENSES/CC-BY-4.0.txt).
 
-| Original contribution | Proposed coverage | Owner decision |
-| --- | --- | --- |
-| Explanations, lessons, illustrations and original selection or arrangement of index entries | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Approve attribution name, source URL, licence link and change notices. Avoid claiming ownership of underlying facts. |
-| Original helper source, validation scripts and explicitly identified example code blocks | [MIT](https://opensource.org/license/mit) | Confirm copyright holders, years and preservation of copyright and permission notices. |
-| Mixed pages, historical submissions and third-party references | Review individually | Identify exceptions, permission gaps and how future contributions are accepted. |
+## Reusing a helper
 
-The links describe candidate terms only. No licence grant, relicensing of external material or contributor agreement is created here. Keep ownership records private where appropriate. Review any eventual licence files and scope notices separately before merging them.
+Include the [MIT notice and terms](../LICENSES/MIT.txt) with copies or substantial portions of the original example code. Check the dependencies' own terms separately. No game binaries, assets or third-party implementation rights are supplied.
+
+## Contributing
+
+Identify the origin and scope of your contribution and confirm that you can submit it under the applicable terms. Flag uncertain ownership for review before inclusion. Follow [contribution guidance](../CONTRIBUTING.md).

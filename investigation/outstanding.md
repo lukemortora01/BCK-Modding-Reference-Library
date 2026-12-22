@@ -20,7 +20,6 @@
 - Check local collider sizes against live transforms. Verify counts, callback ordering and cleanup under repeated pickup, restock and replacement.
 - Keep [profiles](../profiles/README.md) as proposed checklists and [design intent](../design/DESIGN-0001.md) inferred pending validation.
 
-Owner decisions pending are review of the draft before any merge and [licensing scope](../docs/licensing.md). No dependency change is proposed in Phase 1.
 
 ## Phase 4 checks still needed
 
@@ -62,21 +61,19 @@ Owner decisions pending are review of the draft before any merge and [licensing 
 
 ## Phase 9 decisions and evidence
 
-- Record approval, amendment or rejection separately for [each proposal](../design/Design-Decisions.md). No blanket approval inferred.
+- Apply the [six approved project defaults](../design/Design-Decisions.md) within scope. Document any exception.
 - Use the [project capture list](design-evidence.md) for missing iterations and outcomes. Prioritise jar and hook boundaries, peel support during absorption, bunch return sound, bat clearance, crowded icons and menu rollback.
 - Run [profile checks](../profiles/README.md) with a native comparator. Capture build, mods, device, camera, mode, theme, frame rate, action, expected and actual result, repetitions and exceptions. Mark missing tests explicitly.
 
 ## Phase 10 review
 
-- [Six project defaults](../design/Design-Decisions.md) remain open. No further global approval is required to use the profiles as guidance. Approve each default only for the intended scope.
 - Leave capacity, freshness onset, recipe yield, heat stages, substitutions and penalties with the ingredient. Resolve receiver exclusivity, throw catches, hazard severity, skin access, command privileges and edit persistence per feature only when no counterpart or settled decision applies.
 - Compile selected [templates](../helpers/README.md) against the mod's actual target and references. No C# compiler available for this checkpoint. Exercise ownership, collisions, repeated callbacks, partial failure and teardown in game. Confirm the [worked plans](../examples/requests.md) against the latest relevant source before implementation.
 
 ## Phase 11 handoff
 
-- Review [validation scope](validation.md) and draft PR #2. Owner approval is required for merging. Neither website publication nor a licence grant is included.
-- Decide the [split licence proposal](../docs/licensing.md) and [design defaults](../design/Design-Decisions.md) separately.
-- Follow [project setup](../docs/quick-start.md) in the intended host. Confirm actual model selection and a fresh read of P12-01 or later. Host integration, compilation, in-game tests and usage savings are unverified.
+- Keep [validation limits](validation.md) visible. Website publication remains outside this release.
+- Follow [project setup](../docs/quick-start.md) in the intended host. Confirm actual model selection and a fresh read of v1.0.0 or later. Host integration, compilation, in-game tests and usage savings are unverified.
 - Prioritise a known game release, a representative helper compile and [test record](../templates/testing.md) for pickup, docking and theme replacement before promoting any runtime claims.
 
 ## Phase 12 limits

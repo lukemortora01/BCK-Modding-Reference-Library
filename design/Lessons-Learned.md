@@ -20,4 +20,4 @@ Open a record for the requirement, earlier approach, alternative, reason, accept
 | [LESSON-0014](LESSON-0014.md) | Fridge Expansion | Preserve identity across packaging and serving | Packaging revision, rendering untested |
 | [LESSON-0015](LESSON-0015.md) | Native onion handling | Follow the object through the next action | Static admission and evaluation evidence, proposed state tests |
 
-[Evidence by version](../investigation/design-evidence.md) · [Proposed defaults](Design-Decisions.md) · [Design guide](Design-Principles.md)
+[Evidence by version](../investigation/design-evidence.md) · [Approved project defaults](Design-Decisions.md) · [Design guide](Design-Principles.md)

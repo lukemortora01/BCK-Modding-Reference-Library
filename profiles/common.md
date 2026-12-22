@@ -1,6 +1,6 @@
 # Common implementation checks
 
-Every profile inherits this review. A mandatory row must be implemented or explicitly shown inapplicable for that role. A recommendation is a starting point. It does not grant approval to change a mod. Assign each responsibility to native code, existing mod code or one new owner.
+Every profile inherits this review. Apply the [approved defaults](../design/Design-Decisions.md) by role for the originating project. A mandatory row must be implemented or explicitly shown inapplicable for that role. A recommendation is a starting point. It does not grant approval to change a mod. Assign each responsibility to native code, existing mod code or one new owner.
 
 | Applies when | Required check | Failure to test |
 | --- | --- | --- |

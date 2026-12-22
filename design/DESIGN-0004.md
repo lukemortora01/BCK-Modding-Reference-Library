@@ -1,6 +1,6 @@
 # DESIGN-0004 — Use silhouette, support and variation to communicate state
 
-**Proposed principle.** Use shape and arrangement to explain what an object is, what supports it and how much remains. Choose stable poses or bounded variation according to the job.
+**Project convention** · [Approved scope 4](Design-Decisions.md). Community recommendation. Use shape and arrangement to explain what an object is, what supports it and how much remains. Choose stable poses or bounded variation according to the job.
 
 ## Native evidence and limits
 

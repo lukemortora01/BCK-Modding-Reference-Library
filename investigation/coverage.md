@@ -34,7 +34,7 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | Visual presentation | Partial | [Sampled assets](../index/visuals.json) and [geometry, materials and lighting](../design/DESIGN-0002.md). Effective rendering and wider themes untested | 7 |
 | Customer mod compatibility | Partial | [Six source comparisons](../docs/LIVE-0004.md) and [Order Queue binary](queue-binary.md). No combined tests | 6 |
 | MECH | Planned | Systems outside the representative routes | TBD |
-| DESIGN | Complete | [Six static references and four review guides](../design/Design-Principles.md). Intent inferred. [Six defaults pending approval](../design/Design-Decisions.md) | 3, 7, 9 |
+| DESIGN | Complete | [Six static references and four review guides](../design/Design-Principles.md). Intent inferred. [Six approved project defaults](../design/Design-Decisions.md) | 3, 7, 9 |
 | ARCH lifetime | Complete | [Replacement boundaries](../docs/ARCH-0009.md) and [tween ownership](../docs/ARCH-0010.md) for inspected paths | 8 |
 | FIX | Partial | [Eight records](issues.md). H1 correlated to module IDs. Suspected causes and mitigations await controlled trials | 8 |
 | Development standards | Complete | [Proposed review and acceptance matrix](../docs/reliability.md), [compatibility review](../compatibility/patches.md) and [issue template](../templates/issue.md) | 8 |
@@ -43,7 +43,7 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | Vocabulary and workflow | Complete | [Glossary](../index/glossary.md), [quick choices](../index/quick.md), [instructions](../AGENTS.md) and [seven worked requests](../examples/requests.md) | 10 |
 | HELPER | Partial | [Eight source templates](../helpers/README.md) documented. Build and lifecycle tests pending | 4, 8, 10 |
 | Documentation validation | Complete | [Report](validation.md), [six retrieval routes](retrieval.md) and [repeatable checks](../tools/validate.py). Static scope only | 11 |
-| Integration and contributions | Complete | [Project guidance](../project-integration/README.md), [quick start](../docs/quick-start.md), [compatibility register](../compatibility/README.md) and [templates](../CONTRIBUTING.md). Setup and owner decisions pending | 11 |
+| Integration and contributions | Complete | [Project guidance](../project-integration/README.md), [quick start](../docs/quick-start.md), [compatibility register](../compatibility/README.md) and [templates](../CONTRIBUTING.md). Host setup remains user-specific | 11 |
 | Source integrity | Complete | [Current tree and dependency review](source-integrity.md), [eligibility rules](../docs/source-eligibility.md), [validation and limits](validation.md). Historical causal influence cannot be exhaustively established | 12 |
 
 Split rows as findings accumulate. Link each result by ID and keep unresolved checks in [outstanding work](outstanding.md).

@@ -1,6 +1,6 @@
 # DESIGN-0005 — Match motion and sound to the action
 
-**Proposed principle.** Separate the moment an action succeeds from the movement that shows its result. Give each cue a target, trigger and interruption rule.
+**Project convention** · [Approved scope 3](Design-Decisions.md). Community recommendation. Separate the moment an action succeeds from the movement that shows its result. Give each cue a target, trigger and interruption rule.
 
 ## Native evidence and limits
 

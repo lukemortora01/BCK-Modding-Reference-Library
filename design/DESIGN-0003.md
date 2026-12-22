@@ -1,6 +1,6 @@
 # DESIGN-0003 — Make actions forgiving and destinations specific
 
-**Proposed principle.** Make the intended target easy to acquire and give an invalid receiver no opportunity to attach. Tune selection, held contact and release independently.
+**Project convention** · [Approved scope 1 and 2](Design-Decisions.md). Community recommendation. Make the intended target easy to acquire and give an invalid receiver no opportunity to attach. Tune selection, held contact and release independently.
 
 ## Native evidence and limits
 

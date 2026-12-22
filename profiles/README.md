@@ -32,6 +32,6 @@ Start with the closest role below. Follow only explicit parents and [common chec
 - For a physical food unit add 0001 if carried, 0004 if thrown, 0005 and 0010 for a burger topping, 0016 if displayed and 0012 for viewer ordering. Add 0008 for cuts and 0009 for heat independently. Apply 0020 to the supplying shelf, not to each portion. Add 0007 only for actual ground effects.
 - A movable dispenser combines 0006 with 0001 and optionally 0003. Apply 0010 to the portion. An exclusive book combines 0017 and 0003. For a world-only panel omit hand and dock work.
 - Add 0013 to 0015 only when owning a menu. A skin uses 0021, adding 0022 for new commands or 0011 for reactions. Standalone chat extensions need no order changes.
-- Explicit instructions and scoped approvals take priority over suggestions. [Pending design proposals](../design/Design-Decisions.md) remain unapproved. Document a justified exception to a rejected approach. Confirm user-visible choices only when still open.
+- Explicit instructions and scoped approvals take priority over suggestions. Apply [approved project defaults](../design/Design-Decisions.md) within their scope. Document a justified exception to a rejected approach. Confirm user-visible choices only when still open.
 
 [Reference template](../templates/reference.md) · [Reliability](../docs/reliability.md) · [Design](../design/Design-Principles.md)

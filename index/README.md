@@ -108,10 +108,10 @@
 | HELPER-0005 | [Observe an exact Harmony overload and limit diagnostic noise](../helpers/HELPER-0005.md) | BepInEx logging, patch owner, LogDebug, UnpatchSelf, rate limit | proposed |
 | ARCH-0009 | [Object lifetime and replacement boundaries](../docs/ARCH-0009.md) | Unity destroyed object, game restart, main menu, scene unload, duplicate setup, cache, theme change, restart game, stale object, lifecycle requirements, object lifecycle | native, proposed |
 | ARCH-0010 | [Tween cancellation, completion and ownership](../docs/ARCH-0010.md) | DOTween Kill, SetLink, nested sequence, OnKill, OnComplete, recycling, stop animation, cancel tween | native, mod-source, proposed |
-| DESIGN-0003 | [Make actions forgiving and destinations specific](../design/DESIGN-0003.md) | aim tolerance, snap, receiver priority, collision grace, player convenience | native, inferred, proposed |
-| DESIGN-0004 | [Use silhouette, support and variation to communicate state](../design/DESIGN-0004.md) | natural stock, controlled randomness, rounded geometry, palette, packaging | native, inferred, proposed |
-| DESIGN-0005 | [Match motion and sound to the action](../design/DESIGN-0005.md) | scale bounce, positional punch, animation speed, sound timing, snappy return | native, inferred, proposed |
-| DESIGN-0006 | [Keep controls and displays consistent with effective state](../design/DESIGN-0006.md) | readable icons, customer feedback, conditional settings, order preview, UX | native, inferred, proposed |
+| DESIGN-0003 | [Make actions forgiving and destinations specific](../design/DESIGN-0003.md) | aim tolerance, snap, receiver priority, collision grace, player convenience | native, inferred, proposed, convention |
+| DESIGN-0004 | [Use silhouette, support and variation to communicate state](../design/DESIGN-0004.md) | natural stock, controlled randomness, rounded geometry, palette, packaging | native, inferred, proposed, convention |
+| DESIGN-0005 | [Match motion and sound to the action](../design/DESIGN-0005.md) | scale bounce, positional punch, animation speed, sound timing, snappy return | native, inferred, proposed, convention |
+| DESIGN-0006 | [Keep controls and displays consistent with effective state](../design/DESIGN-0006.md) | readable icons, customer feedback, conditional settings, order preview, UX | native, inferred, proposed, convention |
 | LESSON-0001 | [Take the pickle jar through the retaining bar](../design/LESSON-0001.md) | Fridge Expansion, rail, jar pickup, throw return, rejected approach, previously rejected design approach, pickle jar lift | mod-source, observed, proposed |
 | LESSON-0002 | [Keep stock poses independent of withdrawal order](../design/LESSON-0002.md) | More Stock, natural variation, shelf pile, pickup grow | mod-source, inferred, proposed |
 | LESSON-0003 | [Give the book one valid dock](../design/LESSON-0003.md) | Customer Catalogue, wildcard surface, hook area, book return | mod-source, observed, proposed |

@@ -12,7 +12,7 @@ Before research, apply [source eligibility](docs/source-eligibility.md) and the 
 
 Write original explanations and examples. Cite precise identifiers and measured values where relevant. Keep game assemblies, extracted assets (including audio, textures and models), complete decompiled classes, third-party source without permission and private transcripts out of Git history. Exclude credentials, personal data, raw logs and identifying paths. Inspect screenshots for rights and privacy before proposing publication. Prefer a written observation.
 
-Document provenance and permission for contributions. Never assume a mod archive grants redistribution rights. See the [licensing proposal](docs/licensing.md).
+Document provenance and permission for contributions. Never assume a mod archive grants redistribution rights. Confirm that your original contributions may be distributed under the [applicable licence](LICENSE.md), CC BY 4.0 for documentation and MIT for code. Flag any exceptions before submission.
 
 For reliability findings use the [issue template](templates/issue.md) and [acceptance matrix](docs/reliability.md). Publish only sanitised observations and technical locators. Keep attribution separate from installed plugin lists.
 
@@ -27,6 +27,6 @@ Include the game version or explicit unknown, affected IDs, evidence location, [
 1. Verify provenance and scoped approval before reviewing an implementation. Trace aliases, inherited checks and related recommendations. Match the build and reproduce the cited lookup independently. Separate the reported symptom from its attribution. Ask for stronger evidence or narrow the claim where necessary.
 2. Check affected profiles, alternative implementations, rejected approaches and users of the same hook. Keep approvals within their stated scope.
 3. Run the repository checks and inspect rendered Markdown, file provenance and the complete diff. Treat examples as untested until supported. Use the [pull request checklist](.github/pull_request_template.md).
-4. Request revisions for ambiguous claims or missing rights. Leave the draft open for owner review. Issue templates are also usable as ordinary Markdown before they reach the default branch.
+4. Request revisions for ambiguous claims or missing rights. Leave the draft open for owner review. Issue templates are also usable as ordinary Markdown.
 
 Run `python3 tools/validate.py` from the repository root with Python 3.9 or later. The [validator](tools/validate.py) uses the standard library and reads repository files only. Inspect any failure before submitting.
