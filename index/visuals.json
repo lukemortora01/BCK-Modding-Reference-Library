@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 1,
+  "build": "BCK-80c15acf",
+  "scene": "level1",
+  "assets": "resources.assets",
+  "references": [
+    "UI-0008",
+    "DESIGN-0002"
+  ],
+  "objects": [
+    {
+      "name": "ShoppingTablet",
+      "object": 1435,
+      "transform": 3909,
+      "filter": 5076,
+      "renderer": 4126,
+      "position": [
+        0.009999999776482582,
+        0,
+        0.009999999776482582
+      ],
+      "rotationXYZW": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "mesh": 537,
+      "material": 56
+    },
+    {
+      "name": "Lettuce1",
+      "object": 1394,
+      "transform": 3474,
+      "filter": 5587,
+      "renderer": 4239,
+      "position": [
+        0.19499999284744263,
+        0.5479999780654907,
+        0.24699999392032623
+      ],
+      "rotationXYZW": [
+        0.045584116131067276,
+        -0.016386670991778374,
+        -0.08031859993934631,
+        0.9955915212631226
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "mesh": 573,
+      "material": 56
+    },
+    {
+      "name": "OnionBg1",
+      "object": 1635,
+      "transform": 3298,
+      "filter": 5106,
+      "renderer": 4822,
+      "position": [
+        -0.1889999955892563,
+        -0.25200000405311584,
+        -0.2720000147819519
+      ],
+      "rotationXYZW": [
+        -0.13486912846565247,
+        0.5180801153182983,
+        0.469186007976532,
+        -0.7023303508758545
+      ],
+      "scale": [
+        0.6000000238418579,
+        0.6000000238418579,
+        0.6000000238418579
+      ],
+      "mesh": 580,
+      "material": 61
+    },
+    {
+      "name": "Cardbox_Tomato",
+      "object": 2402,
+      "transform": 3506,
+      "filter": 5362,
+      "renderer": 4322,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotationXYZW": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "mesh": 898,
+      "material": 56
+    },
+    {
+      "name": "Tomato1",
+      "object": 2161,
+      "transform": 3154,
+      "filter": 5413,
+      "renderer": 4312,
+      "position": [
+        0.026000000536441803,
+        0.35100001096725464,
+        -0.004000000189989805
+      ],
+      "rotationXYZW": [
+        0.04770310968160629,
+        -0.45458462834358215,
+        0.08190940320491791,
+        0.8856456279754639
+      ],
+      "scale": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "mesh": 567,
+      "material": 56
+    },
+    {
+      "name": "Tomato2",
+      "object": 2165,
+      "transform": 3560,
+      "filter": 5482,
+      "renderer": 4100,
+      "position": [
+        0.21899999678134918,
+        0.1340000182390213,
+        -0.14100000262260437
+      ],
+      "rotationXYZW": [
+        -0.2496468871831894,
+        -0.3162802457809448,
+        -0.17539860308170319,
+        0.8982642889022827
+      ],
+      "scale": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "mesh": 567,
+      "material": 56
+    },
+    {
+      "name": "Tomato3",
+      "object": 1584,
+      "transform": 3967,
+      "filter": 5432,
+      "renderer": 4529,
+      "position": [
+        -0.29899999499320984,
+        0.050000011920928955,
+        -0.16500000655651093
+      ],
+      "rotationXYZW": [
+        -0.08026246726512909,
+        0.11661218106746674,
+        0.06361471116542816,
+        0.9878829717636108
+      ],
+      "scale": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "mesh": 567,
+      "material": 56
+    },
+    {
+      "name": "Tomato4",
+      "object": 1739,
+      "transform": 3831,
+      "filter": 4945,
+      "renderer": 4505,
+      "position": [
+        0.23999999463558197,
+        0.0820000171661377,
+        0.14900000393390656
+      ],
+      "rotationXYZW": [
+        0.09323713928461075,
+        -0.12210357189178467,
+        -0.20326872169971466,
+        0.9669950008392334
+      ],
+      "scale": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "mesh": 567,
+      "material": 56
+    },
+    {
+      "name": "Tomato5",
+      "object": 2179,
+      "transform": 3271,
+      "filter": 5338,
+      "renderer": 4819,
+      "position": [
+        -0.2590000033378601,
+        0.07700001448392868,
+        0.1599999964237213
+      ],
+      "rotationXYZW": [
+        0.1555168330669403,
+        -0.20692405104637146,
+        0.16198599338531494,
+        0.9522382020950317
+      ],
+      "scale": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "mesh": 567,
+      "material": 56
+    }
+  ],
+  "meshes": [
+    {
+      "pathId": 537,
+      "name": "Tablet",
+      "submeshVertexCount": 173,
+      "triangles": 214,
+      "halfExtents": [
+        0.2250000238418579,
+        0.38749998807907104,
+        0.05123074725270271
+      ]
+    },
+    {
+      "pathId": 567,
+      "name": "default",
+      "submeshVertexCount": 411,
+      "triangles": 388,
+      "halfExtents": [
+        0.375,
+        0.3499999940395355,
+        0.375
+      ]
+    },
+    {
+      "pathId": 573,
+      "name": "default",
+      "submeshVertexCount": 445,
+      "triangles": 462,
+      "halfExtents": [
+        0.5522599816322327,
+        0.410258024930954,
+        0.5666999816894531
+      ]
+    },
+    {
+      "pathId": 580,
+      "name": "default",
+      "submeshVertexCount": 317,
+      "triangles": 304,
+      "halfExtents": [
+        0.375,
+        0.43119901418685913,
+        0.375
+      ]
+    },
+    {
+      "pathId": 898,
+      "name": "FruitPlasticCrate",
+      "submeshVertexCount": 683,
+      "triangles": 508,
+      "halfExtents": [
+        0.625,
+        0.21250101923942566,
+        0.5
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "pathId": 56,
+      "name": "Template",
+      "shader": 1014,
+      "mainTex": 264,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "mode": 0,
+      "srcBlend": 1,
+      "dstBlend": 0,
+      "zWrite": 1
+    },
+    {
+      "pathId": 57,
+      "name": "TemplateAlpha20",
+      "shader": 1014,
+      "mainTex": 264,
+      "color": [
+        1,
+        1,
+        1,
+        0.20000000298023224
+      ],
+      "mode": 2,
+      "srcBlend": 5,
+      "dstBlend": 10,
+      "zWrite": 0
+    },
+    {
+      "pathId": 58,
+      "name": "TemplateAlpha50",
+      "shader": 1014,
+      "mainTex": 264,
+      "color": [
+        1,
+        1,
+        1,
+        0.501960813999176
+      ],
+      "mode": 2,
+      "srcBlend": 5,
+      "dstBlend": 10,
+      "zWrite": 0
+    },
+    {
+      "pathId": 59,
+      "name": "TemplateAlpha75",
+      "shader": 1014,
+      "mainTex": 264,
+      "color": [
+        1,
+        1,
+        1,
+        0.7490196228027344
+      ],
+      "mode": 2,
+      "srcBlend": 5,
+      "dstBlend": 10,
+      "zWrite": 0
+    },
+    {
+      "pathId": 61,
+      "name": "TemplateDark",
+      "shader": 1014,
+      "mainTex": 264,
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "mode": 0,
+      "srcBlend": 1,
+      "dstBlend": 0,
+      "zWrite": 1
+    }
+  ],
+  "lights": [
+    {
+      "pathId": 6371,
+      "object": 2115,
+      "type": 1,
+      "rgba": [
+        1,
+        0.9749512076377869,
+        0.9339622855186462,
+        1
+      ],
+      "intensity": 1,
+      "range": 10
+    },
+    {
+      "pathId": 6372,
+      "object": 2656,
+      "type": 2,
+      "rgba": [
+        1,
+        0.9446213841438293,
+        0.8270440101623535,
+        1
+      ],
+      "intensity": 2,
+      "range": 8
+    },
+    {
+      "pathId": 6373,
+      "object": 2840,
+      "type": 2,
+      "rgba": [
+        1,
+        0.9700000286102295,
+        0.8999999761581421,
+        1
+      ],
+      "intensity": 2,
+      "range": 10
+    }
+  ],
+  "images": [
+    {
+      "pathId": 10170,
+      "object": 175,
+      "rgba": [
+        0.960784375667572,
+        0.9215686917304993,
+        0.8784314393997192,
+        1
+      ]
+    },
+    {
+      "pathId": 11254,
+      "object": 1139,
+      "rgba": [
+        0.900943398475647,
+        0.7677539587020874,
+        0.7054556608200073,
+        1
+      ]
+    }
+  ],
+  "grids": [
+    {
+      "pathId": 10051,
+      "object": 83,
+      "paddingLRTB": [
+        40,
+        40,
+        30,
+        30
+      ],
+      "cell": [
+        75,
+        75
+      ],
+      "gap": [
+        20,
+        20
+      ],
+      "constraint": 1,
+      "count": 4
+    },
+    {
+      "pathId": 10054,
+      "object": 87,
+      "paddingLRTB": [
+        10,
+        10,
+        50,
+        10
+      ],
+      "cell": [
+        120,
+        160
+      ],
+      "gap": [
+        20,
+        20
+      ],
+      "constraint": 1,
+      "count": 3
+    },
+    {
+      "pathId": 11494,
+      "object": 1350,
+      "paddingLRTB": [
+        40,
+        40,
+        30,
+        30
+      ],
+      "cell": [
+        75,
+        75
+      ],
+      "gap": [
+        20,
+        20
+      ],
+      "constraint": 1,
+      "count": 4
+    }
+  ],
+  "labels": [
+    {
+      "pathId": 9790,
+      "object": 777,
+      "font": 5604,
+      "material": 148,
+      "color32": [
+        125,
+        61,
+        44,
+        255
+      ],
+      "size": 17,
+      "auto": true,
+      "sizeRange": [
+        5,
+        17
+      ]
+    },
+    {
+      "pathId": 9703,
+      "object": 270,
+      "font": 5604,
+      "material": 148,
+      "color32": [
+        138,
+        116,
+        99,
+        255
+      ],
+      "size": 12,
+      "auto": true,
+      "sizeRange": [
+        1,
+        12
+      ]
+    }
+  ]
+}

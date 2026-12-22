@@ -194,6 +194,3421 @@
         "ARCH-0006",
         "ARCH-0007"
       ]
+    },
+    {
+      "id": "DESIGN-0001",
+      "name": "Interaction observations for Phase 9",
+      "aliases": [
+        "forgiving input",
+        "selection priority",
+        "snapping",
+        "physical realism"
+      ],
+      "related": [
+        "OBJ-0001",
+        "OBJ-0003",
+        "OBJ-0004",
+        "OBJ-0005",
+        "PHYS-0001",
+        "PHYS-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/DESIGN-0001.md",
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "OBJ-0001",
+      "name": "Aim, hover and input priority",
+      "aliases": [
+        "raycast",
+        "left click",
+        "right click",
+        "outline",
+        "reticle",
+        "aim assist",
+        "hover outline",
+        "aim at it",
+        "click priority"
+      ],
+      "related": [
+        "ARCH-0003",
+        "ARCH-0005",
+        "OBJ-0002",
+        "PHYS-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/OBJ-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "OBJ-0002",
+      "name": "Pickup, hold pose and release",
+      "aliases": [
+        "click to grab",
+        "hand offset",
+        "rotation",
+        "held scale",
+        "release frame",
+        "pick it up",
+        "hand pose",
+        "put it down"
+      ],
+      "related": [
+        "OBJ-0001",
+        "PHYS-0001",
+        "OBJ-0003",
+        "ARCH-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/OBJ-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "OBJ-0003",
+      "name": "Area priority, counter docking and tablet use",
+      "aliases": [
+        "placement",
+        "snap",
+        "undock",
+        "return area",
+        "tablet",
+        "shop",
+        "snap into place",
+        "return to holder",
+        "dock the tablet"
+      ],
+      "related": [
+        "OBJ-0001",
+        "OBJ-0002",
+        "OBJ-0004",
+        "OBJ-0005",
+        "PHYS-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/OBJ-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "OBJ-0004",
+      "name": "Stock pickup, return and bulk transfer",
+      "aliases": [
+        "stock container",
+        "cardbox",
+        "refill",
+        "fridge",
+        "ingredient return",
+        "put it back",
+        "return to stock"
+      ],
+      "related": [
+        "OBJ-0003",
+        "OBJ-0005",
+        "ARCH-0007",
+        "ARCH-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/OBJ-0004.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "OBJ-0005",
+      "name": "Grill conversion and dish stacking",
+      "aliases": [
+        "stack height",
+        "ingredient pickup",
+        "grill",
+        "dish collider",
+        "topping"
+      ],
+      "related": [
+        "OBJ-0003",
+        "OBJ-0004",
+        "OBJ-0006",
+        "ARCH-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/OBJ-0005.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "OBJ-0006",
+      "name": "Held actions and pickup exceptions",
+      "aliases": [
+        "sauce bottle",
+        "bell",
+        "cutting board",
+        "headphones",
+        "secondary behaviour"
+      ],
+      "related": [
+        "OBJ-0001",
+        "OBJ-0002",
+        "OBJ-0004",
+        "OBJ-0005",
+        "PHYS-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/OBJ-0006.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PHYS-0001",
+      "name": "Held physics, collision grace and throwing",
+      "aliases": [
+        "spring joint",
+        "mass",
+        "linear damping",
+        "throw impulse",
+        "snap before throw",
+        "held hitbox",
+        "throw it",
+        "collision grace"
+      ],
+      "related": [
+        "OBJ-0002",
+        "OBJ-0003",
+        "PHYS-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/PHYS-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PHYS-0002",
+      "name": "Layer filtering, collider shapes and surface materials",
+      "aliases": [
+        "collision matrix",
+        "mesh collider",
+        "trigger",
+        "friction",
+        "bounce",
+        "rolling"
+      ],
+      "related": [
+        "OBJ-0001",
+        "PHYS-0001",
+        "OBJ-0003",
+        "PHYS-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/PHYS-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PHYS-0003",
+      "name": "Impact mess, cleaning and disposal",
+      "aliases": [
+        "splatter",
+        "slipping",
+        "paper sheet",
+        "floor hazard",
+        "trash",
+        "tomato",
+        "clean mess"
+      ],
+      "related": [
+        "PHYS-0002",
+        "OBJ-0003",
+        "OBJ-0006",
+        "ARCH-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/PHYS-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PHYS-0004",
+      "name": "Projectile bounce and sticking",
+      "aliases": [
+        "crossbow bolt",
+        "collision exception",
+        "rolling",
+        "projectile"
+      ],
+      "related": [
+        "PHYS-0001",
+        "PHYS-0002",
+        "OBJ-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/PHYS-0004.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0001",
+      "name": "Holdable object",
+      "aliases": [
+        "pickup",
+        "hand pose",
+        "grab item"
+      ],
+      "related": [
+        "OBJ-0002",
+        "PHYS-0001",
+        "OBJ-0003",
+        "DESIGN-0001",
+        "DESIGN-0003",
+        "DESIGN-0005",
+        "LESSON-0007",
+        "PROFILE-0002",
+        "PROFILE-0018",
+        "ANIM-0002",
+        "SFX-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0001.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0002",
+      "name": "Interactive object",
+      "aliases": [
+        "hover",
+        "right click",
+        "click object"
+      ],
+      "related": [
+        "OBJ-0001",
+        "OBJ-0006",
+        "DESIGN-0001",
+        "DESIGN-0003",
+        "DESIGN-0006",
+        "LESSON-0005",
+        "PHYS-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0002.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0003",
+      "name": "Dockable object",
+      "aliases": [
+        "dock",
+        "snap",
+        "undock",
+        "snap back to holder",
+        "new dockable object"
+      ],
+      "related": [
+        "OBJ-0003",
+        "PHYS-0001",
+        "ARCH-0004",
+        "DESIGN-0001",
+        "DESIGN-0003",
+        "DESIGN-0005",
+        "LESSON-0003",
+        "PROFILE-0001",
+        "ANIM-0002",
+        "SFX-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0003.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0004",
+      "name": "Throwable object",
+      "aliases": [
+        "impulse",
+        "bounce",
+        "throw to return"
+      ],
+      "related": [
+        "PHYS-0001",
+        "PHYS-0004",
+        "OBJ-0003",
+        "DESIGN-0003",
+        "DESIGN-0005",
+        "LESSON-0001",
+        "PROFILE-0001",
+        "ANIM-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0004.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0005",
+      "name": "Stackable object",
+      "aliases": [
+        "content",
+        "height",
+        "stack layers"
+      ],
+      "related": [
+        "OBJ-0005",
+        "OBJ-0003",
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "LESSON-0015",
+        "ING-0004",
+        "ANIM-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0005.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0006",
+      "name": "Ingredient container",
+      "aliases": [
+        "stock",
+        "refill",
+        "sauce",
+        "ingredient dispenser"
+      ],
+      "related": [
+        "OBJ-0004",
+        "OBJ-0006",
+        "ARCH-0006",
+        "DESIGN-0002",
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "LESSON-0002",
+        "PROFILE-0002",
+        "PROFILE-0018",
+        "SFX-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0006.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0007",
+      "name": "Floor hazard",
+      "aliases": [
+        "spill",
+        "slip",
+        "cleanup",
+        "slip hazard"
+      ],
+      "related": [
+        "PHYS-0003",
+        "PHYS-0002",
+        "ARCH-0006",
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "LESSON-0006",
+        "PROFILE-0018",
+        "ANIM-0012"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0007.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0001",
+      "name": "Item scale punch and tween conventions",
+      "aliases": [
+        "scale bounce",
+        "PunchAnim",
+        "elasticity",
+        "native helper",
+        "landing pulse",
+        "item punch"
+      ],
+      "related": [
+        "OBJ-0003",
+        "ARCH-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0002",
+      "name": "Tablet docking and onion sack landing",
+      "aliases": [
+        "dock scale bounce",
+        "shop tablet return",
+        "onion sack bounce",
+        "undock",
+        "docking scale bounce",
+        "native docking scale bounce"
+      ],
+      "related": [
+        "OBJ-0003",
+        "ANIM-0001",
+        "ANIM-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0003",
+      "name": "Stock withdrawal, restoration and container punch",
+      "aliases": [
+        "pickup scale grow",
+        "return shrink",
+        "stock bounce",
+        "onion pickup",
+        "bun pickup"
+      ],
+      "related": [
+        "OBJ-0004",
+        "ANIM-0001",
+        "ANIM-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0004",
+      "name": "Grill landing and cook-state changes",
+      "aliases": [
+        "patty placement",
+        "grill scale bounce",
+        "cooking",
+        "burning",
+        "grill bounce"
+      ],
+      "related": [
+        "OBJ-0005",
+        "ANIM-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0004.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0005",
+      "name": "Chopping and dish placement",
+      "aliases": [
+        "cutting board",
+        "back pieces",
+        "ingredient placement bounce",
+        "stack punch",
+        "stack bounce",
+        "chopping bounce"
+      ],
+      "related": [
+        "OBJ-0005",
+        "ANIM-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0005.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0006",
+      "name": "Cardbox opening and arcing refill",
+      "aliases": [
+        "stock transfer",
+        "onion sack interaction",
+        "bulk refill",
+        "lid rotation"
+      ],
+      "related": [
+        "OBJ-0004",
+        "ANIM-0002",
+        "ANIM-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0006.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0007",
+      "name": "Spawn growth, throw motion and sauce rotation",
+      "aliases": [
+        "grow from zero",
+        "throw animation",
+        "sauce pour",
+        "return arc",
+        "spawn growth",
+        "pop into existence"
+      ],
+      "related": [
+        "PHYS-0001",
+        "OBJ-0006",
+        "ANIM-0003",
+        "ANIM-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0007.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0008",
+      "name": "Shop, options and restock overlays",
+      "aliases": [
+        "menu open",
+        "menu close",
+        "shop tablet UI",
+        "restock screen",
+        "panel slide"
+      ],
+      "related": [
+        "ARCH-0003",
+        "ARCH-0006",
+        "OBJ-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0008.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0009",
+      "name": "Ingredient icon appearance and delayed hide",
+      "aliases": [
+        "ingredient display",
+        "quantity icon",
+        "popSeq",
+        "Hide(false)",
+        "FEGAGKGPNJL"
+      ],
+      "related": [
+        "ARCH-0008",
+        "ANIM-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0009.md",
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0010",
+      "name": "Button press, hover and positional rejection",
+      "aliases": [
+        "click pulse",
+        "tickbox",
+        "slider",
+        "hover growth",
+        "positional bounce",
+        "fence",
+        "blocked movement"
+      ],
+      "related": [
+        "OBJ-0001",
+        "ANIM-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0010.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0011",
+      "name": "Customer expressions and bell animation",
+      "aliases": [
+        "happy",
+        "angry",
+        "disappointed",
+        "BellPlayingAnim"
+      ],
+      "related": [
+        "OBJ-0006",
+        "ARCH-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0011.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ANIM-0012",
+      "name": "Splatter growth, paper crumple and disposal",
+      "aliases": [
+        "mess appearance",
+        "cleaning",
+        "paper punch",
+        "trash shrink"
+      ],
+      "related": [
+        "PHYS-0003",
+        "ANIM-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ANIM-0012.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0001",
+      "name": "Audio lookup and playback",
+      "aliases": [
+        "SoundId",
+        "pitch",
+        "volume",
+        "spatial audio",
+        "loop stop",
+        "startup silence",
+        "play a sound",
+        "local sound",
+        "global sound"
+      ],
+      "related": [
+        "ARCH-0007",
+        "ANIM-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0002",
+      "name": "Which interaction plays which sound",
+      "aliases": [
+        "bun pickup",
+        "onion pickup",
+        "onion sack",
+        "tablet dock",
+        "drop",
+        "cleaning song",
+        "tickbox",
+        "sack placement",
+        "docking sound",
+        "bun pickup sound",
+        "native bun pickup sound"
+      ],
+      "related": [
+        "SFX-0001",
+        "ANIM-0002",
+        "ANIM-0003",
+        "ANIM-0004",
+        "ANIM-0012"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0003",
+      "name": "Bell, cooking, fire and switches",
+      "aliases": [
+        "Bell",
+        "Cleaning",
+        "PotBoil",
+        "PanFry",
+        "PanFryLoud",
+        "PanFrySoft",
+        "PanFireStart",
+        "PanFireLoop",
+        "PanFireStop",
+        "Fireball",
+        "StoveOn",
+        "StoveOff",
+        "SwitchOn",
+        "SwitchOff"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "ANIM-0004",
+        "ANIM-0011"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0004",
+      "name": "Storage, surfaces and chopping",
+      "aliases": [
+        "GetFromWoodCounter",
+        "PutOnMetalCounter",
+        "GetFromMetalCounter",
+        "PutOnStorage",
+        "GetFromStorage",
+        "PutOnFryingPan",
+        "GetFromFryingPan",
+        "CookState",
+        "TapWater",
+        "PutOnDishrack",
+        "GetFromDishrack",
+        "CuttingBoard"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "ANIM-0003",
+        "ANIM-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0004.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0005",
+      "name": "Doors, fence, coins, trash and sauce",
+      "aliases": [
+        "FreezerOpen",
+        "FreezerClose",
+        "FreezerCreak",
+        "FenceOpen",
+        "FenceClose",
+        "FenceTryOpen",
+        "CoinGetSmall",
+        "CoinGetMid",
+        "CoinGetBig",
+        "CoinPutSmall",
+        "CoinPutMid",
+        "TrashUse",
+        "TrashOpen",
+        "TrashClose",
+        "SplashSauce"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "ANIM-0010",
+        "ANIM-0012"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0005.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0006",
+      "name": "Customers, interface controls and seasons",
+      "aliases": [
+        "CustomerHappy",
+        "CustomerDisappoint",
+        "CustomerAngry",
+        "CustomerTalk",
+        "CustomerLeave",
+        "UIClick",
+        "ToggleSnap",
+        "UIToggleOff",
+        "UIClickSelectable",
+        "UISliderTick",
+        "UITwitchConnected",
+        "UITwitchError",
+        "HeadHit",
+        "WolfHowl",
+        "ChristmasBells",
+        "DungeonGrowl"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "ANIM-0010",
+        "ANIM-0011"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0006.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0007",
+      "name": "Drinks, throws, options and shop",
+      "aliases": [
+        "DrinkPour",
+        "DrinkSuddenlyStopped",
+        "DrinkKick",
+        "DrinkStretch",
+        "DrinkDoorOpen",
+        "DrinkDoorClose",
+        "SoftWhoosh",
+        "UICameraSwitch",
+        "UIOptionsOn",
+        "UIOptionsOff",
+        "TabletOn",
+        "TabletOff",
+        "TabletForward",
+        "TabletBack",
+        "TabletError",
+        "TabletHover"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "ANIM-0007",
+        "ANIM-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0007.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0008",
+      "name": "Popups, dialogue, cleaning and warehouse",
+      "aliases": [
+        "PopOn",
+        "PopOff",
+        "TypingEnd",
+        "TextScroll",
+        "PaperAbsorb",
+        "SauceSplat",
+        "ResetBoxBreak",
+        "ResetBoxPunch",
+        "OpenDoorWarehouse",
+        "WhooshDoorWarehouse",
+        "CloseDoorWarehouse",
+        "FreezerSlideDoorOpen",
+        "FreezerSlideDoorClose",
+        "DrawerOpen",
+        "DrawerClose"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "ANIM-0012",
+        "ANIM-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0008.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "SFX-0009",
+      "name": "Collectibles, dungeon and crossbow",
+      "aliases": [
+        "CardOnAlbum",
+        "AlbumOpen",
+        "AlbumClose",
+        "AlbumPage",
+        "BoosterOpen",
+        "PopClick",
+        "WiltCheese",
+        "SplashDungeonRiver",
+        "DarkKnightVoice",
+        "DarkKnightMove",
+        "SeasonSwitcherNormal",
+        "SeasonSwitcherHalloween",
+        "SeasonSwitcherDungeonOn",
+        "SeasonSwitcherDungeonOff",
+        "ArrowBounce",
+        "ArrowStick",
+        "CrossbowShoot"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "PHYS-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/SFX-0009.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "HELPER-0001",
+      "name": "Cancellable visual punch",
+      "aliases": [
+        "owned tween",
+        "scale reset",
+        "repeat landing"
+      ],
+      "related": [
+        "ANIM-0001",
+        "ANIM-0002",
+        "ANIM-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../helpers/HELPER-0001.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "HELPER-0002",
+      "name": "Guarded storage sound",
+      "aliases": [
+        "safe audio",
+        "pickup sound",
+        "active source"
+      ],
+      "related": [
+        "SFX-0001",
+        "SFX-0002",
+        "SFX-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../helpers/HELPER-0002.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0001",
+      "name": "Ingredient identity and topping registration",
+      "aliases": [
+        "ItemId",
+        "prefab registration",
+        "height",
+        "ItemCategories",
+        "register food",
+        "add topping"
+      ],
+      "related": [
+        "ARCH-0007",
+        "OBJ-0005",
+        "ING-0002",
+        "ING-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0002",
+      "name": "Cutting board admission and outputs",
+      "aliases": [
+        "chopping",
+        "bun top blocker",
+        "sliced vegetables",
+        "prepared cheese",
+        "chop on board",
+        "cut into slices"
+      ],
+      "related": [
+        "STOCK-0001",
+        "STOCK-0002",
+        "ANIM-0005",
+        "SFX-0002",
+        "PHYS-0003",
+        "ING-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0003",
+      "name": "Grill and pan cooking thresholds",
+      "aliases": [
+        "patty doneness",
+        "caramelized onion",
+        "smash",
+        "smoke",
+        "fire",
+        "extractor",
+        "turbo",
+        "grill it",
+        "cook levels",
+        "burn food"
+      ],
+      "related": [
+        "OBJ-0005",
+        "ANIM-0004",
+        "SFX-0003",
+        "STOCK-0002",
+        "ING-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0004",
+      "name": "Burger admission, quantities and dispensed sauces",
+      "aliases": [
+        "burger assembly",
+        "duplicate cap",
+        "double cheese",
+        "sauce blend",
+        "ready to serve"
+      ],
+      "related": [
+        "ING-0001",
+        "OBJ-0005",
+        "OBJ-0006",
+        "ANIM-0005",
+        "ANIM-0007",
+        "ING-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0004.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0005",
+      "name": "Required, avoided and incorrectly cooked food",
+      "aliases": [
+        "OrderEvaluator",
+        "double cheese",
+        "missing topping",
+        "raw vs burnt",
+        "extra ingredient",
+        "extra portions",
+        "wrong doneness"
+      ],
+      "related": [
+        "ING-0004",
+        "ING-0006",
+        "ING-0007",
+        "STOCK-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0005.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0006",
+      "name": "Complaints and star deductions",
+      "aliases": [
+        "rating",
+        "delivery fail",
+        "fire warning",
+        "critic",
+        "rider",
+        "penalty"
+      ],
+      "related": [
+        "ING-0005",
+        "STOCK-0002",
+        "ANIM-0011",
+        "SFX-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0006.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0007",
+      "name": "Random ingredient requests and filtering",
+      "aliases": [
+        "random burger",
+        "probabilities",
+        "unlocks",
+        "avoid list",
+        "salad"
+      ],
+      "related": [
+        "ING-0005",
+        "LIVE-0001",
+        "UI-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0007.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ING-0008",
+      "name": "Ingredient mod implementation comparisons",
+      "aliases": [
+        "Fridge Expansion",
+        "Bananas4Burgies",
+        "More Stock",
+        "Bigger Burgies",
+        "pickle jar",
+        "egg",
+        "bacon",
+        "Fridge Expansion fried eggs"
+      ],
+      "related": [
+        "ING-0001",
+        "ING-0003",
+        "ING-0005",
+        "STOCK-0002",
+        "LIVE-0001",
+        "UI-0001",
+        "ING-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ING-0008.md",
+      "evidence": [
+        "mod-source",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LIVE-0001",
+      "name": "Viewer text to ingredient lists",
+      "aliases": [
+        "livestream",
+        "Twitch",
+        "ChatCommandKeys",
+        "viewer order",
+        "negation",
+        "raw request"
+      ],
+      "related": [
+        "ING-0007",
+        "ING-0005",
+        "UI-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/LIVE-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0008",
+      "name": "Stocked and choppable ingredient",
+      "aliases": [
+        "new ingredient checklist",
+        "whole food",
+        "cut portions",
+        "held transform",
+        "choppable ingredient"
+      ],
+      "related": [
+        "ING-0001",
+        "STOCK-0001",
+        "STOCK-0002",
+        "ING-0002",
+        "OBJ-0002",
+        "PHYS-0001",
+        "ANIM-0003",
+        "SFX-0002",
+        "PROFILE-0009",
+        "PROFILE-0010",
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "LESSON-0013",
+        "PROFILE-0019",
+        "ANIM-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0008.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0009",
+      "name": "Cookable and multi-stage ingredient",
+      "aliases": [
+        "custom grill",
+        "burn",
+        "heat carryover",
+        "cooking states",
+        "cookable ingredient",
+        "new cookable ingredient"
+      ],
+      "related": [
+        "PROFILE-0008",
+        "ING-0003",
+        "ING-0004",
+        "ING-0008",
+        "OBJ-0005",
+        "ANIM-0004",
+        "SFX-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "LESSON-0014",
+        "PROFILE-0019"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0009.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0010",
+      "name": "Orderable burger topping or dispenser",
+      "aliases": [
+        "order integration",
+        "random customer",
+        "raw variants",
+        "complaint text",
+        "review recap",
+        "burger topping"
+      ],
+      "related": [
+        "ING-0004",
+        "ING-0005",
+        "ING-0006",
+        "ING-0007",
+        "LIVE-0001",
+        "UI-0001",
+        "ANIM-0009",
+        "PROFILE-0006",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "LESSON-0009",
+        "PROFILE-0019",
+        "LESSON-0015"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0010.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "STOCK-0001",
+      "name": "Capacity, depletion and refill order",
+      "aliases": [
+        "stock capacity",
+        "finite slots",
+        "unlimited cheese",
+        "reverse refill",
+        "more stock",
+        "refill shelf",
+        "unlimited supply"
+      ],
+      "related": [
+        "OBJ-0004",
+        "ARCH-0006",
+        "ANIM-0003",
+        "ANIM-0006",
+        "SFX-0002",
+        "STOCK-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/STOCK-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "STOCK-0002",
+      "name": "Customer freshness and fridge staleness",
+      "aliases": [
+        "old food",
+        "unfresh",
+        "dirty",
+        "cheese wilt",
+        "fridge timer",
+        "freshness",
+        "stale food"
+      ],
+      "related": [
+        "STOCK-0001",
+        "OBJ-0004",
+        "ING-0002",
+        "ING-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/STOCK-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0001",
+      "name": "Order icons, quantities and remembered rows",
+      "aliases": [
+        "ingredient sprite",
+        "fire icon",
+        "doubleIcon",
+        "display slots",
+        "lastOrder",
+        "show quantity",
+        "flame icon",
+        "order row"
+      ],
+      "related": [
+        "ANIM-0009",
+        "ING-0007",
+        "LIVE-0001",
+        "ING-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "CUST-0001",
+      "name": "Customer generation and mode gates",
+      "aliases": [
+        "spawn",
+        "bots",
+        "fence",
+        "timer",
+        "salad odds",
+        "timeout"
+      ],
+      "related": [
+        "ARCH-0003",
+        "ING-0007",
+        "CUST-0002",
+        "LIVE-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/CUST-0001.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "CUST-0002",
+      "name": "Arrival, waiting, handoff and departure",
+      "aliases": [
+        "CustomerState",
+        "LeaveCounter",
+        "counter dish",
+        "despawn",
+        "customer callback"
+      ],
+      "related": [
+        "CUST-0001",
+        "CUST-0003",
+        "STOCK-0002",
+        "ANIM-0011",
+        "UI-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/CUST-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "CUST-0003",
+      "name": "Satisfaction, complaints and review finalisation",
+      "aliases": [
+        "stars",
+        "customer mood",
+        "critical fail",
+        "complaint timing",
+        "tip",
+        "customer complaint",
+        "lose a star"
+      ],
+      "related": [
+        "ING-0005",
+        "ING-0006",
+        "CUST-0002",
+        "CUST-0004",
+        "ANIM-0011",
+        "SFX-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/CUST-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LIVE-0002",
+      "name": "Stream messages and native command routing",
+      "aliases": [
+        "Twitch",
+        "ViewerRank",
+        "subscriber",
+        "cancelburgie",
+        "chat callback",
+        "chat command",
+        "twitch command"
+      ],
+      "related": [
+        "LIVE-0001",
+        "LIVE-0003",
+        "CUST-0004",
+        "CUST-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/LIVE-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LIVE-0003",
+      "name": "Viewer order pool, expiry and repeat policy",
+      "aliases": [
+        "queue",
+        "bits priority",
+        "repeat orders",
+        "subscriber only",
+        "bot fallback",
+        "repeat order",
+        "queue order",
+        "who is next"
+      ],
+      "related": [
+        "LIVE-0001",
+        "LIVE-0002",
+        "CUST-0001",
+        "CUST-0002",
+        "UI-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/LIVE-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "CUST-0004",
+      "name": "Bell, songs and customer reactions",
+      "aliases": [
+        "bell spam",
+        "bell2",
+        "bellsong",
+        "BadKid",
+        "head hit"
+      ],
+      "related": [
+        "ANIM-0011",
+        "SFX-0003",
+        "CUST-0003",
+        "LIVE-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/CUST-0004.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "CUST-0005",
+      "name": "Identity, skin commands and special breeds",
+      "aliases": [
+        "subscriber skin",
+        "breed cache",
+        "unique streamer skins",
+        "gender",
+        "skin selection",
+        "change skin",
+        "choose breed"
+      ],
+      "related": [
+        "CUST-0006",
+        "CUST-0007",
+        "LIVE-0002",
+        "ARCH-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/CUST-0005.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "CUST-0006",
+      "name": "Seasonal eligibility, body meshes and avatars",
+      "aliases": [
+        "Panda",
+        "Reindeer",
+        "Skeleton",
+        "customer models",
+        "daytime",
+        "new skins",
+        "seasonal skin",
+        "random appearance"
+      ],
+      "related": [
+        "CUST-0005",
+        "CUST-0007",
+        "ARCH-0004",
+        "ARCH-0007",
+        "ANIM-0011"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/CUST-0006.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "CUST-0007",
+      "name": "Special outfit selection and gameplay exceptions",
+      "aliases": [
+        "Critic",
+        "Rider",
+        "Vampire",
+        "Hood",
+        "BurgerLover",
+        "BadKid",
+        "Pirate",
+        "Hero",
+        "special customer",
+        "special outfit"
+      ],
+      "related": [
+        "CUST-0001",
+        "CUST-0003",
+        "CUST-0004",
+        "CUST-0006",
+        "ING-0006",
+        "ING-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/CUST-0007.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0002",
+      "name": "Review score and leaderboard display",
+      "aliases": [
+        "star rating",
+        "monitor",
+        "rank",
+        "top six",
+        "time deduction",
+        "score upload"
+      ],
+      "related": [
+        "CUST-0003",
+        "ING-0006",
+        "ARCH-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0002.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LIVE-0004",
+      "name": "Harmony overlaps across customer and order mods",
+      "aliases": [
+        "Order Queue",
+        "Bigger Burgies",
+        "Customer Catalogue",
+        "Customer Skin Tweaks",
+        "Bell Tweaks",
+        "Fridge Expansion",
+        "Bananas4Burgies"
+      ],
+      "related": [
+        "LIVE-0002",
+        "LIVE-0003",
+        "CUST-0003",
+        "CUST-0004",
+        "CUST-0005",
+        "ING-0008",
+        "UI-0002"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/LIVE-0004.md",
+      "evidence": [
+        "mod-source",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0011",
+      "name": "Customer interaction and penalty checklist",
+      "aliases": [
+        "custom complaint",
+        "witness",
+        "rating penalty",
+        "customer skin",
+        "customer interaction"
+      ],
+      "related": [
+        "CUST-0002",
+        "CUST-0003",
+        "CUST-0005",
+        "CUST-0006",
+        "CUST-0007",
+        "LIVE-0004",
+        "UI-0002",
+        "DESIGN-0003",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "LESSON-0010",
+        "CUST-0004",
+        "ANIM-0011"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0011.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0012",
+      "name": "Viewer orders and ingredient extensions",
+      "aliases": [
+        "additional ingredients",
+        "custom command",
+        "queue preview",
+        "quantity",
+        "Harmony compatibility",
+        "viewer order"
+      ],
+      "related": [
+        "LIVE-0001",
+        "LIVE-0002",
+        "LIVE-0003",
+        "LIVE-0004",
+        "ING-0007",
+        "ING-0005",
+        "UI-0001",
+        "PROFILE-0010",
+        "DESIGN-0006",
+        "LESSON-0012",
+        "PROFILE-0022"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0012.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0003",
+      "name": "Panel ownership, Escape and window changes",
+      "aliases": [
+        "menu close",
+        "minimize",
+        "minimise",
+        "pause",
+        "focus",
+        "slider drawer",
+        "close on minimise",
+        "escape menu"
+      ],
+      "related": [
+        "ARCH-0003",
+        "ANIM-0008",
+        "SFX-0007",
+        "UI-0002",
+        "OBJ-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0003.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0004",
+      "name": "Shop navigation, selection and item detail",
+      "aliases": [
+        "shop tablet",
+        "gamepad",
+        "price tag",
+        "tooltip placement",
+        "purchase"
+      ],
+      "related": [
+        "UI-0003",
+        "OBJ-0003",
+        "SFX-0007",
+        "ANIM-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0004.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0005",
+      "name": "Buttons, hover, tooltips and slider feedback",
+      "aliases": [
+        "ScaleOnHover",
+        "SliderHandleDot",
+        "TooltipHandler",
+        "tickbox",
+        "selection"
+      ],
+      "related": [
+        "UI-0004",
+        "ANIM-0008",
+        "SFX-0006",
+        "SFX-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0005.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0006",
+      "name": "Native options, defaults and persistence",
+      "aliases": [
+        "configuration",
+        "PlayerPrefs",
+        "reset controls",
+        "categories",
+        "VSync",
+        "toggle",
+        "live setting",
+        "apply immediately"
+      ],
+      "related": [
+        "UI-0003",
+        "UI-0005",
+        "LIVE-0003",
+        "ARCH-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0006.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0007",
+      "name": "Shared Mod Menu registration and draft lifecycle",
+      "aliases": [
+        "BurgiesModMenu",
+        "conditional visibility",
+        "reset",
+        "cancel",
+        "Done",
+        "restart",
+        "BepInEx",
+        "shared mod menu",
+        "cancel edits",
+        "conditional setting"
+      ],
+      "related": [
+        "UI-0003",
+        "UI-0006",
+        "UI-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0007.md",
+      "evidence": [
+        "mod-source",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0008",
+      "name": "Layout, typography and mode colours",
+      "aliases": [
+        "palette",
+        "TMP",
+        "font",
+        "spacing",
+        "grid",
+        "CanvasScaler",
+        "panel width"
+      ],
+      "related": [
+        "UI-0003",
+        "UI-0005",
+        "UI-0006",
+        "UI-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0008.md",
+      "evidence": [
+        "native",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "UI-0009",
+      "name": "Customer panels, status banners and chat slots",
+      "aliases": [
+        "order monitor",
+        "waiting",
+        "customer information",
+        "chat display",
+        "stars"
+      ],
+      "related": [
+        "UI-0001",
+        "UI-0002",
+        "CUST-0002",
+        "LIVE-0002",
+        "ANIM-0009",
+        "SFX-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/UI-0009.md",
+      "evidence": [
+        "native",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "DESIGN-0002",
+      "name": "Material, geometry and lighting observations for Phase 9",
+      "aliases": [
+        "Standard shader",
+        "rounded corners",
+        "transparency",
+        "stock arrangement",
+        "packaging",
+        "outline",
+        "lighting"
+      ],
+      "related": [
+        "OBJ-0001",
+        "STOCK-0001",
+        "UI-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/DESIGN-0002.md",
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0013",
+      "name": "Native-style menu",
+      "aliases": [
+        "drawer",
+        "modal",
+        "panel animation",
+        "menu and interface"
+      ],
+      "related": [
+        "UI-0003",
+        "UI-0008",
+        "ANIM-0008",
+        "SFX-0007",
+        "DESIGN-0002",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "LESSON-0004",
+        "PROFILE-0014"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0013.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0014",
+      "name": "Interactive interface",
+      "aliases": [
+        "keyboard",
+        "gamepad",
+        "hover",
+        "tooltip",
+        "interactive controls"
+      ],
+      "related": [
+        "UI-0004",
+        "UI-0005",
+        "ANIM-0010",
+        "SFX-0006",
+        "DESIGN-0003",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "LESSON-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0014.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0015",
+      "name": "Configuration panel",
+      "aliases": [
+        "plugin settings",
+        "conditional controls",
+        "draft save",
+        "mod configuration"
+      ],
+      "related": [
+        "UI-0006",
+        "UI-0007",
+        "UI-0003",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "LESSON-0010",
+        "PROFILE-0014"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0015.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0016",
+      "name": "Ingredient icon integration",
+      "aliases": [
+        "order tile",
+        "badge",
+        "quantity",
+        "remembered order",
+        "ingredient icon"
+      ],
+      "related": [
+        "UI-0001",
+        "UI-0009",
+        "ANIM-0009",
+        "PROFILE-0010",
+        "DESIGN-0002",
+        "DESIGN-0004",
+        "DESIGN-0006",
+        "LESSON-0009",
+        "FIX-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0016.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0017",
+      "name": "Physical object opening a UI",
+      "aliases": [
+        "shop tablet",
+        "book",
+        "right-click",
+        "dock",
+        "open book"
+      ],
+      "related": [
+        "OBJ-0001",
+        "OBJ-0003",
+        "ANIM-0002",
+        "UI-0003",
+        "UI-0004",
+        "DESIGN-0003",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "LESSON-0003",
+        "PROFILE-0002",
+        "PROFILE-0013",
+        "PROFILE-0018",
+        "ANIM-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0017.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0018",
+      "name": "Native-style physical presentation",
+      "aliases": [
+        "prop design",
+        "scale",
+        "packaging",
+        "translucency",
+        "native-style object presentation"
+      ],
+      "related": [
+        "DESIGN-0002",
+        "OBJ-0001",
+        "STOCK-0001",
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "LESSON-0014",
+        "PHYS-0002",
+        "UI-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../profiles/PROFILE-0018.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0001",
+      "name": "Late ingredient hide callback",
+      "aliases": [
+        "Hide(false)",
+        "FEGAGKGPNJL",
+        "destroyed order icon",
+        "popSeq"
+      ],
+      "related": [
+        "ANIM-0009",
+        "UI-0001",
+        "LIVE-0004",
+        "PROFILE-0016",
+        "HELPER-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0001.md",
+      "evidence": [
+        "observed",
+        "native",
+        "mod-source",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0002",
+      "name": "Star punch indexes beyond the array",
+      "aliases": [
+        "AALMDJKBLGO",
+        "MenuFailureDisplayer",
+        "IndexOutOfRangeException",
+        "review star"
+      ],
+      "related": [
+        "CUST-0003",
+        "ING-0006",
+        "UI-0009",
+        "PROFILE-0011",
+        "HELPER-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0002.md",
+      "evidence": [
+        "observed",
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0003",
+      "name": "Soda stream completion loses its target",
+      "aliases": [
+        "SodaMachine",
+        "MCDACLJIBIF",
+        "stream shutdown",
+        "DOScaleY"
+      ],
+      "related": [
+        "ARCH-0004",
+        "ARCH-0006",
+        "PROFILE-0002",
+        "HELPER-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0003.md",
+      "evidence": [
+        "observed",
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0004",
+      "name": "Tween targets missing during startup or update",
+      "aliases": [
+        "DOTween Safe Mode",
+        "DOLocalRotate",
+        "DOFade",
+        "DOScale",
+        "missing target"
+      ],
+      "related": [
+        "ANIM-0001",
+        "ANIM-0009",
+        "PROFILE-0001",
+        "PROFILE-0016",
+        "HELPER-0001",
+        "HELPER-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0004.md",
+      "evidence": [
+        "observed",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0005",
+      "name": "Disabled source playback",
+      "aliases": [
+        "AudioSource",
+        "disabled audio",
+        "PlayOneShot",
+        "inactive parent"
+      ],
+      "related": [
+        "SFX-0001",
+        "HELPER-0002",
+        "PROFILE-0001",
+        "PROFILE-0014"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0005.md",
+      "evidence": [
+        "observed",
+        "native",
+        "mod-source",
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0006",
+      "name": "Repeated stock expansion messages",
+      "aliases": [
+        "More Stock",
+        "duplicate initialisation",
+        "collider count",
+        "shelf expansion"
+      ],
+      "related": [
+        "STOCK-0001",
+        "ARCH-0006",
+        "PROFILE-0006",
+        "HELPER-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0006.md",
+      "evidence": [
+        "observed",
+        "mod-source",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0007",
+      "name": "Interaction diagnostics flood normal logs",
+      "aliases": [
+        "Fridge Expansion",
+        "LogInfo",
+        "release dock",
+        "bacon return",
+        "logging"
+      ],
+      "related": [
+        "PROFILE-0003",
+        "PROFILE-0006",
+        "HELPER-0005"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0007.md",
+      "evidence": [
+        "observed",
+        "mod-source",
+        "proposed"
+      ]
+    },
+    {
+      "id": "FIX-0008",
+      "name": "Replacement kitchen leaves stale attachments or caches",
+      "aliases": [
+        "theme switching",
+        "fridge door",
+        "missing egg rack",
+        "scene replacement",
+        "duplicate models"
+      ],
+      "related": [
+        "ARCH-0004",
+        "ARCH-0006",
+        "PROFILE-0006",
+        "PROFILE-0017",
+        "HELPER-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/FIX-0008.md",
+      "evidence": [
+        "native",
+        "mod-source",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "HELPER-0003",
+      "name": "Rebind one owned object after kitchen replacement",
+      "aliases": [
+        "idempotent setup",
+        "sceneLoaded",
+        "sceneUnloaded",
+        "coroutine cancellation",
+        "unsubscribe"
+      ],
+      "related": [
+        "ARCH-0004",
+        "ARCH-0006",
+        "FIX-0006",
+        "FIX-0008",
+        "PROFILE-0017"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../helpers/HELPER-0003.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "HELPER-0004",
+      "name": "Cancellable delay with a binding check",
+      "aliases": [
+        "DOTween",
+        "safe callback",
+        "owned sequence",
+        "stale target",
+        "generation"
+      ],
+      "related": [
+        "ANIM-0009",
+        "FIX-0001",
+        "FIX-0002",
+        "FIX-0003",
+        "HELPER-0001"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../helpers/HELPER-0004.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "HELPER-0005",
+      "name": "Observe an exact Harmony overload and limit diagnostic noise",
+      "aliases": [
+        "BepInEx logging",
+        "patch owner",
+        "LogDebug",
+        "UnpatchSelf",
+        "rate limit"
+      ],
+      "related": [
+        "ARCH-0008",
+        "UI-0004",
+        "LIVE-0004",
+        "FIX-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../helpers/HELPER-0005.md",
+      "evidence": [
+        "proposed"
+      ]
+    },
+    {
+      "id": "ARCH-0009",
+      "name": "Object lifetime and replacement boundaries",
+      "aliases": [
+        "Unity destroyed object",
+        "game restart",
+        "main menu",
+        "scene unload",
+        "duplicate setup",
+        "cache",
+        "theme change",
+        "restart game",
+        "stale object",
+        "lifecycle requirements",
+        "object lifecycle"
+      ],
+      "related": [
+        "ARCH-0002",
+        "ARCH-0003",
+        "ARCH-0004",
+        "ARCH-0006",
+        "FIX-0006",
+        "FIX-0008",
+        "HELPER-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ARCH-0009.md",
+      "evidence": [
+        "native",
+        "proposed"
+      ]
+    },
+    {
+      "id": "ARCH-0010",
+      "name": "Tween cancellation, completion and ownership",
+      "aliases": [
+        "DOTween Kill",
+        "SetLink",
+        "nested sequence",
+        "OnKill",
+        "OnComplete",
+        "recycling",
+        "stop animation",
+        "cancel tween"
+      ],
+      "related": [
+        "ANIM-0001",
+        "ANIM-0009",
+        "ARCH-0006",
+        "FIX-0001",
+        "FIX-0002",
+        "FIX-0003",
+        "FIX-0004",
+        "HELPER-0004"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../docs/ARCH-0010.md",
+      "evidence": [
+        "native",
+        "mod-source",
+        "proposed"
+      ]
+    },
+    {
+      "id": "DESIGN-0003",
+      "name": "Make actions forgiving and destinations specific",
+      "aliases": [
+        "aim tolerance",
+        "snap",
+        "receiver priority",
+        "collision grace",
+        "player convenience"
+      ],
+      "related": [
+        "DESIGN-0001",
+        "OBJ-0001",
+        "OBJ-0003",
+        "OBJ-0004",
+        "OBJ-0005",
+        "PHYS-0001",
+        "PHYS-0002",
+        "LESSON-0001",
+        "LESSON-0003",
+        "LESSON-0007",
+        "LESSON-0013"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/DESIGN-0003.md",
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed",
+        "convention"
+      ],
+      "approvalRecord": "../design/Design-Decisions.md"
+    },
+    {
+      "id": "DESIGN-0004",
+      "name": "Use silhouette, support and variation to communicate state",
+      "aliases": [
+        "natural stock",
+        "controlled randomness",
+        "rounded geometry",
+        "palette",
+        "packaging"
+      ],
+      "related": [
+        "DESIGN-0002",
+        "STOCK-0001",
+        "PHYS-0002",
+        "PHYS-0003",
+        "ANIM-0012",
+        "UI-0008",
+        "LESSON-0002",
+        "LESSON-0004",
+        "LESSON-0006",
+        "LESSON-0014"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/DESIGN-0004.md",
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed",
+        "convention"
+      ],
+      "approvalRecord": "../design/Design-Decisions.md"
+    },
+    {
+      "id": "DESIGN-0005",
+      "name": "Match motion and sound to the action",
+      "aliases": [
+        "scale bounce",
+        "positional punch",
+        "animation speed",
+        "sound timing",
+        "snappy return"
+      ],
+      "related": [
+        "ANIM-0001",
+        "ANIM-0002",
+        "ANIM-0003",
+        "ANIM-0004",
+        "ANIM-0005",
+        "ANIM-0006",
+        "ANIM-0010",
+        "SFX-0002",
+        "ARCH-0010",
+        "LESSON-0001",
+        "LESSON-0005",
+        "LESSON-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/DESIGN-0005.md",
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed",
+        "convention"
+      ],
+      "approvalRecord": "../design/Design-Decisions.md"
+    },
+    {
+      "id": "DESIGN-0006",
+      "name": "Keep controls and displays consistent with effective state",
+      "aliases": [
+        "readable icons",
+        "customer feedback",
+        "conditional settings",
+        "order preview",
+        "UX"
+      ],
+      "related": [
+        "UI-0001",
+        "UI-0003",
+        "UI-0005",
+        "UI-0006",
+        "UI-0007",
+        "UI-0008",
+        "UI-0009",
+        "LIVE-0003",
+        "LESSON-0008",
+        "LESSON-0009",
+        "LESSON-0010",
+        "LESSON-0011",
+        "LESSON-0012"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/DESIGN-0006.md",
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed",
+        "convention"
+      ],
+      "approvalRecord": "../design/Design-Decisions.md"
+    },
+    {
+      "id": "LESSON-0001",
+      "name": "Take the pickle jar through the retaining bar",
+      "aliases": [
+        "Fridge Expansion",
+        "rail",
+        "jar pickup",
+        "throw return",
+        "rejected approach",
+        "previously rejected design approach",
+        "pickle jar lift"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "OBJ-0001",
+        "OBJ-0003",
+        "PHYS-0001",
+        "ANIM-0002",
+        "ING-0008",
+        "PROFILE-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0001.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0002",
+      "name": "Keep stock poses independent of withdrawal order",
+      "aliases": [
+        "More Stock",
+        "natural variation",
+        "shelf pile",
+        "pickup grow"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "OBJ-0004",
+        "STOCK-0001",
+        "ANIM-0003",
+        "ANIM-0006",
+        "PROFILE-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0002.md",
+      "evidence": [
+        "mod-source",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0003",
+      "name": "Give the book one valid dock",
+      "aliases": [
+        "Customer Catalogue",
+        "wildcard surface",
+        "hook area",
+        "book return"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0006",
+        "OBJ-0003",
+        "ANIM-0002",
+        "ARCH-0008",
+        "PROFILE-0003",
+        "PROFILE-0017"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0003.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0004",
+      "name": "Make the spine and reader agree with the book",
+      "aliases": [
+        "Customer Catalogue",
+        "semicircular spine",
+        "binding",
+        "reader transition"
+      ],
+      "related": [
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "OBJ-0003",
+        "ANIM-0008",
+        "UI-0003",
+        "UI-0004",
+        "PROFILE-0017",
+        "PROFILE-0018"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0004.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0005",
+      "name": "Separate picking a fruit from moving the bunch",
+      "aliases": [
+        "Bananas4Burgies",
+        "stockroom hook",
+        "banana basket",
+        "supply sound"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "OBJ-0004",
+        "STOCK-0001",
+        "ANIM-0002",
+        "SFX-0002",
+        "PROFILE-0006"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0005.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0006",
+      "name": "Keep peels supported while spills shrink",
+      "aliases": [
+        "Bananas4Burgies",
+        "peel clipping",
+        "bounded scatter",
+        "surface height"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "DESIGN-0005",
+        "PHYS-0003",
+        "ANIM-0012",
+        "PROFILE-0007"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0006.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0007",
+      "name": "Accept aim above the head without losing contact",
+      "aliases": [
+        "Wiffle Bat",
+        "bat hitbox",
+        "overhead aim",
+        "scale bounce"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0005",
+        "OBJ-0001",
+        "PHYS-0001",
+        "ANIM-0002",
+        "CUST-0004",
+        "PROFILE-0001",
+        "PROFILE-0003"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0007.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0008",
+      "name": "Keep configuration changes easy to reverse",
+      "aliases": [
+        "Shared Mod Menu",
+        "conditional settings",
+        "tooltip",
+        "draft confirmation"
+      ],
+      "related": [
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "UI-0005",
+        "UI-0006",
+        "UI-0007",
+        "UI-0008",
+        "PROFILE-0015"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0008.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0009",
+      "name": "Keep preparation and quantity legible together",
+      "aliases": [
+        "Bigger Burgies",
+        "badge overlap",
+        "double cheese",
+        "flame icon"
+      ],
+      "related": [
+        "DESIGN-0004",
+        "DESIGN-0006",
+        "UI-0001",
+        "ANIM-0009",
+        "ING-0005",
+        "FIX-0001",
+        "PROFILE-0016"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0009.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0010",
+      "name": "Show consequences only when they can occur",
+      "aliases": [
+        "Bell Tweaks",
+        "jammed bell",
+        "complaint penalty",
+        "nested conditions"
+      ],
+      "related": [
+        "DESIGN-0005",
+        "DESIGN-0006",
+        "CUST-0003",
+        "CUST-0004",
+        "LIVE-0004",
+        "UI-0007",
+        "PROFILE-0011",
+        "PROFILE-0015"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0010.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0011",
+      "name": "Keep a cosmetic permission narrowly scoped",
+      "aliases": [
+        "Customer Skin Tweaks",
+        "skin grouping",
+        "subscriber",
+        "rank leakage"
+      ],
+      "related": [
+        "DESIGN-0006",
+        "CUST-0005",
+        "CUST-0006",
+        "LIVE-0002",
+        "LIVE-0004",
+        "PROFILE-0011",
+        "PROFILE-0015"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0011.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0012",
+      "name": "Preserve edits and distinguish priority from arrival order",
+      "aliases": [
+        "Order Queue",
+        "FIFO ties",
+        "queue preview",
+        "repeat history"
+      ],
+      "related": [
+        "DESIGN-0006",
+        "LIVE-0001",
+        "LIVE-0003",
+        "LIVE-0004",
+        "UI-0009",
+        "PROFILE-0012"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0012.md",
+      "evidence": [
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0013",
+      "name": "Test pickup after granting placement permission",
+      "aliases": [
+        "Bun Top QOL",
+        "chopping board",
+        "rear lettuce",
+        "collision grace"
+      ],
+      "related": [
+        "DESIGN-0003",
+        "DESIGN-0004",
+        "OBJ-0004",
+        "PHYS-0001",
+        "ING-0002",
+        "ANIM-0005",
+        "PROFILE-0008"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0013.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0014",
+      "name": "Preserve identity across packaging and serving",
+      "aliases": [
+        "Fridge Expansion",
+        "bacon film",
+        "pickle seeds",
+        "draped rashers"
+      ],
+      "related": [
+        "DESIGN-0004",
+        "DESIGN-0006",
+        "ING-0003",
+        "ING-0008",
+        "UI-0001",
+        "PROFILE-0009",
+        "PROFILE-0018"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0014.md",
+      "evidence": [
+        "mod-source",
+        "observed",
+        "inferred",
+        "proposed"
+      ]
+    },
+    {
+      "id": "LESSON-0015",
+      "name": "Follow the object through the next action",
+      "aliases": [
+        "onion state",
+        "preparation mismatch",
+        "next action",
+        "admission versus fulfilment"
+      ],
+      "related": [
+        "ING-0002",
+        "ING-0003",
+        "ING-0004",
+        "ING-0005",
+        "ING-0008",
+        "DESIGN-0006",
+        "OBJ-0005",
+        "PROFILE-0005",
+        "PROFILE-0010",
+        "PROFILE-0019"
+      ],
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "path": "../design/LESSON-0015.md",
+      "evidence": [
+        "native",
+        "mod-source",
+        "proposed"
+      ]
+    },
+    {
+      "id": "PROFILE-0019",
+      "name": "Standard ingredient",
+      "aliases": [
+        "new ingredient",
+        "standard ingredient"
+      ],
+      "path": "../profiles/PROFILE-0019.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "proposed"
+      ],
+      "related": [
+        "ING-0001",
+        "STOCK-0002",
+        "ING-0004",
+        "ING-0005",
+        "ING-0007",
+        "PHYS-0003",
+        "DESIGN-0004",
+        "DESIGN-0006",
+        "LESSON-0015"
+      ]
+    },
+    {
+      "id": "PROFILE-0020",
+      "name": "Stock container",
+      "aliases": [
+        "stock container",
+        "shelf capacity"
+      ],
+      "path": "../profiles/PROFILE-0020.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "proposed"
+      ],
+      "related": [
+        "PROFILE-0006",
+        "STOCK-0001",
+        "ARCH-0006",
+        "OBJ-0004",
+        "ANIM-0003",
+        "ANIM-0006",
+        "FIX-0006",
+        "DESIGN-0004",
+        "LESSON-0002"
+      ]
+    },
+    {
+      "id": "PROFILE-0021",
+      "name": "Customer skin",
+      "aliases": [
+        "customer skin",
+        "breed",
+        "avatar"
+      ],
+      "path": "../profiles/PROFILE-0021.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "proposed"
+      ],
+      "related": [
+        "CUST-0005",
+        "CUST-0006",
+        "CUST-0007",
+        "LIVE-0004",
+        "DESIGN-0004",
+        "DESIGN-0006",
+        "LESSON-0011"
+      ]
+    },
+    {
+      "id": "PROFILE-0022",
+      "name": "Livestream extension",
+      "aliases": [
+        "livestream extension",
+        "chat command"
+      ],
+      "path": "../profiles/PROFILE-0022.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "proposed"
+      ],
+      "related": [
+        "LIVE-0002",
+        "LIVE-0004",
+        "ARCH-0003",
+        "DESIGN-0006",
+        "LESSON-0012"
+      ]
+    },
+    {
+      "id": "HELPER-0006",
+      "name": "Route one accepted interaction to a dock or feedback",
+      "aliases": [
+        "exclusive dock",
+        "snap back",
+        "interaction gate",
+        "native placement bounce",
+        "storage cue"
+      ],
+      "path": "../helpers/HELPER-0006.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "proposed"
+      ],
+      "related": [
+        "PROFILE-0003",
+        "OBJ-0003",
+        "ANIM-0001",
+        "ANIM-0002",
+        "SFX-0002",
+        "HELPER-0002"
+      ]
+    },
+    {
+      "id": "HELPER-0007",
+      "name": "Map food variants to a bounded order count",
+      "aliases": [
+        "ingredient integration",
+        "variant mapping",
+        "quantity cap",
+        "serving count"
+      ],
+      "path": "../helpers/HELPER-0007.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "proposed"
+      ],
+      "related": [
+        "PROFILE-0019",
+        "PROFILE-0010",
+        "ING-0001",
+        "ING-0005",
+        "LIVE-0001",
+        "UI-0001"
+      ]
+    },
+    {
+      "id": "HELPER-0008",
+      "name": "Select a finite stock slot without spending twice",
+      "aliases": [
+        "stock management",
+        "reverse refill",
+        "depletion",
+        "empty shelf"
+      ],
+      "path": "../helpers/HELPER-0008.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "proposed"
+      ],
+      "related": [
+        "PROFILE-0020",
+        "STOCK-0001",
+        "OBJ-0004",
+        "ANIM-0003",
+        "FIX-0006"
+      ]
     }
   ]
 }

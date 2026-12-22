@@ -3,6 +3,7 @@
 <One-sentence answer and scope>
 
 - Aliases and search terms
+- [Eligibility](../docs/source-eligibility.md), origin, implementation, permitted scope and approval basis for each claim
 - Build or revision and verification labels
 - Dependencies and related IDs with relative links
 
@@ -23,6 +24,8 @@ Separate recommendations from findings. Give original C# where useful and label 
 
 ## Acceptance tests
 
+For implementation work select [reliability cases](../docs/reliability.md). Record cleanup ownership, counts, version combinations, interruptions and reasons for exclusions. For FIX entries use [the issue template](issue.md).
+
 | Setup and action | Expected | Actual or unrun | Build and evidence |
 | --- | --- | --- | --- |
 
@@ -30,3 +33,5 @@ Separate recommendations from findings. Give original C# where useful and label 
 
 | Claim | Label | Precise source and reproduction steps | Gaps or conflicts |
 | --- | --- | --- | --- |
+
+Include [design acceptance](../design/Design-Principles.md) for each applicable profile. Compare the native example, expected user action, near miss and interruption. Record evidence and explain exceptions. Check the [approved scope](../design/Design-Decisions.md) and document exceptions.

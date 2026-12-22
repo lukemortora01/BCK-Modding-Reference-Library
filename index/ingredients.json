@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 1,
+  "build": "BCK-80c15acf",
+  "referenceId": "ING-0001",
+  "container": "resources.assets",
+  "registry": "globalgamemanagers ResourceManager 13 file 4",
+  "entries": [
+    {
+      "value": 1,
+      "itemId": "FullBun",
+      "prefab": {
+        "pathId": 1799,
+        "key": "grabableprefabs/fullbun",
+        "component": 6108,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 2,
+      "itemId": "TopBun",
+      "topping": {
+        "pathId": 5635,
+        "key": "burgertoppings/topbun",
+        "height": 0.3
+      },
+      "prefab": {
+        "pathId": 1813,
+        "key": "grabableprefabs/topbun",
+        "component": 6120,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 3,
+      "itemId": "BotBun",
+      "topping": {
+        "pathId": 5606,
+        "key": "burgertoppings/botbun",
+        "height": 0.2
+      },
+      "prefab": {
+        "pathId": 1802,
+        "key": "grabableprefabs/botbun",
+        "component": 6111,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 4,
+      "itemId": "RawMeat",
+      "topping": {
+        "pathId": 5627,
+        "key": "burgertoppings/rawmeat",
+        "height": 0.2
+      },
+      "prefab": {
+        "pathId": 1806,
+        "key": "grabableprefabs/rawmeat",
+        "component": 6114,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 5,
+      "itemId": "LightMeat",
+      "topping": {
+        "pathId": 5618,
+        "key": "burgertoppings/lightmeat",
+        "height": 0.2
+      },
+      "prefab": {
+        "pathId": 1826,
+        "key": "grabableprefabs/lightmeat",
+        "component": 6129,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 6,
+      "itemId": "MidMeat",
+      "topping": {
+        "pathId": 5621,
+        "key": "burgertoppings/midmeat",
+        "height": 0.2
+      },
+      "prefab": {
+        "pathId": 1816,
+        "key": "grabableprefabs/midmeat",
+        "component": 6122,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 7,
+      "itemId": "DarkMeat",
+      "topping": {
+        "pathId": 5614,
+        "key": "burgertoppings/darkmeat",
+        "height": 0.2
+      },
+      "prefab": {
+        "pathId": 1821,
+        "key": "grabableprefabs/darkmeat",
+        "component": 6124,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 8,
+      "itemId": "BurntMeat",
+      "topping": {
+        "pathId": 5609,
+        "key": "burgertoppings/burntmeat",
+        "height": 0.2
+      },
+      "prefab": {
+        "pathId": 1824,
+        "key": "grabableprefabs/burntmeat",
+        "component": 6127,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 9,
+      "itemId": "RawVegan",
+      "topping": {
+        "pathId": 5628,
+        "key": "burgertoppings/rawvegan",
+        "height": 0.2
+      },
+      "prefab": {
+        "pathId": 1823,
+        "key": "grabableprefabs/rawvegan",
+        "component": 6126,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 10,
+      "itemId": "MidVegan",
+      "topping": {
+        "pathId": 5622,
+        "key": "burgertoppings/midvegan",
+        "height": 0.2
+      },
+      "prefab": {
+        "pathId": 1812,
+        "key": "grabableprefabs/midvegan",
+        "component": 6119,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 12,
+      "itemId": "FullOnion",
+      "prefab": {
+        "pathId": 1800,
+        "key": "grabableprefabs/fullonion",
+        "component": 6109,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 13,
+      "itemId": "SlicedOnion",
+      "topping": {
+        "pathId": 5631,
+        "key": "burgertoppings/slicedonion",
+        "height": 0.02
+      },
+      "prefab": {
+        "pathId": 1811,
+        "key": "grabableprefabs/slicedonion",
+        "component": 6118,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 14,
+      "itemId": "FullTomato",
+      "prefab": {
+        "pathId": 1829,
+        "key": "grabableprefabs/fulltomato",
+        "component": 5716,
+        "type": "Tomato"
+      }
+    },
+    {
+      "value": 15,
+      "itemId": "SlicedTomato",
+      "topping": {
+        "pathId": 5632,
+        "key": "burgertoppings/slicedtomato",
+        "height": 0.1
+      },
+      "prefab": {
+        "pathId": 1809,
+        "key": "grabableprefabs/slicedtomato",
+        "component": 6117,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 16,
+      "itemId": "FullLettuce",
+      "prefab": {
+        "pathId": 1825,
+        "key": "grabableprefabs/fulllettuce",
+        "component": 6128,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 17,
+      "itemId": "SlicedLettuce",
+      "topping": {
+        "pathId": 5630,
+        "key": "burgertoppings/slicedlettuce",
+        "height": 0.035
+      },
+      "prefab": {
+        "pathId": 1801,
+        "key": "grabableprefabs/slicedlettuce",
+        "component": 6110,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 18,
+      "itemId": "SlicedCheese",
+      "topping": {
+        "pathId": 5629,
+        "key": "burgertoppings/slicedcheese",
+        "height": 0.05
+      },
+      "prefab": {
+        "pathId": 1819,
+        "key": "grabableprefabs/slicedcheese",
+        "component": 6123,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 27,
+      "itemId": "StaleCheese",
+      "topping": {
+        "pathId": 5634,
+        "key": "burgertoppings/stalecheese",
+        "height": 0.05
+      },
+      "prefab": {
+        "pathId": 1827,
+        "key": "grabableprefabs/stalecheese",
+        "component": 6130,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 34,
+      "itemId": "CaramelizedOnion",
+      "topping": {
+        "pathId": 5612,
+        "key": "burgertoppings/caramelizedonion",
+        "height": 0.02
+      },
+      "prefab": {
+        "pathId": 1807,
+        "key": "grabableprefabs/caramelizedonion",
+        "component": 6115,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 35,
+      "itemId": "BurntOnion",
+      "topping": {
+        "pathId": 5610,
+        "key": "burgertoppings/burntonion",
+        "height": 0.02
+      },
+      "prefab": {
+        "pathId": 1808,
+        "key": "grabableprefabs/burntonion",
+        "component": 6116,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 39,
+      "itemId": "SmashedMeat",
+      "topping": {
+        "pathId": 5633,
+        "key": "burgertoppings/smashedmeat",
+        "height": 0.1
+      },
+      "prefab": {
+        "pathId": 1814,
+        "key": "grabableprefabs/smashedmeat",
+        "component": 6121,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 40,
+      "itemId": "BurntSmashed",
+      "topping": {
+        "pathId": 5611,
+        "key": "burgertoppings/burntsmashed",
+        "height": 0.1
+      },
+      "prefab": {
+        "pathId": 1828,
+        "key": "grabableprefabs/burntsmashed",
+        "component": 6131,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 46,
+      "itemId": "ChoppedCheese",
+      "prefab": {
+        "pathId": 1803,
+        "key": "grabableprefabs/choppedcheese",
+        "component": 6112,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 50,
+      "itemId": "KetchupSauce",
+      "topping": {
+        "pathId": 5617,
+        "key": "burgertoppings/ketchupsauce",
+        "height": 0.02
+      },
+      "prefab": {
+        "pathId": 2372,
+        "key": "grabableprefabs/saucejars/ketchupbottle",
+        "component": 6245,
+        "type": "SauceBottle"
+      }
+    },
+    {
+      "value": 51,
+      "itemId": "MustardSauce",
+      "topping": {
+        "pathId": 5625,
+        "key": "burgertoppings/mustardsauce",
+        "height": 0.02
+      },
+      "prefab": {
+        "pathId": 2726,
+        "key": "grabableprefabs/saucejars/mustardbottle",
+        "component": 6963,
+        "type": "SauceBottle"
+      }
+    },
+    {
+      "value": 52,
+      "itemId": "MayoSauce",
+      "topping": {
+        "pathId": 5619,
+        "key": "burgertoppings/mayosauce",
+        "height": 0.02
+      },
+      "prefab": {
+        "pathId": 2725,
+        "key": "grabableprefabs/saucejars/mayobottle",
+        "component": 6962,
+        "type": "SauceBottle"
+      }
+    },
+    {
+      "value": 53,
+      "itemId": "MayochupSauce",
+      "topping": {
+        "pathId": 5620,
+        "key": "burgertoppings/mayochupsauce",
+        "height": 0.02
+      }
+    },
+    {
+      "value": 54,
+      "itemId": "MostchupSauce",
+      "topping": {
+        "pathId": 5624,
+        "key": "burgertoppings/mostchupsauce",
+        "height": 0.02
+      }
+    },
+    {
+      "value": 55,
+      "itemId": "MostanezaSauce",
+      "topping": {
+        "pathId": 5623,
+        "key": "burgertoppings/mostanezasauce",
+        "height": 0.02
+      }
+    },
+    {
+      "value": 56,
+      "itemId": "BurginezaSauce",
+      "topping": {
+        "pathId": 5608,
+        "key": "burgertoppings/burginezasauce",
+        "height": 0.02
+      }
+    },
+    {
+      "value": 60,
+      "itemId": "BbqSauce",
+      "topping": {
+        "pathId": 5605,
+        "key": "burgertoppings/bbqsauce",
+        "height": 0.02
+      },
+      "prefab": {
+        "pathId": 1886,
+        "key": "grabableprefabs/saucejars/bbqbottle",
+        "component": 6230,
+        "type": "SauceBottle"
+      }
+    },
+    {
+      "value": 61,
+      "itemId": "HoneySauce",
+      "topping": {
+        "pathId": 5616,
+        "key": "burgertoppings/honeysauce",
+        "height": 0.02
+      },
+      "prefab": {
+        "pathId": 2750,
+        "key": "grabableprefabs/saucejars/honeybottle",
+        "component": 6447,
+        "type": "SauceBottle"
+      }
+    },
+    {
+      "value": 62,
+      "itemId": "HerbsSauce",
+      "topping": {
+        "pathId": 5615,
+        "key": "burgertoppings/herbssauce",
+        "height": 0.02
+      },
+      "prefab": {
+        "pathId": 2567,
+        "key": "grabableprefabs/saucejars/herbsbottle",
+        "component": 6453,
+        "type": "SauceBottle"
+      }
+    },
+    {
+      "value": 63,
+      "itemId": "PineSauce",
+      "topping": {
+        "pathId": 5626,
+        "key": "burgertoppings/pinesauce",
+        "height": 0.02
+      },
+      "prefab": {
+        "pathId": 1885,
+        "key": "grabableprefabs/saucejars/pinebottle",
+        "component": 6229,
+        "type": "SauceBottle"
+      }
+    },
+    {
+      "value": 80,
+      "itemId": "CardboxBun",
+      "prefab": {
+        "pathId": 1973,
+        "key": "grabableprefabs/cardboxes/cardbox_bun",
+        "component": 6576,
+        "type": "Cardbox"
+      },
+      "contents": 1
+    },
+    {
+      "value": 81,
+      "itemId": "CardboxMeat",
+      "prefab": {
+        "pathId": 2107,
+        "key": "grabableprefabs/cardboxes/cardbox_meat",
+        "component": 6920,
+        "type": "Cardbox"
+      },
+      "contents": 4
+    },
+    {
+      "value": 82,
+      "itemId": "CardboxVegan",
+      "prefab": {
+        "pathId": 2136,
+        "key": "grabableprefabs/cardboxes/cardbox_vegan",
+        "component": 5913,
+        "type": "Cardbox"
+      },
+      "contents": 9
+    },
+    {
+      "value": 83,
+      "itemId": "CardboxOnion",
+      "prefab": {
+        "pathId": 2420,
+        "key": "grabableprefabs/cardboxes/cardbox_onion",
+        "component": 6554,
+        "type": "Cardbox"
+      },
+      "contents": 12
+    },
+    {
+      "value": 84,
+      "itemId": "CardboxTomato",
+      "prefab": {
+        "pathId": 2395,
+        "key": "grabableprefabs/cardboxes/cardbox_tomato",
+        "component": 5936,
+        "type": "Cardbox"
+      },
+      "contents": 14
+    },
+    {
+      "value": 85,
+      "itemId": "CardboxLettuce",
+      "prefab": {
+        "pathId": 1765,
+        "key": "grabableprefabs/cardboxes/cardbox_lettuce",
+        "component": 6823,
+        "type": "Cardbox"
+      },
+      "contents": 16
+    },
+    {
+      "value": 90,
+      "itemId": "FullBunHalloween",
+      "prefab": {
+        "pathId": 1830,
+        "key": "grabableprefabs/fullbunhalloween",
+        "component": 6132,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 91,
+      "itemId": "TopBunHalloween",
+      "topping": {
+        "pathId": 5636,
+        "key": "burgertoppings/topbunhalloween",
+        "height": 0.3
+      },
+      "prefab": {
+        "pathId": 1822,
+        "key": "grabableprefabs/topbunhalloween",
+        "component": 6125,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 92,
+      "itemId": "BotBunHalloween",
+      "topping": {
+        "pathId": 5607,
+        "key": "burgertoppings/botbunhalloween",
+        "height": 0.2
+      },
+      "prefab": {
+        "pathId": 1804,
+        "key": "grabableprefabs/botbun_halloween",
+        "component": 6113,
+        "type": "GrabableItem"
+      }
+    },
+    {
+      "value": 93,
+      "itemId": "CardboxBunHalloween",
+      "prefab": {
+        "pathId": 2759,
+        "key": "grabableprefabs/cardboxes/cardbox_bun_halloween",
+        "component": 6304,
+        "type": "Cardbox"
+      },
+      "contents": 90
+    }
+  ]
+}
