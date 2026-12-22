@@ -15,3 +15,16 @@ Search [measurements.tsv](measurements.tsv) by role such as Dog.head or mesh key
 5. vertexColours is channel length. UVsampleRGB lists up to three most frequent nearest texels sampled at vertex UV0 on RestaurantTemplate 264, repeated UV, bottom-left origin, floor coordinates, RGB hex. This is a diagnostic projection even on label slots. Ignore it for surfaces using another texture. Counts weight split vertices. Never infer a material tint, final pixel or required palette from this field.
 
 Repeat after a build change before reusing IDs. Keep native data and comparison sheets private. Publish only original descriptions and aggregate measurements.
+
+## Find the closest native shape
+
+| Request | Comparison |
+| --- | --- |
+| Round a horn or tusk, soften an edge | [MODEL-0001](MODEL-0001.md) for sections, cap, normals and density |
+| Make a customer, change eyes or muzzle | [MODEL-0002](MODEL-0002.md) for proportions, nose, expression slots and moving parents |
+| Add ears, fangs, antlers or a mane | [MODEL-0003](MODEL-0003.md) for measured pieces and proxies |
+| Add a hoodie, backpack or wearable | [MODEL-0004](MODEL-0004.md) for clothing, layers and attachment |
+| Match colour and shading | [MODEL-0005](MODEL-0005.md) for atlas, light and material response |
+| Build food, containers, equipment or furniture | [MODEL-0006](MODEL-0006.md) for supports, bevels and density |
+
+Use [PROFILE-0023](../profiles/PROFILE-0023.md) and [PROFILE-0024](../profiles/PROFILE-0024.md) with the [workflow and prompts](workflow.md).

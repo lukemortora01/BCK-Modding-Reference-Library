@@ -21,11 +21,13 @@ Start with the closest role below. Follow only explicit parents and [common chec
 | [PROFILE-0015 — Configuration panel](PROFILE-0015.md) | PROFILE-0014 |
 | [PROFILE-0016 — Ingredient icon integration](PROFILE-0016.md) | — |
 | [PROFILE-0017 — Physical object opening a UI](PROFILE-0017.md) | PROFILE-0002, PROFILE-0013, PROFILE-0018 |
-| [PROFILE-0018 — Native-style physical presentation](PROFILE-0018.md) | — |
-| [PROFILE-0019 — Standard ingredient](PROFILE-0019.md) | — |
+| [PROFILE-0018 — Native-style physical presentation](PROFILE-0018.md) | PROFILE-0023 |
+| [PROFILE-0019 — Standard ingredient](PROFILE-0019.md) | PROFILE-0023 |
 | [PROFILE-0020 — Stock container](PROFILE-0020.md) | PROFILE-0006 |
-| [PROFILE-0021 — Customer skin](PROFILE-0021.md) | — |
+| [PROFILE-0021 — Customer skin](PROFILE-0021.md) | PROFILE-0024 |
 | [PROFILE-0022 — Livestream extension](PROFILE-0022.md) | — |
+| [PROFILE-0023 — Model creation and comparison](PROFILE-0023.md) | — |
+| [PROFILE-0024 — Customer feature and outfit fit](PROFILE-0024.md) | PROFILE-0023 |
 
 ## Conditional composition
 

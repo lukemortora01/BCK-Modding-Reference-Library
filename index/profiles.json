@@ -100,11 +100,15 @@
     },
     {
       "id": "PROFILE-0018",
-      "inherits": []
+      "inherits": [
+        "PROFILE-0023"
+      ]
     },
     {
       "id": "PROFILE-0019",
-      "inherits": []
+      "inherits": [
+        "PROFILE-0023"
+      ]
     },
     {
       "id": "PROFILE-0020",
@@ -114,11 +118,23 @@
     },
     {
       "id": "PROFILE-0021",
-      "inherits": []
+      "inherits": [
+        "PROFILE-0024"
+      ]
     },
     {
       "id": "PROFILE-0022",
       "inherits": []
+    },
+    {
+      "id": "PROFILE-0023",
+      "inherits": []
+    },
+    {
+      "id": "PROFILE-0024",
+      "inherits": [
+        "PROFILE-0023"
+      ]
     }
   ]
 }

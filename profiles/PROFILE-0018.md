@@ -40,3 +40,5 @@ Suggested [reliability cases](../docs/reliability.md) for this profile include A
 - [ ] Compare silhouette, edges, material, readable detail and support against a native neighbour under two themes. Check each outline and interaction boundary.
 
 [DESIGN-0002](../design/DESIGN-0002.md) · [DESIGN-0003](../design/DESIGN-0003.md) · [DESIGN-0004](../design/DESIGN-0004.md) · [LESSON-0014](../design/LESSON-0014.md)
+
+For visible model work inherit [PROFILE-0023](PROFILE-0023.md). Compare [prop pivots and supports](../modelling/MODEL-0006.md) during grip, placement and return.

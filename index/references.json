@@ -3609,6 +3609,241 @@
         "ANIM-0003",
         "FIX-0006"
       ]
+    },
+    {
+      "id": "MODEL-0001",
+      "name": "Topology, curvature and shading boundaries",
+      "aliases": [
+        "make the horns rounder",
+        "rounded horns",
+        "curved tips",
+        "tusks",
+        "bevels",
+        "radial segments",
+        "triangle density",
+        "smooth normals"
+      ],
+      "path": "../modelling/MODEL-0001.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ],
+      "related": [
+        "MODEL-0003",
+        "MODEL-0004",
+        "MODEL-0006",
+        "DESIGN-0002",
+        "PROFILE-0023"
+      ]
+    },
+    {
+      "id": "MODEL-0002",
+      "name": "Customer proportions, faces and expression slots",
+      "aliases": [
+        "create a new customer",
+        "dog head",
+        "eye placement",
+        "wolf muzzle",
+        "nose",
+        "nostrils",
+        "facial markings",
+        "expression meshes"
+      ],
+      "path": "../modelling/MODEL-0002.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ],
+      "related": [
+        "CUST-0005",
+        "CUST-0006",
+        "MODEL-0003",
+        "MODEL-0005",
+        "PROFILE-0021",
+        "PROFILE-0024"
+      ]
+    },
+    {
+      "id": "MODEL-0003",
+      "name": "Ears, antlers, hair and decorative anatomy",
+      "aliases": [
+        "create a mane",
+        "add a mane",
+        "hair tuft",
+        "rounded ears",
+        "reindeer antlers",
+        "fangs",
+        "belly markings",
+        "asymmetry"
+      ],
+      "path": "../modelling/MODEL-0003.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ],
+      "related": [
+        "MODEL-0001",
+        "MODEL-0002",
+        "MODEL-0005",
+        "PROFILE-0024"
+      ]
+    },
+    {
+      "id": "MODEL-0004",
+      "name": "Clothing, attachments and wearable layers",
+      "aliases": [
+        "add a hoodie",
+        "hoodie",
+        "hood",
+        "shirt",
+        "wearable",
+        "accessory",
+        "backpack",
+        "clothing"
+      ],
+      "path": "../modelling/MODEL-0004.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ],
+      "related": [
+        "MODEL-0002",
+        "MODEL-0005",
+        "CUST-0006",
+        "PROFILE-0024"
+      ]
+    },
+    {
+      "id": "MODEL-0005",
+      "name": "Atlas colours, surface response and light",
+      "aliases": [
+        "match the palette",
+        "shader",
+        "colours",
+        "color",
+        "roughness",
+        "smoothness",
+        "specular",
+        "texture atlas",
+        "vertex colours",
+        "transparency"
+      ],
+      "path": "../modelling/MODEL-0005.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ],
+      "related": [
+        "DESIGN-0002",
+        "DESIGN-0004",
+        "MODEL-0001",
+        "MODEL-0004",
+        "PROFILE-0023"
+      ]
+    },
+    {
+      "id": "MODEL-0006",
+      "name": "Food, packaging, tools and kitchen furniture",
+      "aliases": [
+        "new kitchen prop",
+        "new food model",
+        "patty bevel",
+        "bun geometry",
+        "stock packaging",
+        "kitchen furniture",
+        "bottle",
+        "utensil"
+      ],
+      "path": "../modelling/MODEL-0006.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "native",
+        "inferred",
+        "proposed"
+      ],
+      "related": [
+        "PROFILE-0018",
+        "PROFILE-0019",
+        "DESIGN-0004",
+        "MODEL-0001",
+        "MODEL-0005",
+        "LESSON-0014"
+      ]
+    },
+    {
+      "id": "PROFILE-0023",
+      "name": "Model creation and comparison",
+      "aliases": [
+        "make this look more vanilla",
+        "native style",
+        "visual consistency review",
+        "refine an existing model",
+        "mesh reuse",
+        "3D modelling"
+      ],
+      "path": "../profiles/PROFILE-0023.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "proposed"
+      ],
+      "related": [
+        "MODEL-0001",
+        "MODEL-0005",
+        "MODEL-0006",
+        "DESIGN-0004",
+        "LESSON-0014"
+      ]
+    },
+    {
+      "id": "PROFILE-0024",
+      "name": "Customer feature and outfit fit",
+      "aliases": [
+        "modify a customer feature",
+        "add clothing",
+        "fit a customer accessory",
+        "character modelling",
+        "new character"
+      ],
+      "path": "../profiles/PROFILE-0024.md",
+      "builds": [
+        "BCK-80c15acf"
+      ],
+      "evidence": [
+        "proposed"
+      ],
+      "related": [
+        "PROFILE-0023",
+        "PROFILE-0021",
+        "MODEL-0002",
+        "MODEL-0003",
+        "MODEL-0004",
+        "DESIGN-0004",
+        "LESSON-0014"
+      ]
     }
   ]
 }
