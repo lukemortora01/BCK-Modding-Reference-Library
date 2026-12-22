@@ -117,7 +117,7 @@
 | LESSON-0003 | [Give the book one valid dock](../design/LESSON-0003.md) | Customer Catalogue, wildcard surface, hook area, book return | mod-source, observed, proposed |
 | LESSON-0004 | [Make the spine and reader agree with the book](../design/LESSON-0004.md) | Customer Catalogue, semicircular spine, binding, reader transition | mod-source, observed, proposed |
 | LESSON-0005 | [Separate picking a fruit from moving the bunch](../design/LESSON-0005.md) | Bananas4Burgies, stockroom hook, banana basket, supply sound | mod-source, observed, proposed |
-| LESSON-0006 | [Keep peels supported while spills shrink](../design/LESSON-0006.md) | Bananas4Burgies, peel clipping, bounded scatter, surface height | mod-source, observed, proposed |
+| LESSON-0006 | [Keep peels supported while spills shrink](../design/LESSON-0006.md) | Bananas4Burgies, peel clipping, bounded scatter, surface height, shrinking splatter, overlapping spills, dynamic surface support | mod-source, observed, proposed |
 | LESSON-0007 | [Accept aim above the head without losing contact](../design/LESSON-0007.md) | Wiffle Bat, bat hitbox, overhead aim, scale bounce | mod-source, observed, proposed |
 | LESSON-0008 | [Keep configuration changes easy to reverse](../design/LESSON-0008.md) | Shared Mod Menu, conditional settings, tooltip, draft confirmation | mod-source, observed, proposed |
 | LESSON-0009 | [Keep preparation and quantity legible together](../design/LESSON-0009.md) | Bigger Burgies, badge overlap, double cheese, flame icon | mod-source, observed, proposed |
