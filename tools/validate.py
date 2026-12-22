@@ -1,5 +1,7 @@
 """Read-only checks for the BCK-MRL repository. Python 3.9+ standard library."""
+import csv
 import json
+import math
 from hashlib import sha256
 import re
 from pathlib import Path
@@ -214,7 +216,44 @@ for name in ("ingredients", "customers", "visuals"):
     for key in obj.get("references", [obj.get("referenceId")]):
         check(key in by_id and obj["build"] in by_id[key]["builds"], name + " build or reference")
 
+# Phase 13 evidence joins. No proprietary files are required or expected.
+mesh_rows = list(csv.DictReader(read("modelling/measurements.tsv").splitlines(), delimiter="\t"))
+meshes = {row["mesh"]: row for row in mesh_rows}
+bindings = data["index/model-bindings.json"]
+customers = data["index/customers.json"]
+check(bindings["build"] == customers["build"] == "BCK-80c15acf", "mesh snapshot")
+slots = {}
+for customer in customers["customers"]:
+    check(len(customer["meshRefs"]) == 10, customer["name"] + " model slots")
+    for role, (external, number) in customer["meshRefs"].items():
+        key = "r" + str(number)
+        check(external == 0 and key not in slots, "review customer mesh mapping " + key)
+        slots[key] = customer["name"] + "." + role
+check(len(mesh_rows) == len(meshes) == 443 and len(slots) == 420, "mesh inventory")
+check(set(meshes) == set(slots) | set(bindings["bindings"]), "model locator coverage")
+for key, row in meshes.items():
+    check(row["role"] == slots.get(key, row["role"]), key + " role")
+    check(all(int(row[f]) > 0 for f in ("vertices", "triangles", "islands", "submeshes")), key)
+    for column in ("minXYZ", "sizeXYZ"):
+        values = [float(x) for x in row[column].split(",")]
+        check(len(values) == 3 and all(math.isfinite(x) for x in values), key + column)
+for key, (mf, mats, chain) in bindings["bindings"].items():
+    check(mf.startswith(key[0]) and mats and chain and all(
+        len(pos) == len(scale) == 3 and len(rot) == 4 for _, pos, rot, scale in chain
+    ), key + " binding")
+for role in ("PROFILE-0003", "PROFILE-0009", "PROFILE-0021"):
+    check("PROFILE-0023" in expand(role), role + " model inheritance")
+check("PROFILE-0024" in expand("PROFILE-0021"), "customer fit inheritance")
+
 queries = {
+    "make the horns rounder": ("MODEL-0001", "10 → 10 → 10 → 10 → 5 → 1"),
+    "create a new customer": ("MODEL-0002", "r461"),
+    "create a mane": ("MODEL-0003", "r900"),
+    "add a hoodie": ("MODEL-0004", "r474"),
+    "match the palette": ("MODEL-0005", "RestaurantTemplate"),
+    "new kitchen prop": ("MODEL-0006", "s323"),
+    "make this look more vanilla": ("PROFILE-0023", "Render the actual result"),
+    "modify a customer feature": ("PROFILE-0024", "both eye groups"),
     "bun pickup sound": ("SFX-0002", "BunArea 11910"),
     "docking scale bounce": ("ANIM-0002", "0.1 / 0.2 OutSine"),
     "new cookable ingredient": ("PROFILE-0009", "thresholds"),
@@ -244,4 +283,4 @@ check(data["index/counts.json"] == dict(schemaVersion=1, **actual), "inventory c
 if errors:
     raise SystemExit("\n".join(errors))
 print(f"OK: {len(refs)} references, {len(parents)} profiles, {len(tokens)} symbols, "
-      f"{links} local file links, {len(queries)} retrieval checks")
+      f"{len(meshes)} mesh records, {links} local file links, {len(queries)} retrieval checks")

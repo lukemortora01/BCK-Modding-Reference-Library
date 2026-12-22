@@ -29,3 +29,5 @@ Use the active [checkpoint](investigation/state.md) for build and scope. Respect
 11. Capture reusable findings with evidence and scope. Propose an update to an existing ID first. For a distinct finding allocate the next unused ID, add aliases, links, exceptions and a reproducible check. Follow the library change rules above when authorised. Otherwise return a proposed change without publishing.
 
 [Worked requests](examples/requests.md) show how to limit retrieval and avoid repeating questions.
+
+For visible 3D changes follow the [model workflow](modelling/workflow.md) and [feature catalogue](modelling/README.md). Use measured neighbours, preserve approved geometry and compare private renders of the actual result under identical conditions. Keep native assets and renders out of contributions. Mark unavailable comparisons pending.

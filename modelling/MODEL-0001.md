@@ -13,6 +13,8 @@ Native r466 Minotaur head island 6 and r440 Boar head island 6 are the positive-
 | Horn | 0.436, 0.522, 0.270 | 0.045, 0.004, 0.053 | 0.658, 1.766, −0.040 |
 | Tusk | 0.228, 0.195, 0.269 | 0.026, 0.017, 0.021 | 0.274, 0.986, 0.503 |
 
+For each triangle take all three angles between adjacent normalized vertex normals, including repeated edges. Both projections give a median of 35.2° and a 90th percentile of 49.7° to one decimal. Their apparent curvature can differ despite this match. Check the outline and normal interpolation separately. These values cannot establish a smoothing threshold.
+
 **Interpretation.** Much of the apparent rounding comes from the change in section near the end. Both still terminate at a point. No universal fillet radius follows. For a rounder horn, retain the buried root and principal bend, widen the last small section or shorten the final projection, then compare the tip in side and three-quarter views. Avoid a long cone, detached ball or subdividing the whole head. Reject a visible open edge during head turns. Use [branched antlers](MODEL-0003.md) for forks.
 
 ## Density follows role

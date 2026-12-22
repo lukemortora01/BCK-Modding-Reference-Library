@@ -45,5 +45,7 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | Documentation validation | Complete | [Report](validation.md), [six retrieval routes](retrieval.md) and [repeatable checks](../tools/validate.py). Static scope only | 11 |
 | Integration and contributions | Complete | [Project guidance](../project-integration/README.md), [quick start](../docs/quick-start.md), [compatibility register](../compatibility/README.md) and [templates](../CONTRIBUTING.md). Host setup remains user-specific | 11 |
 | Source integrity | Complete | [Current tree and dependency review](source-integrity.md), [eligibility rules](../docs/source-eligibility.md), [validation and limits](validation.md). Historical causal influence cannot be exhaustively established | 12 |
+| Native model measurement | Complete for sample | [443 mesh rows](../modelling/measurements.tsv), [bindings](../index/model-bindings.json), six [modelling studies](../modelling/README.md), two inherited review profiles | 13 |
+| Render comparison | Partial | Twelve customer studies and 23 distinct food, wearable and prop meshes across comparison sheets. [Method](../modelling/workflow.md). In-game shading, motion, camera and actual candidate fit pending | 13 |
 
 Split rows as findings accumulate. Link each result by ID and keep unresolved checks in [outstanding work](outstanding.md).

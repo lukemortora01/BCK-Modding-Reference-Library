@@ -11,5 +11,7 @@ Read AGENTS.md and investigation/state.md before new work. Apply docs/source-eli
 
 Apply verified matching behaviour and explicitly approved scoped conventions. Distinguish proposals, prior rejections and unknowns. Avoid rejected approaches unless changed requirements justify an exception. Bundle only unresolved gameplay decisions with options, examples, trade-offs and a recommendation.
 
+For 3D work use modelling/README.md and modelling/workflow.md. Preserve unrelated geometry. Compare private renders of the actual result with measured native neighbours. Seek approval for unresolved artistic choices. Report missing comparisons.
+
 Check targeting, outline, grip, collisions, placement, return, feedback, food state, orders, cleanup and compatibility as applicable. Report deviations and actual versus pending tests. Capture reusable findings with version, evidence and affected IDs. Propose library changes separately unless authorised. Keep private project material private.
 ```

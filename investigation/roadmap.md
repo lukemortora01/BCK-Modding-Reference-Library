@@ -16,6 +16,7 @@ Phases 1–12 have static checkpoints. Later topics without confirmed numbering 
 | 10. Implementation profiles and workflow | [Profiles](../profiles/README.md), [vocabulary](../index/glossary.md), [templates](../helpers/README.md) and [agent instructions](../AGENTS.md) | Resolve aliases and inheritance, check acceptance coverage, identify untested examples and pending decisions |
 | 11. Final validation | [Checks](validation.md), [community review](../CONTRIBUTING.md) and [integration](../project-integration/README.md) | Resolve six tasks from documentation, validate references and separate pending decisions from verified findings |
 | 12. Source integrity | [Audit](source-integrity.md), [policy](../docs/source-eligibility.md) and [validation](validation.md) | Remove unsupported dependencies, retain independent evidence and enforce eligibility going forward |
+| 13. Native modelling | [Measurements and feature catalogue](../modelling/README.md), [workflow](../modelling/workflow.md) | Preserve snapshot limits and compare against real play when available |
 
 Unassigned topics from the original proposal include remaining food, stock and evaluation variants, wider UI, live platform verification, further lesson capture, runtime repairs and validation of profiles and helpers. Retain these topics until their phase numbers are confirmed.
 

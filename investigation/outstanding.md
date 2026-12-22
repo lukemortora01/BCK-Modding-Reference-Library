@@ -80,3 +80,10 @@
 
 - Review [source integrity](source-integrity.md) when applying older notes or accepting new material. Identify the eligible origin independently. Withhold uncertain claims. No investigation of permanently excluded material is pending or permitted.
 - The [onion comparison](../design/LESSON-0015.md) is a proposed gameplay check based on static evidence. If validated later, record the game build, other mods, actual served ID and separate failure outcomes.
+
+## Phase 13 visual checks
+
+- Capture the service view and actual FOV under two kitchens. Compare [static studies](../modelling/workflow.md) with live light, colour space, outfit tint, alpha, outline and r548 label pass order.
+- Verify moving eye and accessory parents, runtime mesh readability, clothing clearance and cleanup through turns, expression swaps, restart and replacement. No candidate mod was changed or tested.
+- A full mane and combined hoodie remain proposals. Verify fit on the intended base. Original authoring modifiers, artistic intent and build portability remain unknown.
+- Owner decision if desired: adopt matched private comparison views and explicit protection of approved geometry as enduring project defaults. Until then these are Phase 13 workflow recommendations. No universal polygon or colour limits.

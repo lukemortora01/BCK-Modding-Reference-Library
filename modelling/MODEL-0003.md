@@ -20,3 +20,16 @@ Measured extents are XYZ envelopes, including tilt. The Z extent is a depth prox
 | Cheek spots and belly | Corgicam r451 islands 9–11 each 36 triangles, widths 0.053–0.061. Body r422 island 0 spans 0.676 × 0.726 × 0.700 | Small raised dots and a broad belly colour break serve distinct roles. Try a UV boundary first for a flat mark. Inspect seams at grazing angles. |
 
 **Review.** Mirror a construction guide, then compare landmarks independently. r466 head has 100% mirror matches but r437 only 78.6%. A one-sided ornament is visible. The score alone cannot establish intentional asymmetry. Keep characteristic differences when approved. Avoid randomising paired socket placement or copying a unique identity. Check reduced-size outline, unobstructed eyes, hat clearance and shading across the root. Exact artistic intent remains unknown.
+
+## Ear sections
+
+Intersect a line parallel to Z through the centre of each island’s XY bounds with the triangles of that island only. Use the rounded points from the method page. Solve XY barycentric weights, skip projected determinants below 1e−10 in magnitude, retain nonnegative weights and interpolate Z. These examples each yield two hits.
+
+| Ear | XY sample | Back to front Z | Local depth |
+| --- | --- | --- | ---: |
+| Dog | 0.45514, 1.14253 | −0.08341 to 0.09657 | 0.1800 |
+| Bear | 0.37149, 1.45447 | −0.14725 to 0.01525 | 0.1625 |
+| Wolf | 0.29547, 1.53529 | −0.16745 to 0.06798 | 0.2354 |
+| Reindeer | 0.58569, 1.45676 | −0.20166 to −0.07640 | 0.1253 |
+
+The Dog ear’s 0.460 total depth includes its sweep. Filling the whole outline to that thickness would obscure the curve. Match the slice and profile together. This is directional thickness at one point, not a minimum wall thickness.

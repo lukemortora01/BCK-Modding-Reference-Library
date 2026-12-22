@@ -4,6 +4,10 @@ Use ordinary words. Search this page for the action, then follow its reference f
 
 | Say or search | Reference and descriptive name | Meaning in play |
 | --- | --- | --- |
+| island, welded position, radial band | [MODEL-0001](../modelling/MODEL-0001.md) | A connected region, a shared coordinate and a cross-section. None implies a separate GameObject. |
+| socket, pivot, expression slot | [MODEL-0002](../modelling/MODEL-0002.md) | Attachment location, centre of rotation and mesh selected for a reaction. |
+| crest, mane, antler | [MODEL-0003](../modelling/MODEL-0003.md) | Compare the silhouette and moving parent before borrowing a shape. |
+| atlas, material slot, tint | [MODEL-0005](../modelling/MODEL-0005.md) | UVs select texture regions. A renderer assigns materials that may multiply the sampled colour. |
 | bun pickup, onion pickup, sack placement, docking sound | [SFX-0002 — Which interaction plays which sound](../docs/SFX-0002.md) | Choose by receiver and direction. Hanger, storage and metal pairs differ. |
 | change skin, choose breed | [CUST-0005 — Identity, skin commands and special breeds](../docs/CUST-0005.md) | Identity and command eligibility differ from random pool selection. |
 | chat command, twitch command | [LIVE-0002 — Stream messages and native command routing](../docs/LIVE-0002.md) | Route a command within mode and rank gates before acting. |

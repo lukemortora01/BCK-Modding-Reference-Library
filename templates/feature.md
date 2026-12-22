@@ -14,3 +14,5 @@ Review [common checks](../profiles/common.md) including input, motion, audio, he
 - Technical, design and compatibility checks including interruption and reload
 - Deviations, omitted behaviours, unresolved tests and user-visible impact
 - Proposed library update, evidence label, exceptions and affected IDs
+
+For 3D changes record the [native comparator](../modelling/README.md), protected features, functional limits and [comparison plan](../modelling/workflow.md).

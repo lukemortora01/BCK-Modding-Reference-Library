@@ -6,7 +6,7 @@ An **unofficial community modding reference** for Burgie's Cozy Kitchen. Indepen
 
 [Source policy](docs/source-eligibility.md) · [Contribution guide](CONTRIBUTING.md) · [Coverage](investigation/coverage.md) · [Retrieval exercises](investigation/retrieval.md) · [Validation report](investigation/validation.md) · [Reuse guidance](docs/licensing.md)
 
-[Beginner quick start](docs/quick-start.md) · [ChatGPT project setup](project-integration/README.md) · [Other tools](project-integration/environments.md)
+[Native modelling catalogue](modelling/README.md) · [Model workflow and prompts](modelling/workflow.md) · [Beginner quick start](docs/quick-start.md) · [ChatGPT project setup](project-integration/README.md) · [Other tools](project-integration/environments.md)
 
 ## Build a feature
 

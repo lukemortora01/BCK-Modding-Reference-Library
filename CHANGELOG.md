@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — Phase 13
+
+Added [native modelling standards](modelling/README.md), 443 static measurements, [comparison workflow](modelling/workflow.md) and two inherited model profiles. Updated discovery, project guidance, templates and [validation](investigation/validation.md). No new owner defaults, game assets, runtime claims or dependency changes.
+
 ## 1.0.0 — 2026-12-22
 
 First public documentation release. Includes 130 references, 22 implementation profiles, 1,706 indexed managed members, 15 lessons and eight optional C# templates. Applies the [six owner-approved project conventions](design/Design-Decisions.md) and [CC BY 4.0 documentation and MIT code licences](LICENSE.md). The [source eligibility policy](docs/source-eligibility.md) remains in force.
