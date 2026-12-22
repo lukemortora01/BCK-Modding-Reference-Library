@@ -140,8 +140,8 @@
 | MODEL-0004 | [Clothing, attachments and wearable layers](../modelling/MODEL-0004.md) | add a hoodie, hoodie, hood, shirt, wearable, accessory, backpack, clothing | native, inferred, proposed |
 | MODEL-0005 | [Atlas colours, surface response and light](../modelling/MODEL-0005.md) | match the palette, shader, colours, color, roughness, smoothness, specular, texture atlas, vertex colours, transparency | native, inferred, proposed |
 | MODEL-0006 | [Food, packaging, tools and kitchen furniture](../modelling/MODEL-0006.md) | new kitchen prop, new food model, patty bevel, bun geometry, stock packaging, kitchen furniture, bottle, utensil | native, inferred, proposed |
-| PROFILE-0023 | [Model creation and comparison](../profiles/PROFILE-0023.md) | make this look more vanilla, native style, visual consistency review, refine an existing model, mesh reuse, 3D modelling | proposed |
-| PROFILE-0024 | [Customer feature and outfit fit](../profiles/PROFILE-0024.md) | modify a customer feature, add clothing, fit a customer accessory, character modelling, new character | proposed |
+| PROFILE-0023 | [Model creation and comparison](../profiles/PROFILE-0023.md) | make this look more vanilla, native style, visual consistency review, refine an existing model, mesh reuse, 3D modelling | proposed, convention |
+| PROFILE-0024 | [Customer feature and outfit fit](../profiles/PROFILE-0024.md) | modify a customer feature, add clothing, fit a customer accessory, character modelling, new character | proposed, convention |
 
 ## Lookup contract
 

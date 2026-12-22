@@ -1,6 +1,6 @@
 # PROFILE-0023 — Model creation and comparison
 
-Proposed checklist · BCK-80c15acf · [Common checks](common.md). Runtime acceptance pending.
+Proposed checklist · BCK-80c15acf · [Common checks](common.md). Runtime acceptance pending. Apply [approved project defaults 7 and 8](../design/Design-Decisions.md) within scope. Other recommendations remain proposed.
 
 Search terms include make this look more vanilla, native style, visual consistency review, refine an existing model, mesh reuse, 3D modelling.
 

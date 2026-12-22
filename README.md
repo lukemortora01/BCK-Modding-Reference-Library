@@ -1,6 +1,6 @@
 # BCK-Modding-Reference-Library
 
-**v1.0.0 · 22 December 2026** · [Release notes](CHANGELOG.md) · [CC BY 4.0 documentation and MIT code](LICENSE.md)
+**v1.1.0 · 22 December 2026** · [Release notes](CHANGELOG.md) · [CC BY 4.0 documentation and MIT code](LICENSE.md)
 
 An **unofficial community modding reference** for Burgie's Cozy Kitchen. Independent of the game's developer and publisher. Native findings cover one [identified snapshot](compatibility/README.md). Examples and recommendations are labelled separately.
 

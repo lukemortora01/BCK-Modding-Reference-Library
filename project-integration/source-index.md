@@ -2,7 +2,7 @@
 
 Authoritative repository: https://github.com/lukemortora01/BCK-Modding-Reference-Library
 
-Use `main` and check for v1.0.0 or later in the investigation state. A saved copy of this page is a pointer, not a synchronized library. When used outside GitHub, resolve the following paths from the selected repository root.
+Use `main` and check for v1.1.0 or later in the investigation state. A saved copy of this page is a pointer, not a synchronized library. When used outside GitHub, resolve the following paths from the selected repository root.
 
 | Need | Open |
 | --- | --- |

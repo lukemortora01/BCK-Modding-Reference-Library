@@ -9,7 +9,7 @@ Open [the repository](https://github.com/lukemortora01/BCK-Modding-Reference-Lib
 ## 2. Connect ChatGPT
 
 1. In ChatGPT open Settings, then Plugins. Select GitHub or the plugin containing it, connect your account and follow the GitHub authorisation prompts. If a repository selector appears, include BCK-Modding-Reference-Library. Reading the library needs no push access.
-2. In a chat ask “Read investigation/state.md on main and report the checkpoint and game snapshot.” Expect v1.0.0 or a newer recorded checkpoint and check the branch. A reply based only on memory does not verify access.
+2. In a chat ask “Read investigation/state.md on main and report the checkpoint and game snapshot.” Expect v1.1.0 or a newer recorded checkpoint and check the branch. A reply based only on memory does not verify access.
 3. If the repository is missing, check the account, repository permissions and workspace restrictions. If the connector cannot select the branch, provide the relevant files from a checkout at a known commit. A link alone may not grant access.
 
 See [GitHub connection help](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) for account-specific availability.

@@ -34,7 +34,7 @@ Status applies to the named scope only. Planned means no technical finding yet. 
 | Visual presentation | Partial | [Sampled assets](../index/visuals.json) and [geometry, materials and lighting](../design/DESIGN-0002.md). Effective rendering and wider themes untested | 7 |
 | Customer mod compatibility | Partial | [Six source comparisons](../docs/LIVE-0004.md) and [Order Queue binary](queue-binary.md). No combined tests | 6 |
 | MECH | Planned | Systems outside the representative routes | TBD |
-| DESIGN | Complete | [Six static references and four review guides](../design/Design-Principles.md). Intent inferred. [Six approved project defaults](../design/Design-Decisions.md) | 3, 7, 9 |
+| DESIGN | Complete | [Six static references and four review guides](../design/Design-Principles.md). Intent inferred. [Eight approved project defaults](../design/Design-Decisions.md) | 3, 7, 9, 13 |
 | ARCH lifetime | Complete | [Replacement boundaries](../docs/ARCH-0009.md) and [tween ownership](../docs/ARCH-0010.md) for inspected paths | 8 |
 | FIX | Partial | [Eight records](issues.md). H1 correlated to module IDs. Suspected causes and mitigations await controlled trials | 8 |
 | Development standards | Complete | [Proposed review and acceptance matrix](../docs/reliability.md), [compatibility review](../compatibility/patches.md) and [issue template](../templates/issue.md) | 8 |

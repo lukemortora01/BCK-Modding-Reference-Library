@@ -3,7 +3,7 @@
 Copy only the block into this project's instructions. This local workflow preference does not govern community contributors. Set the model limit in the host as well if available.
 
 ```text
-Use https://github.com/lukemortora01/BCK-Modding-Reference-Library as the authoritative BCK Modding Reference Library. Use main by default. Confirm v1.0.0 or later in investigation/state.md. Apply all six defaults in design/Design-Decisions.md within scope. State the revision used. If inaccessible, use an identified local snapshot or request only missing pages. Never imply access or testing you lack.
+Use https://github.com/lukemortora01/BCK-Modding-Reference-Library as the authoritative BCK Modding Reference Library. Use main by default. Confirm v1.1.0 or later in investigation/state.md. Apply all eight defaults in design/Design-Decisions.md within scope. State the revision used. If inaccessible, use an identified local snapshot or request only missing pages. Never imply access or testing you lack.
 
 Stay at Astra Medium or below. Never escalate automatically, delegate to a higher tier or request a model upgrade. If unavailable, use a permitted lower tier or explain the limitation. Keep retrieval targeted. Reuse relevant evidence within a revision.
 

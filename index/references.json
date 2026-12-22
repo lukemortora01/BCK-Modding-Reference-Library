@@ -3808,7 +3808,8 @@
         "BCK-80c15acf"
       ],
       "evidence": [
-        "proposed"
+        "proposed",
+        "convention"
       ],
       "related": [
         "MODEL-0001",
@@ -3816,7 +3817,8 @@
         "MODEL-0006",
         "DESIGN-0004",
         "LESSON-0014"
-      ]
+      ],
+      "approvalRecord": "../design/Design-Decisions.md"
     },
     {
       "id": "PROFILE-0024",
@@ -3833,7 +3835,8 @@
         "BCK-80c15acf"
       ],
       "evidence": [
-        "proposed"
+        "proposed",
+        "convention"
       ],
       "related": [
         "PROFILE-0023",
@@ -3843,7 +3846,8 @@
         "MODEL-0004",
         "DESIGN-0004",
         "LESSON-0014"
-      ]
+      ],
+      "approvalRecord": "../design/Design-Decisions.md"
     }
   ]
 }

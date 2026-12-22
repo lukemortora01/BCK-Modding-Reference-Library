@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased — Phase 13
+## 1.1.0 — 2026-12-22
 
-Added [native modelling standards](modelling/README.md), 443 static measurements, [comparison workflow](modelling/workflow.md) and two inherited model profiles. Updated discovery, project guidance, templates and [validation](investigation/validation.md). No new owner defaults, game assets, runtime claims or dependency changes.
+Added [native modelling standards](modelling/README.md), 443 static measurements, [comparison workflow](modelling/workflow.md) and two inherited model profiles. Updated discovery, project guidance, templates and [validation](investigation/validation.md). Phase 13 adds two [approved project defaults](design/Design-Decisions.md) for matched private renders and protection of approved geometry. No game assets, runtime claims or dependency changes.
 
 ## 1.0.0 — 2026-12-22
 

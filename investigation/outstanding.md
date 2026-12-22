@@ -61,7 +61,7 @@
 
 ## Phase 9 decisions and evidence
 
-- Apply the [six approved project defaults](../design/Design-Decisions.md) within scope. Document any exception.
+- Apply the [eight approved project defaults](../design/Design-Decisions.md) within scope. Document any exception.
 - Use the [project capture list](design-evidence.md) for missing iterations and outcomes. Prioritise jar and hook boundaries, peel support during absorption, bunch return sound, bat clearance, crowded icons and menu rollback.
 - Run [profile checks](../profiles/README.md) with a native comparator. Capture build, mods, device, camera, mode, theme, frame rate, action, expected and actual result, repetitions and exceptions. Mark missing tests explicitly.
 
@@ -73,7 +73,7 @@
 ## Phase 11 handoff
 
 - Keep [validation limits](validation.md) visible. Website publication remains outside this release.
-- Follow [project setup](../docs/quick-start.md) in the intended host. Confirm actual model selection and a fresh read of v1.0.0 or later. Host integration, compilation, in-game tests and usage savings are unverified.
+- Follow [project setup](../docs/quick-start.md) in the intended host. Confirm actual model selection and a fresh read of v1.1.0 or later. Host integration, compilation, in-game tests and usage savings are unverified.
 - Prioritise a known game release, a representative helper compile and [test record](../templates/testing.md) for pickup, docking and theme replacement before promoting any runtime claims.
 
 ## Phase 12 limits
@@ -86,4 +86,3 @@
 - Capture the service view and actual FOV under two kitchens. Compare [static studies](../modelling/workflow.md) with live light, colour space, outfit tint, alpha, outline and r548 label pass order.
 - Verify moving eye and accessory parents, runtime mesh readability, clothing clearance and cleanup through turns, expression swaps, restart and replacement. No candidate mod was changed or tested.
 - A full mane and combined hoodie remain proposals. Verify fit on the intended base. Original authoring modifiers, artistic intent and build portability remain unknown.
-- Owner decision if desired: adopt matched private comparison views and explicit protection of approved geometry as enduring project defaults. Until then these are Phase 13 workflow recommendations. No universal polygon or colour limits.

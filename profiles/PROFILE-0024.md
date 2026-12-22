@@ -1,6 +1,6 @@
 # PROFILE-0024 — Customer feature and outfit fit
 
-Proposed checklist · BCK-80c15acf · [Common checks](common.md). Runtime acceptance pending.
+Proposed checklist · BCK-80c15acf · [Common checks](common.md). Runtime acceptance pending. Apply [approved project defaults 7 and 8](../design/Design-Decisions.md) within scope. Other recommendations remain proposed.
 
 Search terms include modify a customer feature, add clothing, fit a customer accessory, character modelling, new character.
 

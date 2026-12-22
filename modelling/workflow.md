@@ -1,6 +1,6 @@
 # Model work from a short request
 
-Proposed workflow for [PROFILE-0023](../profiles/PROFILE-0023.md). Use the six [approved defaults](../design/Design-Decisions.md) only in scope. Functional requirements and existing approvals govern. No new aesthetic rule has owner approval.
+Proposed workflow for [PROFILE-0023](../profiles/PROFILE-0023.md). Use the eight [approved defaults](../design/Design-Decisions.md) only in scope. Functional requirements and existing approvals govern. Matched private renders and protection of approved geometry are project defaults 7 and 8. The specific camera recipe and geometry suggestions remain recommendations.
 
 1. Identify the part and job. Separate recognisable silhouette, information, support, hit testing and movement. Record the latest working revision and protected features.
 2. Expand [profile parents](../index/profiles.json). Use [PROFILE-0024](../profiles/PROFILE-0024.md) for faces and outfits. Keep interaction and food state requirements even for a visual edit.
